@@ -1,5 +1,5 @@
 /* Raw English Tutor v2 — network-first pages, cache-first static assets (versioned). Never caches the API. */
-const VERSION = 'raw-tutor-v2.0.0';
+const VERSION = 'raw-tutor-v2.1.0';
 const STATIC = /\.(css|js|webp|png|mp3|mp4)(\?|$)/;
 
 self.addEventListener('install', () => self.skipWaiting());

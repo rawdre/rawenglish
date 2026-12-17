@@ -1,11 +1,12 @@
-// Raw English — AI Tutor v2 backend. Holds the Anthropic key server-side (secret ENGLISH_ANTHROPIC_API_KEY).
+// Raw English — AI Tutor v2 backend. Free conversation engine: Google Gemini FREE tier (secret ENGLISH_GEMINI_API_KEY,
+// no billing). When the key is missing or the free quota runs out, the app falls back to scripted practice.
 // Actions: login (code + WhatsApp) → signed token; chat (one tutor turn, JSON); progress (xp/streak).
 // Deploy: supabase functions deploy english-tutor --no-verify-jwt
-import Anthropic from 'npm:@anthropic-ai/sdk';
 import { createClient } from 'npm:@supabase/supabase-js@2.45.4';
 
-const MODEL = 'claude-haiku-5-5';
+const MODEL = Deno.env.get('ENGLISH_GEMINI_MODEL') ?? 'gemini-flash-latest';
 const MAX_TOKENS = 1500;
+const GEMINI_URL = (model: string) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const HISTORY_TURNS = 16;
 const TOKEN_DAYS = 30;
 const ALLOWED_ORIGINS = new Set(['https://rawenglish.com.br', 'https://www.rawenglish.com.br', 'http://localhost:8765']);
@@ -82,7 +83,6 @@ const OUTPUT_SCHEMA = {
     xp: { type: 'integer' },
   },
   required: ['reply', 'correction_original', 'correction_better', 'correction_tip', 'repeat_line', 'image_word', 'xp'],
-  additionalProperties: false,
 };
 
 function systemPrompt(student: Student, mode: string, topic: string, scene: string, target: string) {
@@ -140,7 +140,7 @@ async function addProgress(s: Student, xp: number) {
 }
 
 async function chat(s: Student, body: Record<string, unknown>) {
-  const apiKey = Deno.env.get('ENGLISH_ANTHROPIC_API_KEY');
+  const apiKey = Deno.env.get('ENGLISH_GEMINI_API_KEY');
   if (!apiKey) return { status: 503, body: { ok: false, error: 'not_configured' } };
   if ((await usedToday(s.id)) >= s.daily_limit) return { status: 429, body: { ok: false, error: 'daily_limit' } };
 
@@ -150,41 +150,57 @@ async function chat(s: Student, body: Record<string, unknown>) {
   const target = clean(body.target, 300);
   const text = clean(body.text, 600);
   const history = Array.isArray(body.history) ? body.history.slice(-HISTORY_TURNS) : [];
-  const messages = history
+  const turns = history
     .filter((m: { role?: string; text?: string }) => (m.role === 'user' || m.role === 'assistant') && typeof m.text === 'string' && m.text.trim())
-    .map((m: { role: 'user' | 'assistant'; text: string }) => ({ role: m.role, content: m.text.slice(0, 800) }));
-  messages.push({ role: 'user', content: text || '(The session just started. Greet the student by name if known and start the activity.)' });
-  // The API requires alternating roles starting with user.
-  while (messages.length && messages[0].role !== 'user') messages.shift();
-  const merged = messages.reduce((acc: { role: string; content: string }[], m) => {
+    .map((m: { role: string; text: string }) => ({ role: m.role === 'assistant' ? 'model' : 'user', text: m.text.slice(0, 800) }));
+  turns.push({ role: 'user', text: text || '(The session just started. Greet the student by name if known and start the activity.)' });
+  while (turns.length && turns[0].role !== 'user') turns.shift();
+  const contents = turns.reduce((acc: { role: string; parts: { text: string }[] }[], t) => {
     const last = acc[acc.length - 1];
-    if (last && last.role === m.role) return [...acc.slice(0, -1), { ...last, content: `${last.content}\n${m.content}` }];
-    return [...acc, m];
+    if (last && last.role === t.role) return [...acc.slice(0, -1), { role: t.role, parts: [{ text: `${last.parts[0].text}
+${t.text}` }] }];
+    return [...acc, { role: t.role, parts: [{ text: t.text }] }];
   }, []);
 
-  const client = new Anthropic({ apiKey });
-  const res = await client.messages.create({
-    model: MODEL,
-    max_tokens: MAX_TOKENS,
-    system: systemPrompt(s, mode, topic, scene, target),
-    messages: merged as Anthropic.MessageParam[],
-    output_config: { format: { type: 'json_schema', schema: OUTPUT_SCHEMA } },
-  } as Anthropic.MessageCreateParamsNonStreaming);
-
-  const textBlock = res.content.find((b) => b.type === 'text');
-  let out: Record<string, unknown>;
-  try {
-    out = JSON.parse(textBlock && 'text' in textBlock ? textBlock.text : '{}');
-  } catch {
-    return { status: 502, body: { ok: false, error: 'parse' } };
-  }
+  const result = await callGemini(apiKey, systemPrompt(s, mode, topic, scene, target), contents);
+  if ('error' in result) return { status: result.status, body: { ok: false, error: result.error } };
+  const out = result.out;
   const correction = out.correction_better ? { original: out.correction_original, better: out.correction_better, tip: out.correction_tip } : null;
   const updated = await addProgress(s, Number(out.xp) || 0);
   await db.from('english_tutor_turns').insert({
     student_id: s.id, mode, topic: topic || scene || target || null, user_text: text || null, reply: String(out.reply ?? ''),
-    correction, tokens_in: res.usage.input_tokens, tokens_out: res.usage.output_tokens,
+    correction, tokens_in: result.tokensIn, tokens_out: result.tokensOut,
   });
   return { status: 200, body: { ok: true, ...out, correction, student: publicStudent(updated) } };
+}
+
+type GeminiResult = { out: Record<string, unknown>; tokensIn: number | null; tokensOut: number | null } | { error: string; status: number };
+
+/** One Gemini call (free tier) with a single retry on overload. 429/quota → 'quota' so the app falls back to scripts. */
+async function callGemini(apiKey: string, system: string, contents: unknown[], attempt = 1): Promise<GeminiResult> {
+  const res = await fetch(GEMINI_URL(MODEL), {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: system }] },
+      contents,
+      generationConfig: { responseMimeType: 'application/json', responseSchema: OUTPUT_SCHEMA, temperature: 0.8, maxOutputTokens: MAX_TOKENS },
+    }),
+  });
+  if (res.status === 503 && attempt < 2) return callGemini(apiKey, system, contents, attempt + 1);
+  if (res.status === 429) return { error: 'quota', status: 429 };
+  if (!res.ok) {
+    console.error('gemini error', res.status, (await res.text()).slice(0, 300));
+    return { error: res.status === 503 ? 'busy' : 'ai_error', status: 502 };
+  }
+  const data = await res.json();
+  const raw = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? '').join('') ?? '';
+  try {
+    return { out: JSON.parse(raw), tokensIn: data?.usageMetadata?.promptTokenCount ?? null, tokensOut: data?.usageMetadata?.candidatesTokenCount ?? null };
+  } catch {
+    console.error('gemini parse', raw.slice(0, 200));
+    return { error: 'ai_error', status: 502 };
+  }
 }
 
 async function progress(s: Student, body: Record<string, unknown>) {

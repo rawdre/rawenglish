@@ -17,7 +17,7 @@
 
   const state = {
     token: null, student: null, mode: 'talk', topic: '', scene: null, target: '',
-    history: [], sessionXp: 0, lastTutorText: '', busy: false, phraseIdx: 0, timer: null,
+    history: [], sessionXp: 0, lastTutorText: '', busy: false, phraseIdx: 0, timer: null, aiOff: false, ready: false,
   };
 
   /* ---------- storage (best effort) ---------- */
@@ -165,11 +165,11 @@
       b.append(row);
     }
     $('feed').append(b);
-    b.scrollIntoView({ behavior: 'smooth', block: 'end' });
+    b.scrollIntoView({ behavior: 'smooth', block: 'center' });
     return b;
   }
 
-  function addCorrection(c, repeatLine) {
+  function addCorrection(c, repeatLine, onNext) {
     const card = el('div', { className: 'correction' }, [
       el('p', { className: 'kicker', textContent: '✨ Say it better' }),
       c.original ? el('p', { className: 'was', textContent: c.original }) : null,
@@ -183,9 +183,14 @@
     const say = el('button', { type: 'button', className: 'hot', textContent: '🎤 Agora você' });
     say.addEventListener('click', () => repeatCheck(line, card));
     actions.append(hear, say);
+    if (onNext) {
+      const next = el('button', { type: 'button', textContent: 'Próxima →' });
+      next.addEventListener('click', () => { next.disabled = true; onNext(); }, { once: true });
+      actions.append(next);
+    }
     card.append(actions);
     $('feed').append(card);
-    card.scrollIntoView({ behavior: 'smooth', block: 'end' });
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   function addImageChip(word) {
@@ -199,7 +204,7 @@
       el('b', { textContent: `${result.score}%` }), words,
     ]);
     (host || $('feed')).append(box);
-    box.scrollIntoView({ behavior: 'smooth', block: 'end' });
+    box.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   function setXp(delta) {
@@ -267,8 +272,8 @@
     }
 
     if (!out.ok) {
+      if (FALLBACK_ERRORS.has(out.error)) { state.aiOff = true; startScripted(out.error); return; }
       const msg = {
-        not_configured: 'O tutor de conversa está sendo ligado pelo André. Enquanto isso, pratique em “Repita comigo” 🎯',
         daily_limit: 'Você treinou muito hoje! 💪 Volte amanhã para mais.',
         network: 'Sem conexão. Confira a internet e toque no microfone de novo.',
       };
@@ -283,6 +288,7 @@
     if (out.correction && out.correction.better) addCorrection(out.correction, out.repeat_line);
     if (out.image_word) addImageChip(out.image_word);
     if (out.xp) setXp(Math.min(out.xp, 15));
+    state.ready = true;
     await tutorSays(out.reply);
     if (state.mode === 'quick') runQuickTimer();
   }
@@ -323,28 +329,96 @@
     const list = D.phrases[level];
     const line = list[state.phraseIdx % list.length];
     state.phraseIdx += 1;
+    await showPhraseCard(line, `Frase ${state.phraseIdx}`, nextPhrase);
+  }
+
+  async function showPhraseCard(line, label, onNext) {
     state.target = line;
-    const card = el('div', { className: 'phrase-card' }, [el('p', { className: 'kicker', textContent: `Frase ${state.phraseIdx}` }), el('p', { className: 'phrase', textContent: line })]);
+    state.ready = true;
+    const card = el('div', { className: 'phrase-card' }, [el('p', { className: 'kicker', textContent: label }), el('p', { className: 'phrase', textContent: line })]);
     const actions = el('div', { className: 'bubble-actions' });
     const hear = el('button', { type: 'button', textContent: '🔊 Ouvir' });
     hear.addEventListener('click', () => tutorSays(line));
     const slow = el('button', { type: 'button', textContent: '🐢 Devagar' });
     slow.addEventListener('click', () => tutorSays(line, { rate: 0.7 }));
-    const next = el('button', { type: 'button', textContent: 'Próxima →' });
-    next.addEventListener('click', nextPhrase);
-    actions.append(hear, slow, next);
+    actions.append(hear, slow);
+    if (onNext) {
+      const next = el('button', { type: 'button', textContent: 'Próxima →' });
+      next.addEventListener('click', onNext);
+      actions.append(next);
+    }
     card.append(actions);
     $('feed').append(card);
-    card.scrollIntoView({ behavior: 'smooth', block: 'end' });
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
     $('mic-hint').textContent = 'Ouça e toque no microfone para repetir';
     await tutorSays(line);
+  }
+
+  /* ---------- scripted practice (no AI — free forever) ---------- */
+  const FALLBACK_ERRORS = new Set(['not_configured', 'quota', 'busy', 'ai_error']);
+  const shuffle = (arr) => arr.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
+  const normWords = (s) => s.toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').trim();
+
+  function startScripted(reason) {
+    if (state.scripted) return;
+    const level = (state.student && state.student.level) || 'beginner';
+    const S = window.TUTOR_SCRIPTS;
+    state.scripted = true;
+    state.scriptIdx = 0;
+    if (state.mode === 'book' && state.bookSentence) {
+      state.mode = 'repeat';
+      state.target = state.bookSentence;
+      showPhraseCard(state.bookSentence, 'Do seu livro');
+      return;
+    }
+    state.script = state.mode === 'scene' && state.scene ? S.scenes[state.scene.id]
+      : state.mode === 'quick' ? shuffle(S.quick[level])
+      : shuffle(S.talk[level]);
+    if (reason === 'quota') addBubble('system', 'O tutor livre descansou por hoje 😴 Vamos na prática guiada!');
+    scriptNext();
+  }
+
+  async function scriptNext() {
+    const item = state.script && state.script[state.scriptIdx];
+    if (!item) {
+      addBubble('system', 'Você completou esta prática! 🎉 Escolha outra no início.');
+      tutorSays('', { clip: D.voice.bye });
+      return;
+    }
+    state.lastTutorText = item.t;
+    state.ready = true;
+    addBubble('tutor', item.t);
+    await tutorSays(item.t);
+    if (state.mode === 'quick') runQuickTimer();
+  }
+
+  async function userScripted(text) {
+    const item = state.script[state.scriptIdx];
+    if (!item) return;
+    clearQuickTimer();
+    addBubble('user', text);
+    $('live').textContent = '';
+    bumpMission();
+    const said = ` ${normWords(text)} `;
+    const understood = item.k.some((k) => said.includes(` ${normWords(k)} `) || said.includes(normWords(k)));
+    state.scriptIdx += 1;
+    if (understood) {
+      setXp(10);
+      api('progress', { xp: 10 }).catch(() => {});
+      await tutorSays('', { clip: D.voice.great });
+      scriptNext();
+      return;
+    }
+    addCorrection({ original: '', better: item.a, tip: 'Try saying it like this:' }, item.a, scriptNext);
+    await tutorSays('', { clip: D.voice.almost });
+    await tutorSays(item.a, { rate: 0.85 });
   }
 
   /* ---------- sessions ---------- */
   async function startSession(mode, opts = {}) {
     clearQuickTimer();
     V.stopSpeaking();
-    Object.assign(state, { mode, topic: '', scene: null, target: '', history: [], sessionXp: 0, lastTutorText: '', phraseIdx: 0 });
+    Object.assign(state, { mode, topic: '', scene: null, target: '', history: [], sessionXp: 0, lastTutorText: '', phraseIdx: 0, scripted: false, script: null, scriptIdx: 0, bookSentence: opts.bookSentence || '', ready: false });
     if (opts.topic) state.topic = `${opts.topic.name} — ${opts.topic.goal}`;
     if (opts.scene) state.scene = opts.scene;
     if (opts.target) state.target = opts.target;
@@ -361,17 +435,20 @@
     const clip = { talk: D.voice.talk, repeat: D.voice.repeat, scene: D.voice.scene, quick: D.voice.quick, book: D.voice.book, topic: D.voice.talk }[mode];
     await tutorSays('', { clip });
     if (mode === 'repeat') { nextPhrase(); return; }
+    if (state.aiOff) { startScripted('known'); return; }
     await tutorTurn('');
   }
 
   async function onMic() {
     if (state.busy) { V.stopSpeaking(); return; }
+    if (!state.ready) return;
     if (state.mode === 'repeat') {
       if (state.target) repeatCheck(state.target);
       return;
     }
     const text = await captureSpeech({ maxMs: state.mode === 'quick' ? QUICK_SECONDS * 1000 : 20000 });
-    if (text) userTurn(text);
+    if (!text) return;
+    if (state.scripted) userScripted(text); else userTurn(text);
   }
 
   function toggleTyping(force) {
@@ -391,9 +468,9 @@
       e.preventDefault();
       const text = $('type-input').value.trim();
       $('type-input').value = '';
-      if (!text) return;
+      if (!text || !state.ready) return;
       if (state.mode === 'repeat') { addScore(state.target, V.scoreSpeech(state.target, text)); return; }
-      userTurn(text);
+      if (state.scripted) userScripted(text); else userTurn(text);
     });
     document.querySelectorAll('[data-back]').forEach((b) => b.addEventListener('click', () => {
       V.stopSpeaking();
@@ -418,7 +495,7 @@
       const word = params.get('word') || '';
       $('book-card').hidden = false;
       $('book-sentence').textContent = practice;
-      $('btn-book').addEventListener('click', () => startSession('book', { target: `sentence "${practice.slice(0, 200)}"${word ? `, focus word "${word.slice(0, 40)}"` : ''}` }));
+      $('btn-book').addEventListener('click', () => startSession('book', { bookSentence: practice.slice(0, 200), target: `sentence "${practice.slice(0, 200)}"${word ? `, focus word "${word.slice(0, 40)}"` : ''}` }));
     }
   }
 
