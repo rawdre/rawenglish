@@ -581,7 +581,7 @@ PERSONALITY: Intelligent, witty, engaging. Like a well-read friend at a café.`
         let currentStudent = null;
         let currentTopic = null;
         let conversationHistory = [];
-        let apiKey = localStorage.getItem('rawenglish_apikey') || ['sk-proj-0tnDTrQYlAPxyIG','aAWTXDJw5o4I3GDUkLECFB0XYD5uYv1YjqNMmB5KLTV','_u_tezeEgCc6GD2mT3BlbkFJSY1lwQYVo6LAvl0VpekrK','_S8bwzFp2zgRHr58c2WH31muC2BtBut4CjESgWwCOQM_zcUvnp1UA'].join('');
+        let apiKey = localStorage.getItem('rawenglish_apikey') || ''; // key removed from public code (2026-12-17); tutor v2 uses a server proxy
         let isRecording = false;
         let mediaRecorder = null;
 
