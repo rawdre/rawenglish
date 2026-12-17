@@ -36,3 +36,11 @@ alter table public.english_tutor_turns enable row level security;
 -- Existing codes from the old app (students.json) so current students keep logging in.
 insert into public.english_students (code, level) values ('raw2026a', 'beginner'), ('raw2026b', 'advanced')
 on conflict (code) do nothing;
+
+-- Admin login throttle (failed attempts, hashed IP). Service role only.
+create table if not exists public.english_admin_fails (
+  ip_hash    text not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists english_admin_fails_idx on public.english_admin_fails (ip_hash, created_at desc);
+alter table public.english_admin_fails enable row level security;

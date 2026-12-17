@@ -3,6 +3,7 @@
 // Actions: login (code + WhatsApp) → signed token; chat (one tutor turn, JSON); progress (xp/streak).
 // Deploy: supabase functions deploy english-tutor --no-verify-jwt
 import { createClient } from 'npm:@supabase/supabase-js@2.45.4';
+import { adminAction, adminLogin } from './admin.ts';
 
 const MODEL = Deno.env.get('ENGLISH_GEMINI_MODEL') ?? 'gemini-flash-latest';
 const MAX_TOKENS = 1500;
@@ -37,8 +38,8 @@ async function hmac(data: string): Promise<string> {
   const key = await crypto.subtle.importKey('raw', enc.encode(SECRET), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
   return b64url(await crypto.subtle.sign('HMAC', key, enc.encode(data)));
 }
-async function makeToken(sid: string): Promise<string> {
-  const payload = b64url(enc.encode(JSON.stringify({ sid, exp: Date.now() + TOKEN_DAYS * 86400e3 })));
+async function makeToken(sid: string, ttlMs = TOKEN_DAYS * 86400e3): Promise<string> {
+  const payload = b64url(enc.encode(JSON.stringify({ sid, exp: Date.now() + ttlMs })));
   return `${payload}.${await hmac(payload)}`;
 }
 async function readToken(token: unknown): Promise<string | null> {
@@ -223,8 +224,19 @@ Deno.serve(async (req) => {
       const r = await login(body);
       return json(r.body, r.status, origin);
     }
+    if (body.action === 'admin_login') {
+      const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown';
+      const r = await adminLogin(db, body.password, ip);
+      if (!r.ok) return json({ ok: false, error: r.error }, r.status, origin);
+      return json({ ok: true, token: await makeToken('admin', 12 * 3600e3) }, 200, origin);
+    }
     const sid = await readToken(body.token);
-    const student = sid ? await getStudent(sid) : null;
+    if (body.action === 'admin') {
+      if (sid !== 'admin') return json({ ok: false, error: 'auth' }, 401, origin);
+      const r = await adminAction(db, body);
+      return json(r.body, r.status, origin);
+    }
+    const student = sid && sid !== 'admin' ? await getStudent(sid) : null;
     if (!student) return json({ ok: false, error: 'auth' }, 401, origin);
     const r = body.action === 'progress' ? await progress(student, body) : await chat(student, body);
     return json(r.body, r.status, origin);
