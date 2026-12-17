@@ -141,3 +141,8 @@ em { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 40
 
 @media (min-width: 700px) { .avatar-session { width: 150px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* teacher admin shortcut */
+.admin-lock { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 12px; z-index: 30; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); text-decoration: none; font-size: 1rem; opacity: .7; transition: opacity .2s; }
+.admin-lock:hover, .admin-lock:focus-visible { opacity: 1; }
+.home .topbar, .session .topbar, .pick .topbar { padding-right: 44px; }
