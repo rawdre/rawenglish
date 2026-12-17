@@ -61,34 +61,38 @@
     setTimeout(() => t.remove(), 3200);
   }
 
-  /* ---------- auth ---------- */
+  /* ---------- auth: same teacher password as /app/admin.html ---------- */
   async function initAuth() {
-    if (!cfg.supabaseUrl || !cfg.supabaseAnonKey || !cfg.loginEmail || !window.supabase) {
-      $('login').hidden = false;
-      $('login-status').textContent = 'Pipeline ainda não configurado (pipeline/config.js).';
-      $('login-form').hidden = true;
-      return;
-    }
-    sb = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey);
-    const { data } = await sb.auth.getSession();
-    const wantsLogin = new URLSearchParams(location.search).has('login');
-    if (!data.session && cfg.demoWithoutLogin && !wantsLogin && window.RawPipelineDemo) {
-      startDemo();
-      return;
-    }
-    sb.auth.onAuthStateChange((_event, session) => route(session));
-    route(data.session);
-
+    const API = window.RawPipelineApi;
+    const wantsDemo = new URLSearchParams(location.search).has('demo');
+    if (wantsDemo && window.RawPipelineDemo) { startDemo(); return; }
+    if (API.hasSession()) { startReal(); return; }
+    $('login').hidden = false;
     $('login-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const pass = $('login-pass');
       $('login-status').textContent = 'Entrando…';
-      // Password is verified by Supabase Auth (never stored in this code).
-      const { error } = await sb.auth.signInWithPassword({ email: cfg.loginEmail, password: pass.value });
+      const r = await API.login(pass.value);
       pass.value = '';
-      $('login-status').textContent = error ? 'Senha incorreta.' : '';
+      if (!r.ok) {
+        $('login-status').textContent = { password: 'Senha incorreta.', locked: 'Muitas tentativas. Espere 15 minutos.', network: 'Sem conexão.' }[r.error] || 'Não deu certo.';
+        return;
+      }
+      $('login-status').textContent = '';
+      startReal();
     });
-    $('btn-logout').addEventListener('click', () => sb.auth.signOut());
+  }
+
+  async function startReal() {
+    sb = window.RawPipelineApi.client();
+    started = true;
+    $('login').hidden = true;
+    $('app').hidden = false;
+    $('btn-logout').addEventListener('click', () => window.RawPipelineApi.logout());
+    bindApp();
+    await load();
+    setInterval(load, REFRESH_MS);
+    window.addEventListener('focus', load);
   }
 
   async function startDemo() {
@@ -104,25 +108,6 @@
   }
 
   let started = false;
-  async function route(session) {
-    const loggedIn = Boolean(session);
-    $('login').hidden = loggedIn;
-    $('app').hidden = !loggedIn;
-    if (!loggedIn || started) return;
-    const { data: admin } = await sb.from('english_lead_admins').select('email').maybeSingle();
-    if (!admin) {
-      $('app').hidden = true;
-      $('login').hidden = false;
-      $('login-status').textContent = 'Sem acesso ao pipeline.';
-      await sb.auth.signOut();
-      return;
-    }
-    started = true;
-    bindApp();
-    await load();
-    setInterval(load, REFRESH_MS);
-    window.addEventListener('focus', load);
-  }
 
   /* ---------- data ---------- */
   async function load() {

@@ -10,14 +10,14 @@
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="admin.css?v=1.1.0">
+  <link rel="stylesheet" href="admin.css?v=1.2.0">
 </head>
 <body>
   <!-- Login -->
   <main id="login" class="login" hidden>
     <img src="/assets/logo-raw.png" alt="Raw English" width="72" height="72">
     <h1>Pipeline de alunos</h1>
-    <p>Área restrita. Digite a senha.</p>
+    <p>Área do professor. Mesma senha do painel de alunos.</p>
     <form id="login-form">
       <input id="login-pass" type="password" required autocomplete="current-password" placeholder="Senha" aria-label="Senha">
       <button class="btn lime" type="submit">Entrar</button>
@@ -28,7 +28,7 @@
   <!-- App -->
   <div id="app" hidden>
     <header class="top">
-      <div class="brand"><img src="/assets/logo-raw.png" alt="" width="32" height="32"><strong>Pipeline</strong></div>
+      <nav class="tabs" aria-label="Área do professor"><a class="tab on" href="/pipeline/" aria-current="page">📋 Pipeline</a><a class="tab" href="/app/admin.html">👩‍🎓 Alunos</a></nav>
       <div class="goal" title="Meta: matrículas para a turma de fevereiro">
         <span>🎯 Meta fevereiro</span>
         <div class="meter"><i id="goal-bar"></i></div>
@@ -41,7 +41,7 @@
       </div>
     </header>
 
-    <p id="demo-banner" class="demo-banner" hidden>👀 <b>Modo demonstração</b> — leads fictícios para você testar à vontade (arrastar, anotar, WhatsApp). Os leads reais ficam guardados e trancados até ligarmos o login.</p>
+    <p id="demo-banner" class="demo-banner" hidden>👀 <b>Modo demonstração</b> — leads fictícios para você testar à vontade (arrastar, anotar, WhatsApp). Abra sem <code>?demo</code> para ver os leads reais.</p>
     <section class="stats" id="stats" aria-label="Resumo"></section>
     <section class="board" id="board" aria-label="Funil"></section>
     <p class="muted foot">Atualiza sozinho a cada minuto · <span id="last-sync"></span></p>
@@ -70,9 +70,8 @@
     </form>
   </dialog>
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
-  <script src="config.js?v=1.1.0"></script>
-  <script src="demo.js?v=1.1.0"></script>
-  <script src="admin.js?v=1.1.0"></script>
+  <script src="api.js?v=1.2.0"></script>
+  <script src="demo.js?v=1.2.0"></script>
+  <script src="admin.js?v=1.2.0"></script>
 </body>
 </html>

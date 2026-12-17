@@ -10,12 +10,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tutor.css?v=2.2.0">
-  <link rel="stylesheet" href="admin.css?v=2.2.0">
+  <link rel="stylesheet" href="admin.css?v=2.3.0">
 </head>
 <body>
   <main id="a-login" class="screen login" hidden>
     <div class="avatar avatar-lg"><img src="/assets/mascot-lg.webp" alt="" width="220" height="220"></div>
-    <h1>Painel do <em>professor</em></h1>
+    <h1>Área do <em>professor</em></h1>
+    <p class="muted">Alunos do Tutor IA e pipeline de leads.</p>
     <form id="a-login-form" class="stack">
       <label>Senha<input id="a-pass" type="password" autocomplete="current-password" required></label>
       <button class="btn btn-lime btn-xl" type="submit">Entrar</button>
@@ -25,7 +26,7 @@
 
   <main id="a-app" class="screen admin" hidden>
     <header class="topbar">
-      <h2 class="a-title">👩‍🎓 Alunos do Tutor IA</h2>
+      <nav class="tabs" aria-label="Área do professor"><a class="tab" href="/pipeline/">📋 Pipeline</a><a class="tab on" href="/app/admin.html" aria-current="page">👩‍🎓 Alunos</a></nav>
       <button id="a-logout" class="link" type="button">Sair</button>
     </header>
 
@@ -54,6 +55,6 @@
     <div id="a-turns-body"></div>
   </dialog>
 
-  <script src="admin.js?v=2.2.0"></script>
+  <script src="admin.js?v=2.3.0"></script>
 </body>
 </html>

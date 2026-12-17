@@ -33,3 +33,7 @@ option { color: #0b1626; }
 .a-turn .u { color: #9cc3ff; margin: 4px 0; }
 .a-turn .c { color: var(--lime); margin: 4px 0 0; }
 @media (max-width: 640px) { .a-grid { grid-template-columns: 1fr; } }
+.tabs { display: flex; gap: 6px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); border-radius: 999px; padding: 4px; }
+.tab { padding: 8px 14px; border-radius: 999px; color: inherit; text-decoration: none; font-weight: 600; font-size: .9rem; opacity: .75; }
+.tab.on { background: #c5f23a; color: #0b1626; opacity: 1; }
+.tab:hover { opacity: 1; }

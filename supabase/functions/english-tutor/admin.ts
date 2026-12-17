@@ -2,6 +2,8 @@
 import type { SupabaseClient } from 'npm:@supabase/supabase-js@2.45.4';
 
 const LEVELS = new Set(['beginner', 'intermediate', 'advanced']);
+const LEAD_FIELDS = new Set(['stage', 'next_followup', 'value_month', 'lost_reason', 'temperature']);
+const EVENT_KINDS = new Set(['nota', 'whatsapp', 'ligacao']);
 const MAX_FAILS = 8;
 const LOCK_MIN = 15;
 
@@ -96,6 +98,39 @@ export async function adminAction(db: SupabaseClient, body: Record<string, unkno
       const { data } = await db.from('english_tutor_turns').select('created_at, mode, topic, user_text, reply, correction')
         .eq('student_id', String(body.id ?? '')).order('created_at', { ascending: false }).limit(40);
       return { status: 200, body: { ok: true, turns: data ?? [] } };
+    }
+    /* ----- lead pipeline (same admin password) ----- */
+    case 'leads_list': {
+      const { data, error } = await db.from('english_leads').select('*').order('created_at', { ascending: false }).limit(500);
+      return error ? { status: 500, body: { ok: false, error: 'db' } } : { status: 200, body: { ok: true, data } };
+    }
+    case 'lead_update': {
+      const patch = Object.fromEntries(Object.entries((body.patch ?? {}) as Record<string, unknown>).filter(([k]) => LEAD_FIELDS.has(k)));
+      if (!body.id || !Object.keys(patch).length) return { status: 422, body: { ok: false, error: 'input' } };
+      const { error } = await db.from('english_leads').update(patch).eq('id', String(body.id));
+      return error ? { status: 500, body: { ok: false, error: error.message } } : { status: 200, body: { ok: true } };
+    }
+    case 'lead_insert': {
+      const row = (body.row ?? {}) as Record<string, unknown>;
+      const digits = String(row.whatsapp ?? '').replace(/\D/g, '');
+      const whatsapp = digits.length <= 11 ? `55${digits}` : digits;
+      const name = String(row.name ?? '').trim().slice(0, 80);
+      if (name.length < 2 || !/^[0-9]{12,13}$/.test(whatsapp)) return { status: 422, body: { ok: false, error: 'input' } };
+      const { error } = await db.from('english_leads').insert({
+        name, whatsapp, source: String(row.source ?? 'manual').slice(0, 40), interest: row.interest ? String(row.interest).slice(0, 120) : null,
+      });
+      if (error) return { status: error.code === '23505' ? 409 : 500, body: { ok: false, error: error.code === '23505' ? 'duplicate' : 'db', code: error.code } };
+      return { status: 200, body: { ok: true } };
+    }
+    case 'events_list': {
+      const { data } = await db.from('english_lead_events').select('*').eq('lead_id', String(body.lead_id ?? '')).order('created_at', { ascending: false }).limit(50);
+      return { status: 200, body: { ok: true, data: data ?? [] } };
+    }
+    case 'event_insert': {
+      const kind = String(body.kind ?? '');
+      if (!EVENT_KINDS.has(kind) || !body.lead_id) return { status: 422, body: { ok: false, error: 'input' } };
+      const { error } = await db.from('english_lead_events').insert({ lead_id: String(body.lead_id), kind, body: String(body.text ?? '').slice(0, 2000) });
+      return error ? { status: 500, body: { ok: false, error: 'db' } } : { status: 200, body: { ok: true } };
     }
     default:
       return { status: 400, body: { ok: false, error: 'op' } };
