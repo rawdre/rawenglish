@@ -1,6 +1,6 @@
 /* RAW English site service worker — network-first for pages, cache-first for static assets.
  * Scope "/" ; /app/ keeps its own worker (more specific scope wins there). */
-const VERSION = 'raw-site-v2.2.1';
+const VERSION = 'raw-site-v2.2.2';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -15,8 +15,27 @@ const PRECACHE = [
   '/assets/hero-poster.webp',
 ];
 
+/* Books work fully offline once installed. */
+const BOOKS_PRECACHE = [
+  '/books/',
+  '/books/books.css?v=1.0.0',
+  '/books/books.js?v=1.0.0',
+  '/books/js/core.js?v=1.0.0',
+  '/books/js/views.js?v=1.0.0',
+  '/books/js/sheet.js?v=1.0.0',
+  '/books/js/practice.js?v=1.0.0',
+  '/books/data/book1.json',
+  '/books/data/book2.json',
+  '/books/data/book3.json',
+  '/assets/lang.js?v=2.2.0',
+];
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(VERSION).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches.open(VERSION)
+      .then((c) => c.addAll(PRECACHE).then(() => c.addAll(BOOKS_PRECACHE).catch(() => { /* books optional */ })))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (event) => {

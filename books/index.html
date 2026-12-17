@@ -12,6 +12,11 @@
   <meta property="og:description" content="Book One, Two e Three: palavras, frases e expressões com áudio, imagens e flashcards.">
   <meta property="og:image" content="https://rawenglish.com.br/assets/hero-poster.webp">
   <link rel="icon" href="../assets/logo-raw.png" type="image/png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Raw Books">
+  <meta name="theme-color" content="#0b1626">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
@@ -27,6 +32,7 @@
       <span>Raw English<small data-i18n="ui.brandSub">Livros interativos</small></span>
     </a>
     <div class="bk-tools">
+      <button class="bk-back" type="button" data-install hidden data-i18n="ui.install">📲 Instalar</button>
       <a class="bk-back" href="../" data-i18n="ui.site">← Site</a>
       <div data-lang-toggle></div>
     </div>
@@ -62,6 +68,7 @@
   window.RAW_I18N = {
     __title: 'Raw English Books — Book One, Two and Three online',
     'ui.skip': 'Skip to content',
+    'ui.install': '📲 Install',
     'ui.brandSub': 'Interactive books',
     'ui.site': '← Website',
     'ui.loading': 'Loading…',
@@ -77,5 +84,6 @@
 <script src="js/sheet.js?v=1.0.0" defer></script>
 <script src="js/practice.js?v=1.0.0" defer></script>
 <script src="books.js?v=1.0.0" defer></script>
+<script src="../assets/pwa.js?v=2.2.1" defer></script>
 </body>
 </html>
