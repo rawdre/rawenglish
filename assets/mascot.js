@@ -47,7 +47,7 @@
       en: 'Payment is via PIX. The trial class is only paid after André confirms your time.',
       actions: ['agendar'] },
     { keys: ['iniciante', 'zero', 'nunca estudei', 'nao sei nada', 'basico', 'beginner', 'never studied', 'from scratch'],
-      pt: 'Serve, sim! Muita gente começa do zero. A avaliação define o seu nível, e o Tutor de IA tem um modo iniciante que explica tudo em português. Ninguém fica perdido.',
+      pt: 'Serve, sim! Muita gente começa do zero. A avaliação define o seu nível, e com iniciante o Tutor de IA fala devagar, com inglês bem simples, imagens e frases para repetir — sem tradução, que é o que destrava de verdade. Ninguém fica perdido.',
       en: 'Absolutely! Many people start from zero. The assessment sets your level, and the AI Tutor has a beginner mode. Nobody gets lost.',
       actions: ['avaliacao', 'agendar'] },
     { keys: ['nivel', 'avaliacao', 'teste de nivel', 'meu nivel', 'prova', 'level', 'assessment', 'placement'],

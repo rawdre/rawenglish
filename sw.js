@@ -1,6 +1,6 @@
 /* RAW English site service worker — network-first for pages, cache-first for static assets.
  * Scope "/" ; /app/ keeps its own worker (more specific scope wins there). */
-const VERSION = 'raw-site-v2.3.4';
+const VERSION = 'raw-site-v2.3.5';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -9,7 +9,7 @@ const PRECACHE = [
   '/assets/leads.js?v=2.3.1',
   '/assets/lang.js?v=2.2.1',
   '/assets/i18n-index.js?v=2.3.3',
-  '/assets/mascot.js?v=2.3.0',
+  '/assets/mascot.js?v=2.3.4',
   '/assets/pwa.js?v=2.2.1',
   '/assets/logo-raw.png',
   '/assets/mascot.webp',
