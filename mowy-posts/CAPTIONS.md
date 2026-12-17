@@ -1,78 +1,64 @@
 # Money On Your Way — Instagram Post Captions
 
 ## POST 1: "Need Capital" (post1.html)
-💰 Stop letting cash flow hold your business back.
+💰 Stop letting money hold your business back.
 
 Whether you need $5K or $5M — we connect you with 50+ lenders competing for YOUR business.
 
-✅ Fast approval
-✅ Funding in as little as 24 hours  
-✅ Checking your rate won't affect your credit score
+✅ No credit score impact to apply
+✅ Funding in as fast as 24 hours
+✅ Free consultation
 
-👉 Link in bio or call (508) 561-2986
+Your next chapter starts with a phone call.
+📞 (508) 561-2986
+🔗 Link in bio
 
-#BusinessFunding #SmallBusinessLoans #BusinessCapital #Entrepreneur #BusinessGrowth #WorkingCapital #SBALoan #BusinessOwner #StartupFunding #MoneyOnYourWay #BusinessFinancing #FundYourDream
+#BusinessFunding #SmallBusinessLoans #Entrepreneur #BusinessGrowth #WorkingCapital #SBALoan #BusinessOwner #Funding #StartupFunding #MoneyOnYourWay
 
 ---
 
 ## POST 2: "6 Ways to Fund" (post2.html)
-🏢 Not sure which funding option is right for your business?
+🏗️💵📋🏛️🏠📄 Six paths to fund your business — which one fits you?
 
-We offer 6 different solutions — and our specialists match you with the BEST one:
+Whether it's equipment financing, working capital, SBA loans, or real estate funding — we've got the lender for you.
 
-🏗️ Equipment Financing
-💵 Working Capital
-📋 Term Loans
-🏛️ SBA Loans
-🏠 Real Estate Funding
-📄 Invoice Factoring
+The best part? You apply ONCE, and we match you with the best option from 50+ lenders.
 
-Every business is different. Let's find YOUR perfect fit.
+Stop shopping around. Let the money come to YOU.
 
 📞 Free consultation: (508) 561-2986
-🌐 moneyonyourway.com
+🔗 moneyonyourway.com
 
-#BusinessLoans #EquipmentFinancing #SBALoan #WorkingCapital #RealEstateInvesting #InvoiceFactoring #SmallBusiness #BusinessFunding #Entrepreneur #GrowYourBusiness #MoneyOnYourWay
+#BusinessLoans #EquipmentFinancing #SBALoan #RealEstateInvesting #InvoiceFactoring #LineOfCredit #SmallBusiness #Entrepreneur #BusinessFunding
 
 ---
 
 ## POST 3: "3 Easy Steps" (post3.html)
-⚡ Getting business funding shouldn't be complicated.
+⚡ Getting funded shouldn't feel like pulling teeth.
 
-With us, it's literally 3 steps:
+Step 1️⃣ Apply online (takes 2 minutes)
+Step 2️⃣ Review your options (multiple offers)
+Step 3️⃣ Get funded (as fast as 24 hours)
 
-1️⃣ Apply online (takes 2 minutes)
-2️⃣ Review your options (multiple offers)
-3️⃣ Get funded (as fast as 24 hours)
+No mountains of paperwork. No waiting weeks for an answer. No runaround.
 
-No mountains of paperwork. No weeks of waiting. No BS.
+Your business needs capital NOW — not next month.
 
-Your business deserves capital that moves as fast as you do.
-
-👉 Apply free: moneyonyourway.com
 📞 (508) 561-2986
+🔗 Link in bio
 
-#BusinessFunding #FastApproval #SmallBusinessLoans #Entrepreneur #BusinessCapital #EasyLoans #BusinessGrowth #Funding #MoneyOnYourWay #ApplyNow
+#BusinessFunding #QuickLoans #SmallBusinessOwner #Entrepreneur #BusinessCapital #GrowYourBusiness #FundingMadeEasy #MoneyOnYourWay
 
 ---
 
 ## POST 4: "Testimonial" (post4.html)
-⭐⭐⭐⭐⭐
+⭐⭐⭐⭐⭐ Real results. Real businesses. Real fast.
 
-"I needed equipment financing fast. Money On Your Way got me approved in 48 hours with a rate lower than my bank offered."
+We've helped 10,000+ businesses get the capital they need to grow. Equipment, working capital, real estate — whatever your business needs.
 
-This is what happens when you have 50+ lenders competing for your business instead of begging ONE bank.
-
-Join 10,000+ businesses we've helped fund.
+What's YOUR business waiting for?
 
 📞 (508) 561-2986
-🌐 moneyonyourway.com
+🔗 moneyonyourway.com
 
-#CustomerReview #BusinessFunding #EquipmentFinancing #SmallBusiness #Testimonial #BusinessLoans #Entrepreneur #FiveStars #MoneyOnYourWay #TrustedPartner
-
----
-
-## POSTING SCHEDULE (2x daily)
-- **Morning post (9:00 AM EST):** Educational/value (Posts 2, 3)
-- **Afternoon post (5:00 PM EST):** CTA/testimonial (Posts 1, 4)
-- Rotate through these, create new ones weekly
+#CustomerReview #BusinessSuccess #FundingSuccess #SmallBusiness #Entrepreneur #BusinessLoans #SuccessStory #MoneyOnYourWay
