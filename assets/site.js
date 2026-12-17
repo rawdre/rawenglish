@@ -13,13 +13,13 @@
   };
 
   const TIPS = [
-    { wrong: 'I have 30 years.', right: "I'm 30.", why: 'Idade em inglês é com TO BE, não com TO HAVE.' },
-    { wrong: 'I am agree.', right: 'I agree.', why: '"Agree" já é verbo. Não precisa do "am".' },
-    { wrong: 'Can I make a question?', right: 'Can I ask a question?', why: 'Pergunta se "ask", não se "make".' },
-    { wrong: 'Actually I live in Brasília.', right: 'Currently, I live in Brasília.', why: '"Actually" = na verdade. Atualmente = "currently".' },
-    { wrong: 'Explain me, please.', right: 'Explain it to me, please.', why: 'Explain + TO + pessoa. Sempre.' },
-    { wrong: 'I pretend to travel.', right: 'I plan to travel.', why: '"Pretend" = fingir. Pretender = "plan" ou "intend".' },
-    { wrong: 'I went to the library to buy a book.', right: 'I went to the bookstore.', why: 'Library = biblioteca. Livraria = bookstore.' },
+    { wrong: 'I have 30 years.', right: "I'm 30.", why: 'Idade em inglês é com TO BE, não com TO HAVE.', whyEn: 'Age uses TO BE, not TO HAVE.' },
+    { wrong: 'I am agree.', right: 'I agree.', why: '"Agree" já é verbo. Não precisa do "am".', whyEn: '"Agree" is already a verb. No "am" needed.' },
+    { wrong: 'Can I make a question?', right: 'Can I ask a question?', why: 'Pergunta se "ask", não se "make".', whyEn: 'You ASK a question, you don’t MAKE one.' },
+    { wrong: 'Actually I live in Brasília.', right: 'Currently, I live in Brasília.', why: '"Actually" = na verdade. Atualmente = "currently".', whyEn: '"Actually" means "in fact". For "now", say "currently".' },
+    { wrong: 'Explain me, please.', right: 'Explain it to me, please.', why: 'Explain + TO + pessoa. Sempre.', whyEn: 'Explain + TO + person. Always.' },
+    { wrong: 'I pretend to travel.', right: 'I plan to travel.', why: '"Pretend" = fingir. Pretender = "plan" ou "intend".', whyEn: '"Pretend" means to fake it. Use "plan" or "intend".' },
+    { wrong: 'I went to the library to buy a book.', right: 'I went to the bookstore.', why: 'Library = biblioteca. Livraria = bookstore.', whyEn: 'You borrow at a library. You buy at a bookstore.' },
   ];
 
   const BUBBLES = [
@@ -27,6 +27,8 @@
     { pt: 'Vou me atrasar 5 minutos.', en: "I'm running 5 minutes late." },
     { pt: 'Pode repetir mais devagar?', en: 'Could you say that again, a bit slower?' },
   ];
+
+  const tr = (pt, en) => (window.RawLang ? window.RawLang.t(pt, en) : pt);
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -87,8 +89,8 @@
     let i = 0;
     const show = () => {
       const pair = BUBBLES[i % BUBBLES.length];
-      const q = makeBubble('Você pensa', pair.pt, false);
-      const a = makeBubble('Você fala', pair.en, true);
+      const q = makeBubble(tr('Você pensa', 'You think'), pair.pt, false);
+      const a = makeBubble(tr('Você fala', 'You say'), pair.en, true);
       host.replaceChildren(q, a);
       requestAnimationFrame(() => {
         q.classList.add('show');
@@ -122,7 +124,7 @@
     right.textContent = tip.right;
     const why = document.createElement('p');
     why.className = 'why';
-    why.textContent = tip.why;
+    why.textContent = tr(tip.why, tip.whyEn);
     a.append(top, wrong, right, why);
     return a;
   }
@@ -135,10 +137,10 @@
     a.rel = 'noopener';
     const right = document.createElement('p');
     right.className = 'right';
-    right.textContent = 'Uma dica nova toda semana.';
+    right.textContent = tr('Uma dica nova toda semana.', 'A new tip every week.');
     const btn = document.createElement('span');
     btn.className = 'btn btn-lime';
-    btn.textContent = 'Seguir no Instagram';
+    btn.textContent = tr('Seguir no Instagram', 'Follow on Instagram');
     a.append(right, btn);
     return a;
   }
@@ -147,10 +149,14 @@
     const track = document.getElementById('ig-track');
     const dotsHost = document.getElementById('ig-dots');
     if (!track) return;
-    const cards = [...TIPS.map(makeTipCard), makeFollowCard()];
+    let cards = [...TIPS.map(makeTipCard), makeFollowCard()];
     track.replaceChildren(...cards);
     const dots = cards.map(() => document.createElement('i'));
     dotsHost.replaceChildren(...dots);
+    document.addEventListener('rawlang', () => {
+      cards = [...TIPS.map(makeTipCard), makeFollowCard()];
+      track.replaceChildren(...cards);
+    });
 
     const step = () => (cards[0].getBoundingClientRect().width + 16);
     document.querySelectorAll('[data-ig]').forEach((btn) => {
@@ -222,12 +228,12 @@
       if (data._gotcha) return; // bot
       delete data._gotcha;
       const digits = (data.WhatsApp || '').replace(/\D/g, '');
-      if (!data.Nome || data.Nome.trim().length < 2) { status.textContent = 'Por favor, preencha seu nome.'; form.Nome.focus(); return; }
-      if (digits.length < 10 || digits.length > 13) { status.textContent = 'Confira seu WhatsApp com DDD, ex.: (61) 9 9999-9999.'; form.WhatsApp.focus(); return; }
-      if (!document.getElementById('f-lgpd').checked) { status.textContent = 'Marque a autorização de contato para continuar.'; return; }
+      if (!data.Nome || data.Nome.trim().length < 2) { status.textContent = tr('Por favor, preencha seu nome.', 'Please enter your name.'); form.Nome.focus(); return; }
+      if (digits.length < 10 || digits.length > 13) { status.textContent = tr('Confira seu WhatsApp com DDD, ex.: (61) 9 9999-9999.', 'Check your WhatsApp number with area code, e.g. (61) 9 9999-9999.'); form.WhatsApp.focus(); return; }
+      if (!document.getElementById('f-lgpd').checked) { status.textContent = tr('Marque a autorização de contato para continuar.', 'Please tick the contact consent to continue.'); return; }
 
       btn.disabled = true;
-      btn.textContent = 'Enviando…';
+      btn.textContent = tr('Enviando…', 'Sending…');
       status.textContent = '';
       const summary = `Olá André! Acabei de preencher o site.\nNome: ${data.Nome}\nQuero: ${data.Interesse}\nNível: ${data.Nivel}\nMelhor horário: ${data.Periodo}${data.Objetivo ? `\nObjetivo: ${data.Objetivo}` : ''}`;
       const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(summary)}`;
@@ -237,8 +243,8 @@
         form.replaceChildren(buildSuccess(data.Nome, waUrl));
       } catch (err) {
         btn.disabled = false;
-        btn.textContent = 'Quero reservar meu horário';
-        status.replaceChildren(document.createTextNode('Não conseguimos enviar agora. '), Object.assign(document.createElement('a'), { href: waUrl, target: '_blank', rel: 'noopener', textContent: 'Envie pelo WhatsApp →' }));
+        btn.textContent = tr('Quero reservar meu horário', 'Book my spot');
+        status.replaceChildren(document.createTextNode(tr('Não conseguimos enviar agora. ', 'We couldn’t send it right now. ')), Object.assign(document.createElement('a'), { href: waUrl, target: '_blank', rel: 'noopener', textContent: tr('Envie pelo WhatsApp →', 'Send via WhatsApp →') }));
       }
     });
   }
@@ -247,15 +253,15 @@
     const wrap = document.createElement('div');
     wrap.className = 'form-success';
     const h = document.createElement('h3');
-    h.textContent = `Recebido, ${name.split(' ')[0]}! ✅`;
+    h.textContent = tr(`Recebido, ${name.split(' ')[0]}! ✅`, `Got it, ${name.split(' ')[0]}! ✅`);
     const p = document.createElement('p');
-    p.textContent = 'O André vai te chamar em até 24 h úteis para confirmar seu horário. Quer adiantar? Mande seus dados direto no WhatsApp:';
+    p.textContent = tr('O André vai te chamar em até 24 h úteis para confirmar seu horário. Quer adiantar? Mande seus dados direto no WhatsApp:', 'André will reach out within 24 business hours to confirm your time. Want to speed it up? Send your details on WhatsApp:');
     const a = document.createElement('a');
     a.className = 'btn btn-lime';
     a.href = waUrl;
     a.target = '_blank';
     a.rel = 'noopener';
-    a.textContent = 'Enviar no WhatsApp';
+    a.textContent = tr('Enviar no WhatsApp', 'Send on WhatsApp');
     wrap.append(h, p, a);
     return wrap;
   }

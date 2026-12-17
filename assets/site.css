@@ -198,7 +198,11 @@ section { padding-block: var(--space-section); }
 .timeline .yr { font-size: clamp(2.2rem, 1.6rem + 2vw, 3.2rem); font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
 .timeline .yr.serif { font-weight: 400; color: var(--blue); }
 .timeline p { color: var(--muted); font-size: .96rem; }
-.timeline img { border-radius: 14px; aspect-ratio: 4/3; object-fit: cover; margin-top: auto; }
+.timeline li { padding: 12px 12px 22px; }
+.timeline li > .yr, .timeline li > p { padding-inline: 10px; }
+.timeline img { width: 100%; height: auto; border-radius: 14px; aspect-ratio: 4/3; object-fit: cover; order: -1; margin-bottom: 6px; transition: transform .8s var(--ease); }
+.timeline li { overflow: hidden; }
+.timeline li:hover img { transform: scale(1.03); }
 .timeline li.now { background: var(--ink); color: var(--white); }
 .timeline li.now p { color: rgba(255,255,255,.7); }
 .timeline li.now .yr { color: var(--lime); }
@@ -401,3 +405,18 @@ footer { background: var(--ink); color: rgba(255,255,255,.6); padding: 48px 0 11
   .ticket { grid-template-columns: 1fr; }
   .ticket-price { border-right: 0; border-bottom: 2px dashed rgba(11,22,38,.35); }
 }
+
+/* Header tools: language toggle + hamburger */
+.nav-tools { display: flex; align-items: center; gap: 10px; }
+.nav-links + .nav-tools { margin-left: 18px; }
+nav[aria-label="Menu"] { margin-left: auto; }
+
+/* Install card */
+.install-card { display: grid; grid-template-columns: auto 1fr; gap: clamp(20px, 4vw, 48px); align-items: center; background: var(--lime); color: var(--ink); border-radius: clamp(28px, 4vw, 48px); padding: clamp(24px, 4vw, 56px); }
+.install-card img { width: clamp(120px, 18vw, 220px); height: auto; filter: drop-shadow(0 18px 24px rgba(11,22,38,.3)); animation: bob 3.2s ease-in-out infinite; }
+.install-card .eyebrow, .install-card .lead { color: rgba(11,22,38,.75); }
+.install-card .h2 { margin: 10px 0 12px; }
+.install-card .btn-lime { background: var(--ink); color: var(--white); box-shadow: none; }
+.install-help { margin-top: 14px; font-weight: 600; background: rgba(255,255,255,.6); padding: 12px 16px; border-radius: 14px; }
+.install-btn { margin-top: 16px; }
+@media (max-width: 560px) { .install-card { grid-template-columns: 1fr; text-align: left; } .install-card img { width: 120px; } }

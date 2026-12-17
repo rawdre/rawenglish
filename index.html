@@ -12,12 +12,16 @@
   <meta property="og:description" content="Aulas ao vivo com André Raw + Tutor de IA 24/7. Turma de Fevereiro: vagas limitadas. Avaliação gratuita.">
   <meta property="og:image" content="https://rawenglish.com.br/assets/hero-poster.webp">
   <meta property="og:url" content="https://rawenglish.com.br/">
-  <link rel="icon" href="assets/logo-raw.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Raw English">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/hero-poster.webp">
-  <link rel="stylesheet" href="assets/site.css?v=2.1.0">
+  <link rel="stylesheet" href="assets/site.css?v=2.2.1">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"EducationalOrganization","name":"Raw English Consultant","url":"https://rawenglish.com.br/","logo":"https://rawenglish.com.br/assets/logo-raw.png","telephone":"+55-61-99822-9223","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"},"sameAs":["https://instagram.com/rawenglishconsultant","https://fb.com/RawEnglishConsultant"],"founder":{"@type":"Person","name":"André Raw"}}
   </script>
@@ -26,34 +30,38 @@
 
 <header class="site-header" id="top">
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Raw English — início">
+    <a class="brand" href="#top" aria-label="Raw English">
       <img src="assets/logo-raw.png" alt="" width="64" height="42">
-      <span>Raw English<small>com André Raw</small></span>
+      <span>Raw English<small data-i18n="brand.sub">com André Raw</small></span>
     </a>
-    <nav aria-label="Navegação principal">
+    <nav aria-label="Menu">
       <ul class="nav-links">
-        <li><a href="#metodo">Método</a></li>
-        <li><a href="#avaliacao">Avaliação grátis</a></li>
-        <li><a href="#andre">O professor</a></li>
-        <li><a href="#planos">Planos</a></li>
-        <li><a href="#empresas">Empresas</a></li>
-        <li><a class="btn btn-lime" href="#agendar">Agendar aula</a></li>
+        <li><a href="#metodo" data-i18n="nav.method">Método</a></li>
+        <li><a href="#avaliacao" data-i18n="nav.assess">Avaliação grátis</a></li>
+        <li><a href="#andre" data-i18n="nav.teacher">O professor</a></li>
+        <li><a href="#planos" data-i18n="nav.plans">Planos</a></li>
+        <li><a href="#empresas" data-i18n="nav.biz">Empresas</a></li>
+        <li><a class="btn btn-lime" href="#agendar" data-i18n="nav.cta">Agendar aula</a></li>
       </ul>
     </nav>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    <div class="nav-tools">
+      <div data-lang-toggle></div>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
 <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <a href="#metodo">O <em class="serif">método</em></a>
-  <a href="#avaliacao">Avaliação <em class="serif">grátis</em></a>
-  <a href="#agendar">Aula <em class="serif">experimental</em></a>
-  <a href="#andre">O professor</a>
-  <a href="#planos">Planos</a>
-  <a href="#instagram">Dicas</a>
-  <a href="#empresas">Para empresas</a>
-  <a href="#faq">Dúvidas</a>
-  <a class="btn btn-lime" data-wa="vaga" href="#">Garantir vaga no WhatsApp</a>
+  <a href="#metodo" data-i18n="m.method">O <em class="serif">método</em></a>
+  <a href="#avaliacao" data-i18n="m.assess">Avaliação <em class="serif">grátis</em></a>
+  <a href="#agendar" data-i18n="m.trial">Aula <em class="serif">experimental</em></a>
+  <a href="#andre" data-i18n="nav.teacher">O professor</a>
+  <a href="#planos" data-i18n="nav.plans">Planos</a>
+  <a href="#instagram" data-i18n="m.tips">Dicas</a>
+  <a href="#empresas" data-i18n="m.biz">Para empresas</a>
+  <a href="#faq" data-i18n="m.faq">Dúvidas</a>
+  <button class="btn btn-ghost install-btn" type="button" data-install hidden data-i18n="install">📲 Instalar o app</button>
+  <a class="btn btn-lime" data-wa="vaga" href="#" data-i18n="cta.waSpot">Garantir vaga no WhatsApp</a>
 </div>
 
 <main>
@@ -66,18 +74,18 @@
     </div>
     <div class="wrap hero-grid">
       <div>
-        <span class="pill"><i></i> Turma de Fevereiro 2027 · matrículas abertas</span>
-        <h1 id="hero-title">Você entende inglês. Agora vai <span class="serif">falar.</span></h1>
-        <p class="sub">Aulas ao vivo com André Raw, professor desde 2000 que viveu 18 anos nos EUA, e um Tutor de IA que treina com você todos os dias, entre uma aula e outra.</p>
+        <span class="pill"><i></i> <span data-i18n="hero.pill">Turma de Fevereiro 2027 · matrículas abertas</span></span>
+        <h1 id="hero-title" data-i18n="hero.title">Você entende inglês. Agora vai <span class="serif">falar.</span></h1>
+        <p class="sub" data-i18n="hero.sub">Aulas ao vivo com André Raw, professor desde 2000 que viveu 18 anos nos EUA, e um Tutor de IA que treina com você todos os dias, entre uma aula e outra.</p>
         <div class="hero-ctas">
-          <a class="btn btn-lime" href="#avaliacao">Fazer avaliação gratuita
+          <a class="btn btn-lime" href="#avaliacao"><span data-i18n="cta.assess">Fazer avaliação gratuita</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-ghost" data-wa="geral" href="#">Falar com o André</a>
+          <a class="btn btn-ghost" data-wa="geral" href="#" data-i18n="cta.talk">Falar com o André</a>
         </div>
         <div class="hero-proof">
-          <span><b>26 anos</b> ensinando, sem nunca ficar sem alunos</span>
-          <span><b>18 anos</b> vivendo nos EUA</span>
-          <span><b>100% online</b>, ao vivo</span>
+          <span data-i18n="hero.p1"><b>26 anos</b> ensinando, sem nunca ficar sem alunos</span>
+          <span data-i18n="hero.p2"><b>18 anos</b> vivendo nos EUA</span>
+          <span data-i18n="hero.p3"><b>100% online</b>, ao vivo</span>
         </div>
       </div>
       <div class="bubbles" aria-hidden="true" id="bubbles"></div>
@@ -95,17 +103,17 @@
   <section aria-labelledby="pain-title">
     <div class="wrap pain-grid">
       <figure class="photo reveal" style="aspect-ratio:4/3">
-        <img src="assets/reuniao.webp" alt="Profissional brasileiro falando inglês com confiança numa reunião por vídeo" loading="lazy" width="1600" height="900">
-        <figcaption>A reunião em que você não trava.</figcaption>
+        <img src="assets/reuniao.webp" alt="Profissional brasileiro falando inglês numa reunião por vídeo" loading="lazy" width="1600" height="900">
+        <figcaption data-i18n="pain.cap">A reunião em que você não trava.</figcaption>
       </figure>
       <div class="reveal">
-        <span class="eyebrow">Se isso é você</span>
-        <h2 class="h2" id="pain-title">Anos de curso e na hora H, <span class="serif">trava?</span></h2>
-        <p class="lead">O problema não é falta de inteligência nem de esforço. É que ninguém te colocou para <b>falar de verdade</b>, toda semana, com alguém que corrige na hora.</p>
+        <span class="eyebrow" data-i18n="pain.eyebrow">Se isso é você</span>
+        <h2 class="h2" id="pain-title" data-i18n="pain.title">Anos de curso e na hora H, <span class="serif">trava?</span></h2>
+        <p class="lead" data-i18n="pain.lead">O problema não é falta de inteligência nem de esforço. É que ninguém te colocou para <b>falar de verdade</b>, toda semana, com alguém que corrige na hora.</p>
         <ul class="pain-list">
-          <li><span class="n">i.</span><div><b>Entende série, mas não consegue responder</b><span>O ouvido está pronto. A boca ainda não.</span></div></li>
-          <li><span class="n">ii.</span><div><b>Monta a frase em português e traduz</b><span>Por isso demora, e o assunto já mudou.</span></div></li>
-          <li><span class="n">iii.</span><div><b>Tem vergonha de errar na frente dos outros</b><span>Turma pequena e IA para treinar sem julgamento.</span></div></li>
+          <li><span class="n">i.</span><div data-i18n="pain.1"><b>Entende série, mas não consegue responder</b><span>O ouvido está pronto. A boca ainda não.</span></div></li>
+          <li><span class="n">ii.</span><div data-i18n="pain.2"><b>Monta a frase em português e traduz</b><span>Por isso demora, e o assunto já mudou.</span></div></li>
+          <li><span class="n">iii.</span><div data-i18n="pain.3"><b>Tem vergonha de errar na frente dos outros</b><span>Turma pequena e IA para treinar sem julgamento.</span></div></li>
         </ul>
       </div>
     </div>
@@ -114,32 +122,32 @@
   <!-- METHOD -->
   <section class="method" id="metodo" aria-labelledby="method-title">
     <div class="wrap">
-      <span class="eyebrow">O método RAW</span>
-      <h2 class="h2 reveal" id="method-title">Professor de verdade <span class="serif">+</span> treino todo dia.</h2>
-      <p class="lead reveal">Duas aulas ao vivo por semana para aprender e destravar. O Tutor de IA para não esquecer nada entre uma aula e outra.</p>
+      <span class="eyebrow" data-i18n="method.eyebrow">O método RAW</span>
+      <h2 class="h2 reveal" id="method-title" data-i18n="method.title">Professor de verdade <span class="serif">+</span> treino todo dia.</h2>
+      <p class="lead reveal" data-i18n="method.lead">Duas aulas ao vivo por semana para aprender e destravar. O Tutor de IA para não esquecer nada entre uma aula e outra.</p>
       <div class="bento">
         <article class="tile has-img t-a reveal">
           <img src="assets/aula-online.webp" alt="Aluna rindo durante aula de inglês online ao vivo" loading="lazy" width="1600" height="1200">
-          <span class="tag">Ao vivo</span>
-          <h3>Aulas ao vivo com o André</h3>
-          <p>Conversa de verdade sobre a sua vida, o seu trabalho e as suas viagens. Correção na hora, com o inglês que se fala nos EUA, não o do livro.</p>
+          <span class="tag" data-i18n="method.tagLive">Ao vivo</span>
+          <h3 data-i18n="method.aT">Aulas ao vivo com o André</h3>
+          <p data-i18n="method.aP">Conversa de verdade sobre a sua vida, o seu trabalho e as suas viagens. Correção na hora, com o inglês que se fala nos EUA, não o do livro.</p>
         </article>
         <article class="tile has-img t-b reveal">
-          <img src="assets/tutor-celular.webp" alt="Aluno praticando inglês no celular com o Tutor de IA no ônibus" loading="lazy" width="1200" height="1600">
+          <img src="assets/tutor-celular.webp" alt="Aluno praticando inglês no celular com o Tutor de IA" loading="lazy" width="1200" height="1600">
           <span class="tag">24/7</span>
-          <h3>Tutor de IA no seu bolso</h3>
-          <p>Pratique no ônibus, no almoço ou antes de dormir. Ele lembra o que você errou na aula.</p>
+          <h3 data-i18n="method.bT">Tutor de IA no seu bolso</h3>
+          <p data-i18n="method.bP">Pratique no ônibus, no almoço ou antes de dormir. Ele lembra o que você errou na aula.</p>
         </article>
         <article class="tile lime t-c reveal">
           <div class="big">2×</div>
-          <h3>por semana</h3>
-          <p>De 45 min a 1 h cada aula. Ritmo que cabe na rotina.</p>
+          <h3 data-i18n="method.cT">por semana</h3>
+          <p data-i18n="method.cP">De 45 min a 1 h cada aula. Ritmo que cabe na rotina.</p>
         </article>
         <article class="tile has-img t-d reveal">
-          <img src="assets/pronuncia.webp" alt="Aluna treinando pronúncia em inglês no celular num café" loading="lazy" width="1600" height="1200">
-          <span class="tag">Pronúncia</span>
-          <h3>Fale, grave e receba correção</h3>
-          <p>Você fala no microfone, a IA transcreve e mostra como soar natural. Sem vergonha e sem plateia.</p>
+          <img src="assets/pronuncia.webp" alt="Aluna treinando pronúncia em inglês no celular" loading="lazy" width="1600" height="1200">
+          <span class="tag" data-i18n="method.tagPron">Pronúncia</span>
+          <h3 data-i18n="method.dT">Fale, grave e receba correção</h3>
+          <p data-i18n="method.dP">Você fala no microfone, a IA transcreve e mostra como soar natural. Sem vergonha e sem plateia.</p>
         </article>
       </div>
     </div>
@@ -149,22 +157,22 @@
   <section id="avaliacao" aria-labelledby="assess-title">
     <div class="wrap assess-grid">
       <div class="reveal">
-        <span class="eyebrow">Avaliação gratuita</span>
-        <h2 class="h2" id="assess-title">Descubra seu nível <span class="serif">real</span> em 30 minutos.</h2>
-        <p class="lead">Sem compromisso e sem enrolação. Você sai sabendo exatamente onde está e o que falta para chegar onde quer.</p>
+        <span class="eyebrow" data-i18n="as.eyebrow">Avaliação gratuita</span>
+        <h2 class="h2" id="assess-title" data-i18n="as.title">Descubra seu nível <span class="serif">real</span> em 30 minutos.</h2>
+        <p class="lead" data-i18n="as.lead">Sem compromisso e sem enrolação. Você sai sabendo exatamente onde está e o que falta para chegar onde quer.</p>
         <figure class="photo" style="aspect-ratio:4/3;margin-top:32px">
           <img src="assets/flatlay.webp" alt="Caderno com anotações de inglês e calendário de fevereiro" loading="lazy" width="1600" height="1200">
         </figure>
       </div>
       <div class="reveal">
         <ol class="steps">
-          <li class="step"><h3>Teste de nível online</h3><p>15 perguntas rápidas de gramática, vocabulário e compreensão.</p><span class="time">10 min · no seu tempo</span></li>
-          <li class="step"><h3>Conversa ao vivo com o André</h3><p>Uma chamada de vídeo curta para ouvir como você fala de verdade, porque é aí que a maioria trava.</p><span class="time">15–20 min · vídeo ou WhatsApp</span></li>
-          <li class="step"><h3>Seu diagnóstico e plano</h3><p>Seu nível (A1 a C2), seus 3 pontos a destravar e o plano ideal para você.</p><span class="time">na hora</span></li>
+          <li class="step"><h3 data-i18n="as.s1T">Teste de nível online</h3><p data-i18n="as.s1P">15 perguntas rápidas de gramática, vocabulário e compreensão.</p><span class="time" data-i18n="as.s1t">10 min · no seu tempo</span></li>
+          <li class="step"><h3 data-i18n="as.s2T">Conversa ao vivo com o André</h3><p data-i18n="as.s2P">Uma chamada de vídeo curta para ouvir como você fala de verdade, porque é aí que a maioria trava.</p><span class="time" data-i18n="as.s2t">15–20 min · vídeo ou WhatsApp</span></li>
+          <li class="step"><h3 data-i18n="as.s3T">Seu diagnóstico e plano</h3><p data-i18n="as.s3P">Seu nível (A1 a C2), seus 3 pontos a destravar e o plano ideal para você.</p><span class="time" data-i18n="as.s3t">na hora</span></li>
         </ol>
         <div class="assess-cta">
-          <a class="btn btn-ink" href="test/">Começar pelo teste online</a>
-          <a class="btn btn-lime" data-wa="avaliacao" href="#">Agendar conversa no WhatsApp</a>
+          <a class="btn btn-ink" href="test/" data-i18n="as.cta1">Começar pelo teste online</a>
+          <a class="btn btn-lime" data-wa="avaliacao" href="#" data-i18n="as.cta2">Agendar conversa no WhatsApp</a>
         </div>
       </div>
     </div>
@@ -174,49 +182,53 @@
   <section class="trial" id="agendar" aria-labelledby="trial-title">
     <div class="wrap trial-grid">
       <div class="trial-offer reveal">
-        <span class="eyebrow">Aula experimental</span>
-        <h2 class="h2" id="trial-title">Faça uma aula de verdade com o André.</h2>
-        <p class="lead">Não é uma demonstração. É uma aula completa, no seu nível, sobre o que você precisa.</p>
+        <span class="eyebrow" data-i18n="tr.eyebrow">Aula experimental</span>
+        <h2 class="h2" id="trial-title" data-i18n="tr.title">Faça uma aula de verdade com André Raw.</h2>
+        <p class="lead" data-i18n="tr.lead">Não é uma demonstração. É uma aula completa, no seu nível, sobre o que você precisa.</p>
         <div class="ticket">
           <div class="ticket-price"><span>R$</span>100</div>
-          <div class="ticket-body">
+          <div class="ticket-body" data-i18n="tr.ticket">
             <b>Aula experimental individual · 45 min</b>
             <p>Se você fechar a matrícula, os <b>R$100 voltam integralmente</b> como desconto na sua primeira mensalidade.</p>
           </div>
         </div>
         <ul class="trial-list">
-          <li>Você escolhe o melhor dia e horário</li>
-          <li>O André te liga para confirmar e montar a aula para o seu objetivo</li>
-          <li>Pagamento via PIX só depois de confirmar o horário</li>
+          <li data-i18n="tr.l1">Você escolhe o melhor dia e horário</li>
+          <li data-i18n="tr.l2">O André te liga para confirmar e montar a aula para o seu objetivo</li>
+          <li data-i18n="tr.l3">Pagamento via PIX só depois de confirmar o horário</li>
         </ul>
       </div>
 
       <form class="lead-form reveal" id="lead-form" novalidate>
-        <h3>Reserve seu horário</h3>
-        <p class="form-note">O André retorna em até 24 h úteis.</p>
-        <div class="field"><label for="f-nome">Nome completo *</label><input id="f-nome" name="Nome" autocomplete="name" required maxlength="80"></div>
+        <h3 data-i18n="f.title">Reserve seu horário</h3>
+        <p class="form-note" data-i18n="f.note">O André retorna em até 24 h úteis.</p>
+        <div class="field"><label for="f-nome" data-i18n="f.name">Nome completo *</label><input id="f-nome" name="Nome" autocomplete="name" required maxlength="80"></div>
         <div class="field-row">
           <div class="field"><label for="f-whats">WhatsApp *</label><input id="f-whats" name="WhatsApp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 9 9999-9999" required maxlength="20"></div>
           <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="Email" type="email" autocomplete="email" maxlength="120"></div>
         </div>
-        <div class="field"><label for="f-interesse">Quero</label>
+        <div class="field"><label for="f-interesse" data-i18n="f.want">Quero</label>
           <select id="f-interesse" name="Interesse">
-            <option>Aula experimental (R$100, abatido na matrícula)</option>
-            <option>Avaliação gratuita de nível</option>
-            <option>Vaga na Turma de Fevereiro (Pro)</option>
-            <option>Aulas particulares (VIP)</option>
-            <option>Treinamento para minha empresa</option>
+            <option value="Aula experimental (R$100, abatido na matrícula)" data-i18n="f.o1">Aula experimental (R$100, abatido na matrícula)</option>
+            <option value="Avaliação gratuita de nível" data-i18n="f.o2">Avaliação gratuita de nível</option>
+            <option value="Vaga na Turma de Fevereiro (Pro)" data-i18n="f.o3">Vaga na Turma de Fevereiro (Pro)</option>
+            <option value="Aulas particulares (VIP)" data-i18n="f.o4">Aulas particulares (VIP)</option>
+            <option value="Treinamento para minha empresa" data-i18n="f.o5">Treinamento para minha empresa</option>
           </select></div>
         <div class="field-row">
-          <div class="field"><label for="f-nivel">Meu nível</label>
-            <select id="f-nivel" name="Nivel"><option>Não sei</option><option>Nunca estudei</option><option>Básico</option><option>Intermediário</option><option>Avançado</option></select></div>
-          <div class="field"><label for="f-periodo">Melhor horário</label>
-            <select id="f-periodo" name="Periodo"><option>Manhã</option><option>Almoço</option><option>Tarde</option><option selected>Noite</option><option>Sábado</option></select></div>
+          <div class="field"><label for="f-nivel" data-i18n="f.level">Meu nível</label>
+            <select id="f-nivel" name="Nivel">
+              <option value="Não sei" data-i18n="f.l0">Não sei</option><option value="Nunca estudei" data-i18n="f.l1">Nunca estudei</option><option value="Básico" data-i18n="f.l2">Básico</option><option value="Intermediário" data-i18n="f.l3">Intermediário</option><option value="Avançado" data-i18n="f.l4">Avançado</option>
+            </select></div>
+          <div class="field"><label for="f-periodo" data-i18n="f.time">Melhor horário</label>
+            <select id="f-periodo" name="Periodo">
+              <option value="Manhã" data-i18n="f.t1">Manhã</option><option value="Almoço" data-i18n="f.t2">Almoço</option><option value="Tarde" data-i18n="f.t3">Tarde</option><option value="Noite" selected data-i18n="f.t4">Noite</option><option value="Sábado" data-i18n="f.t5">Sábado</option>
+            </select></div>
         </div>
-        <div class="field"><label for="f-objetivo">Para que você precisa do inglês?</label><input id="f-objetivo" name="Objetivo" maxlength="200" placeholder="Ex.: reuniões no trabalho, viagem, entrevista…"></div>
+        <div class="field"><label for="f-objetivo" data-i18n="f.goal">Para que você precisa do inglês?</label><input id="f-objetivo" name="Objetivo" maxlength="200" placeholder="Ex.: reuniões no trabalho, viagem, entrevista…" data-i18n-attr="placeholder:f.goalPh"></div>
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="consent"><input type="checkbox" id="f-lgpd" required> Autorizo o contato da Raw English por WhatsApp, ligação ou e-mail sobre as aulas (LGPD).</label>
-        <button class="btn btn-lime" type="submit">Quero reservar meu horário</button>
+        <label class="consent"><input type="checkbox" id="f-lgpd" required> <span data-i18n="f.lgpd">Autorizo o contato da Raw English por WhatsApp, ligação ou e-mail sobre as aulas (LGPD).</span></label>
+        <button class="btn btn-lime" type="submit" data-i18n="f.submit">Quero reservar meu horário</button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -227,19 +239,33 @@
     <div class="wrap">
       <div class="story-head">
         <div class="reveal">
-          <span class="eyebrow">O professor</span>
+          <span class="eyebrow" data-i18n="st.eyebrow">O professor</span>
           <h2 class="h2" id="story-title">André Raw</h2>
-          <p class="lead">Brasileiro, como você. Por isso ele sabe exatamente onde quem fala português trava, e como destravar.</p>
+          <p class="lead" data-i18n="st.lead">Brasileiro, como você. Por isso ele sabe exatamente onde quem fala português trava, e como destravar.</p>
         </div>
-        <p class="quote reveal">"Comecei a dar aula com 18 anos. Desde então, <b>nunca fiquei sem alunos</b>. Não é sorte. É resultado."</p>
+        <p class="quote reveal" data-i18n="st.quote">"Comecei a dar aula com 18 anos. Desde então, <b>nunca fiquei sem alunos</b>. Não é sorte. É resultado."</p>
       </div>
       <ol class="timeline">
-        <li class="reveal"><span class="yr">2000</span><p>Começa a ensinar inglês na Wizard, aos 18 anos. Primeira turma e primeira paixão.</p></li>
-        <li class="reveal"><span class="yr serif">18 anos</span><p>Vivendo e trabalhando nos Estados Unidos: o inglês da rua, do escritório e da vida real.</p>
-          <img src="assets/nyc.webp" alt="Rua de Nova York ao entardecer" loading="lazy" width="1600" height="900"></li>
-        <li class="reveal"><span class="yr">Brasília</span><p>"Professor de inglês particular, aulas em casa ou no trabalho." O mesmo número de WhatsApp até hoje.</p>
-          <img src="assets/faixa-2015.webp" alt="Faixa original: Professor de inglês particular, aulas em casa ou trabalho" loading="lazy" width="960" height="720"></li>
-        <li class="reveal now"><span class="yr">2027</span><p>RAW English: aulas ao vivo com o André e um Tutor de IA que acompanha cada aluno, todos os dias.</p></li>
+        <li class="reveal">
+          <img src="assets/tl-2000.webp" alt="Fitas cassete, walkman e caderno com verbos em inglês do ano 2000" loading="lazy" width="1600" height="1200">
+          <span class="yr">2000</span>
+          <p data-i18n="tl.1">A primeira turma, aos 18 anos. Fita cassete, giz e muita conversa. Desde então, nunca faltou aluno.</p>
+        </li>
+        <li class="reveal">
+          <img src="assets/nyc.webp" alt="Rua de Nova York ao entardecer" loading="lazy" width="1600" height="900">
+          <span class="yr serif" data-i18n="tl.2y">18 anos</span>
+          <p data-i18n="tl.2">Vivendo e trabalhando nos Estados Unidos: o inglês da rua, do escritório e da vida real.</p>
+        </li>
+        <li class="reveal">
+          <img src="assets/tl-brasilia.webp" alt="Mesa de aula particular em Brasília com a Catedral ao fundo" loading="lazy" width="1600" height="1200">
+          <span class="yr">Brasília</span>
+          <p data-i18n="tl.3">De volta ao Brasil: aulas particulares em casa e no trabalho, com o inglês de quem viveu lá.</p>
+        </li>
+        <li class="reveal now">
+          <img src="assets/tl-2027.webp" alt="Profissional brasileira falando inglês com confiança num palco internacional" loading="lazy" width="1600" height="1200">
+          <span class="yr">2027</span>
+          <p data-i18n="tl.4">Hoje você trava. Amanhã você fala. Aulas ao vivo com o André e um Tutor de IA ao seu lado, todos os dias.</p>
+        </li>
       </ol>
     </div>
   </section>
@@ -247,51 +273,51 @@
   <!-- PLANS -->
   <section id="planos" aria-labelledby="plans-title">
     <div class="wrap">
-      <span class="eyebrow">Planos</span>
-      <h2 class="h2 reveal" id="plans-title">Escolha seu ritmo.</h2>
-      <p class="lead reveal">Todos os planos incluem o Tutor de IA 24/7. Sem taxa de matrícula.</p>
+      <span class="eyebrow" data-i18n="pl.eyebrow">Planos</span>
+      <h2 class="h2 reveal" id="plans-title" data-i18n="pl.title">Escolha seu ritmo.</h2>
+      <p class="lead reveal" data-i18n="pl.lead">Todos os planos incluem o Tutor de IA 24/7. Sem taxa de matrícula.</p>
       <div class="plans-grid">
         <article class="plan reveal">
           <h3>Essencial</h3>
-          <p class="for">Para quem quer treinar sozinho, no seu ritmo.</p>
-          <div class="price">R$97<small>/mês</small></div>
-          <ul>
+          <p class="for" data-i18n="pl.eFor">Para quem quer treinar sozinho, no seu ritmo.</p>
+          <div class="price">R$97<small data-i18n="pl.mo">/mês</small></div>
+          <ul data-i18n="pl.eList">
             <li>Tutor de IA 24/7</li>
             <li>Exercícios semanais personalizados</li>
             <li>Correção de gramática e pronúncia</li>
             <li>Relatório mensal de progresso</li>
           </ul>
-          <a class="btn btn-ink" data-wa="essencial" href="#">Começar no Essencial</a>
+          <a class="btn btn-ink" data-wa="essencial" href="#" data-i18n="pl.eCta">Começar no Essencial</a>
         </article>
         <article class="plan featured reveal">
-          <span class="ribbon">Turma de Fevereiro</span>
-          <h3>Pro · Turma pequena</h3>
-          <p class="for">Aulas em grupo de até 4 alunos do mesmo nível.</p>
-          <div class="price">R$497<small>/mês por aluno</small></div>
-          <ul>
+          <span class="ribbon" data-i18n="pl.ribbon">Turma de Fevereiro</span>
+          <h3 data-i18n="pl.pName">Pro · Turma pequena</h3>
+          <p class="for" data-i18n="pl.pFor">Aulas em grupo de até 4 alunos do mesmo nível.</p>
+          <div class="price">R$497<small data-i18n="pl.moStudent">/mês por aluno</small></div>
+          <ul data-i18n="pl.pList">
             <li>Tudo do Essencial</li>
             <li>2 aulas ao vivo por semana (45 min–1 h)</li>
             <li>Conversação, situações reais e simulações</li>
             <li>Inglês para trabalho, viagem e reuniões</li>
           </ul>
-          <div class="seats" aria-label="Turma forma com 4 alunos"><i></i><i></i><i></i><i></i><span>A turma fecha com 4 alunos</span></div>
-          <a class="btn btn-lime" data-wa="vaga" href="#">Garantir minha vaga</a>
+          <div class="seats"><i></i><i></i><i></i><i></i><span data-i18n="pl.seats">A turma fecha com 4 alunos</span></div>
+          <a class="btn btn-lime" data-wa="vaga" href="#" data-i18n="pl.pCta">Garantir minha vaga</a>
         </article>
         <article class="plan reveal">
-          <h3>VIP · Particular</h3>
-          <p class="for">Aulas 1-on-1, 100% no seu objetivo.</p>
-          <div class="price">R$800<small>/mês</small></div>
-          <ul>
+          <h3 data-i18n="pl.vName">VIP · Particular</h3>
+          <p class="for" data-i18n="pl.vFor">Aulas 1-on-1, 100% no seu objetivo.</p>
+          <div class="price">R$800<small data-i18n="pl.mo">/mês</small></div>
+          <ul data-i18n="pl.vList">
             <li>Tudo do Pro</li>
             <li>Aulas individuais com o André</li>
             <li>Preparatório TOEFL</li>
             <li>Currículo personalizado pela IA</li>
             <li>Suporte direto com o professor</li>
           </ul>
-          <a class="btn btn-ink" data-wa="vip" href="#">Quero aulas particulares</a>
+          <a class="btn btn-ink" data-wa="vip" href="#" data-i18n="pl.vCta">Quero aulas particulares</a>
         </article>
       </div>
-      <p class="plans-note">Não sabe qual escolher? Faça a <a href="#avaliacao">avaliação gratuita</a> e o André indica o plano certo para o seu nível e objetivo.</p>
+      <p class="plans-note" data-i18n="pl.note">Não sabe qual escolher? Faça a <a href="#avaliacao">avaliação gratuita</a> e o André indica o plano certo para o seu nível e objetivo.</p>
     </div>
   </section>
 
@@ -301,15 +327,33 @@
       <div class="ig-head">
         <div>
           <span class="eyebrow">@rawenglishconsultant</span>
-          <h2 class="h2" id="ig-title">Erros que todo <span class="serif">brasileiro</span> comete.</h2>
+          <h2 class="h2" id="ig-title" data-i18n="ig.title">Erros que todo <span class="serif">brasileiro</span> comete.</h2>
         </div>
         <div class="ig-controls">
-          <button type="button" data-ig="-1" aria-label="Anterior">←</button>
-          <button type="button" data-ig="1" aria-label="Próximo">→</button>
+          <button type="button" data-ig="-1" aria-label="←">←</button>
+          <button type="button" data-ig="1" aria-label="→">→</button>
         </div>
       </div>
-      <div class="ig-track" id="ig-track" tabindex="0" aria-label="Carrossel de dicas do Instagram"></div>
+      <div class="ig-track" id="ig-track" tabindex="0" aria-label="Instagram"></div>
       <div class="ig-dots" id="ig-dots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- APP INSTALL -->
+  <section class="install" aria-labelledby="install-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="install-card reveal">
+        <img src="assets/mascot-lg.webp" alt="" width="200" height="200" loading="lazy">
+        <div>
+          <span class="eyebrow" data-i18n="in.eyebrow">App Raw English</span>
+          <h2 class="h2" id="install-title" data-i18n="in.title">Leve a Raw English no <span class="serif">bolso.</span></h2>
+          <p class="lead" data-i18n="in.lead">Instale no celular ou no computador: um toque e você está no site, no teste de nível e no Tutor de IA. Sem loja de apps e sem ocupar espaço.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-lime" type="button" data-install data-i18n="install">📲 Instalar o app</button>
+          </div>
+          <p class="install-help" id="install-help" hidden></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -317,14 +361,14 @@
   <section id="empresas" aria-labelledby="corp-title" style="padding-top:0">
     <div class="wrap">
       <div class="corp reveal">
-        <figure class="photo"><img src="assets/brasilia.webp" alt="Esplanada dos Ministérios em Brasília ao anoitecer" loading="lazy" width="1600" height="900"></figure>
+        <figure class="photo"><img src="assets/corp-team.webp" alt="Equipe numa aula de inglês corporativa em Brasília" loading="lazy" width="1600" height="900"></figure>
         <div class="corp-body">
-          <span class="eyebrow">Para empresas</span>
-          <h2 class="h2" id="corp-title" style="margin:0">Sua equipe falando inglês com confiança.</h2>
-          <p>Turmas por nível, aulas ao vivo, Tutor de IA para cada colaborador e relatório mensal para o RH com presença, evolução e horas de prática.</p>
+          <span class="eyebrow" data-i18n="co.eyebrow">Para empresas</span>
+          <h2 class="h2" id="corp-title" style="margin:0" data-i18n="co.title">Sua equipe falando inglês com confiança.</h2>
+          <p data-i18n="co.p">Turmas por nível, aulas ao vivo, Tutor de IA para cada colaborador e relatório mensal para o RH com presença, evolução e horas de prática.</p>
           <div class="hero-ctas" style="margin-top:8px">
-            <a class="btn btn-lime" href="proposta.html">Ver proposta corporativa</a>
-            <a class="btn btn-ghost" data-wa="empresa" href="#">Falar sobre minha equipe</a>
+            <a class="btn btn-lime" href="proposta.html" data-i18n="co.cta1">Ver proposta corporativa</a>
+            <a class="btn btn-ghost" data-wa="empresa" href="#" data-i18n="co.cta2">Falar sobre minha equipe</a>
           </div>
         </div>
       </div>
@@ -335,17 +379,17 @@
   <section id="faq" aria-labelledby="faq-title" style="padding-top:0">
     <div class="wrap faq-grid">
       <div>
-        <span class="eyebrow">Dúvidas</span>
-        <h2 class="h2" id="faq-title">Perguntas <span class="serif">frequentes</span></h2>
+        <span class="eyebrow" data-i18n="fq.eyebrow">Dúvidas</span>
+        <h2 class="h2" id="faq-title" data-i18n="fq.title">Perguntas <span class="serif">frequentes</span></h2>
       </div>
       <div class="faq">
-        <details><summary>As aulas são online ou presenciais?</summary><p>Online e ao vivo, por vídeo. Você assiste de casa, do trabalho ou de onde estiver. Para empresas em Brasília, consulte a opção presencial.</p></details>
-        <details><summary>Quando começa a Turma de Fevereiro?</summary><p>Na primeira semana de fevereiro de 2027. As vagas são confirmadas por ordem de matrícula em janeiro, e cada turma fecha com 4 alunos do mesmo nível.</p></details>
-        <details><summary>Eu sou iniciante total. Serve para mim?</summary><p>Serve. A avaliação gratuita define o seu nível, e você entra numa turma do seu nível ou no plano particular. O Tutor de IA tem um modo iniciante que explica em português.</p></details>
-        <details><summary>Como funciona o Tutor de IA?</summary><p>É um app que você instala no celular. Ele conversa com você em inglês, corrige seus erros, traduz quando você trava e treina os temas que o André passou na aula.</p></details>
-        <details><summary>Quais horários vocês têm?</summary><p>Os horários das turmas são combinados com os alunos de cada grupo, normalmente à noite ou no horário de almoço. No VIP, o horário é seu.</p></details>
-        <details><summary>Como funciona a aula experimental?</summary><p>É uma aula individual de 45 minutos com o André, por R$100. Se você fechar a matrícula, os R$100 voltam inteiros como desconto na primeira mensalidade. <a href="#agendar">Reserve seu horário aqui.</a></p></details>
-        <details><summary>Como faço o pagamento?</summary><p>Via PIX. A matrícula é um plano de 12 meses com mensalidade. Os detalhes do contrato são explicados pelo André na matrícula.</p></details>
+        <details><summary data-i18n="fq.q1">As aulas são online ou presenciais?</summary><p data-i18n="fq.a1">Online e ao vivo, por vídeo. Você assiste de casa, do trabalho ou de onde estiver. Para empresas em Brasília, consulte a opção presencial.</p></details>
+        <details><summary data-i18n="fq.q2">Quando começa a Turma de Fevereiro?</summary><p data-i18n="fq.a2">Na primeira semana de fevereiro de 2027. As vagas são confirmadas por ordem de matrícula em janeiro, e cada turma fecha com 4 alunos do mesmo nível.</p></details>
+        <details><summary data-i18n="fq.q3">Eu sou iniciante total. Serve para mim?</summary><p data-i18n="fq.a3">Serve. A avaliação gratuita define o seu nível, e você entra numa turma do seu nível ou no plano particular. O Tutor de IA tem um modo iniciante que explica em português.</p></details>
+        <details><summary data-i18n="fq.q4">Como funciona o Tutor de IA?</summary><p data-i18n="fq.a4">É um app que você instala no celular. Ele conversa com você em inglês, corrige seus erros, traduz quando você trava e treina os temas que o André passou na aula.</p></details>
+        <details><summary data-i18n="fq.q5">Quais horários vocês têm?</summary><p data-i18n="fq.a5">Os horários das turmas são combinados com os alunos de cada grupo, normalmente à noite ou no horário de almoço. No VIP, o horário é seu.</p></details>
+        <details><summary data-i18n="fq.q6">Como funciona a aula experimental?</summary><p data-i18n="fq.a6">É uma aula individual de 45 minutos com o André, por R$100. Se você fechar a matrícula, os R$100 voltam inteiros como desconto na primeira mensalidade. <a href="#agendar">Reserve seu horário aqui.</a></p></details>
+        <details><summary data-i18n="fq.q7">Como faço o pagamento?</summary><p data-i18n="fq.a7">Via PIX. A matrícula é um plano de 12 meses com mensalidade. Os detalhes do contrato são explicados pelo André na matrícula.</p></details>
       </div>
     </div>
   </section>
@@ -354,12 +398,12 @@
   <section class="final" aria-labelledby="final-title">
     <img src="assets/hero-poster.webp" alt="" loading="lazy" width="1600" height="900">
     <div class="wrap">
-      <span class="eyebrow">Turma de Fevereiro · vagas limitadas</span>
-      <h2 id="final-title">Em fevereiro, você <span class="serif">fala.</span></h2>
-      <p>Comece com a avaliação gratuita. Em 30 minutos você sabe o seu nível e o caminho até a fluência.</p>
+      <span class="eyebrow" data-i18n="fi.eyebrow">Turma de Fevereiro · vagas limitadas</span>
+      <h2 id="final-title" data-i18n="fi.title">Em fevereiro, você <span class="serif">fala.</span></h2>
+      <p data-i18n="fi.p">Comece com a avaliação gratuita. Em 30 minutos você sabe o seu nível e o caminho até a fluência.</p>
       <div class="hero-ctas">
-        <a class="btn btn-lime" href="#avaliacao">Fazer avaliação gratuita</a>
-        <a class="btn btn-ghost" data-wa="vaga" href="#">Garantir vaga no WhatsApp</a>
+        <a class="btn btn-lime" href="#agendar" data-i18n="nav.cta">Agendar aula</a>
+        <a class="btn btn-ghost" href="#avaliacao" data-i18n="cta.assess">Fazer avaliação gratuita</a>
       </div>
     </div>
   </section>
@@ -368,45 +412,48 @@
 <footer>
   <div class="wrap foot">
     <a class="brand" href="#top"><img src="assets/logo-raw.png" alt="" width="64" height="42"><span>Raw English<small>Brasília · online</small></span></a>
-    <nav aria-label="Rodapé">
-      <a href="test/">Teste de nível</a>
-      <a href="app/">Tutor IA (alunos)</a>
-      <a href="proposta.html">Proposta corporativa</a>
+    <nav aria-label="Footer">
+      <a href="test/" data-i18n="ft.test">Teste de nível</a>
+      <a href="app/" data-i18n="ft.app">Tutor IA (alunos)</a>
+      <a href="proposta.html" data-i18n="ft.prop">Proposta corporativa</a>
       <a href="https://instagram.com/rawenglishconsultant" target="_blank" rel="noopener">Instagram</a>
       <a href="mailto:rawandre@gmail.com">rawandre@gmail.com</a>
     </nav>
-    <p class="legal">© 2026 Raw English Consultant · Brasília-DF. Seus dados (nome, e-mail e WhatsApp) são usados apenas para contato sobre as aulas, conforme a LGPD, e nunca são compartilhados. <span class="ver">v2.1.0</span></p>
+    <p class="legal"><span data-i18n="ft.legal">© 2026 Raw English Consultant · Brasília-DF. Seus dados (nome, e-mail e WhatsApp) são usados apenas para contato sobre as aulas, conforme a LGPD, e nunca são compartilhados.</span> <span class="ver">v2.2.1</span></p>
   </div>
 </footer>
 
 <div class="sticky-cta" id="sticky-cta">
-  <a class="btn btn-lime" href="#agendar">Agendar aula</a>
-  <a class="btn wa" data-wa="geral" href="#" aria-label="Falar no WhatsApp">
+  <a class="btn btn-lime" href="#agendar" data-i18n="nav.cta">Agendar aula</a>
+  <a class="btn wa" data-wa="geral" href="#" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
   </a>
 </div>
 
 <!-- Mascot chat -->
-<button class="chat-fab" type="button" data-chat-open aria-label="Tirar dúvidas com o Rawzinho">
+<button class="chat-fab" type="button" data-chat-open aria-label="Rawzinho">
   <img src="assets/mascot.webp" alt="" width="72" height="72">
-  <span class="chat-fab-hint">Dúvidas? Fala comigo!</span>
+  <span class="chat-fab-hint" data-i18n="chat.hint">Dúvidas? Fala comigo!</span>
 </button>
 <div class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
   <div class="chat-head">
     <img src="assets/mascot.webp" alt="" width="44" height="44">
-    <div><b id="chat-title">Rawzinho</b><small>Online · responde na hora</small></div>
-    <button type="button" class="chat-close" data-chat-close aria-label="Fechar">×</button>
+    <div><b id="chat-title">Rawzinho</b><small data-i18n="chat.status">Online · responde na hora</small></div>
+    <button type="button" class="chat-close" data-chat-close aria-label="×">×</button>
   </div>
   <div class="chat-log" id="chat-log" aria-live="polite"></div>
   <div class="chat-chips" id="chat-chips"></div>
   <form class="chat-input" id="chat-form">
-    <label class="sr-only" for="chat-text">Sua pergunta</label>
-    <input id="chat-text" autocomplete="off" maxlength="200" placeholder="Pergunte qualquer coisa…">
-    <button type="submit" aria-label="Enviar">➤</button>
+    <label class="sr-only" for="chat-text">?</label>
+    <input id="chat-text" autocomplete="off" maxlength="200" placeholder="Pergunte qualquer coisa…" data-i18n-attr="placeholder:chat.ph">
+    <button type="submit" aria-label="➤">➤</button>
   </form>
 </div>
 
-<script src="assets/site.js?v=2.1.0" defer></script>
-<script src="assets/mascot.js?v=2.1.0" defer></script>
+<script src="assets/i18n-index.js?v=2.2.1"></script>
+<script src="assets/lang.js?v=2.2.1"></script>
+<script src="assets/site.js?v=2.2.1" defer></script>
+<script src="assets/mascot.js?v=2.2.1" defer></script>
+<script src="assets/pwa.js?v=2.2.1" defer></script>
 </body>
 </html>
