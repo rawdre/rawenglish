@@ -1,648 +1,508 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raw English — Proposta Comercial</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-        
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            color: #333;
-            line-height: 1.6;
-            background: white;
-        }
-
-        .page {
-            width: 210mm;
-            min-height: 297mm;
-            margin: 0 auto;
-            padding: 40px 50px;
-            position: relative;
-            page-break-after: always;
-        }
-
-        @media print {
-            body { background: white; }
-            .page { padding: 30px 40px; margin: 0; width: 100%; }
-            .no-print { display: none; }
-        }
-
-        /* Lang toggle for PDF preview */
-        .lang-toggle {
-            position: fixed;
-            top: 10px;
-            right: 10px;
-            z-index: 100;
-            display: flex;
-            gap: 6px;
-            background: rgba(255,255,255,0.95);
-            padding: 5px 8px;
-            border-radius: 20px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
-        }
-
-        .lang-btn {
-            cursor: pointer;
-            font-size: 22px;
-            opacity: 0.5;
-            border: none;
-            background: none;
-            padding: 2px 4px;
-            border-radius: 6px;
-        }
-        .lang-btn:hover { opacity: 0.8; }
-        .lang-btn.active { opacity: 1; background: rgba(126,200,70,0.1); }
-
-        :root {
-            --primary: #1a3a5c;
-            --accent: #7ec846;
-            --gold: #2d7dd2;
-        }
-
-        /* Cover Page */
-        .cover {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            min-height: 297mm;
-            text-align: center;
-            background: linear-gradient(135deg, var(--primary) 0%, #0f2840 50%, #0f3460 100%);
-            color: white;
-        }
-
-        .cover-logo {
-            font-size: 3rem;
-            font-weight: 900;
-            margin-bottom: 10px;
-        }
-
-        .cover-logo span { color: var(--accent); }
-
-        .cover-tagline {
-            font-size: 1.1rem;
-            color: rgba(255,255,255,0.6);
-            margin-bottom: 60px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        .cover h1 {
-            font-size: 2.5rem;
-            font-weight: 800;
-            margin-bottom: 15px;
-            line-height: 1.2;
-        }
-
-        .cover h1 em {
-            color: var(--accent);
-            font-style: normal;
-        }
-
-        .cover-sub {
-            font-size: 1.15rem;
-            color: rgba(255,255,255,0.7);
-            max-width: 500px;
-        }
-
-        .cover-footer {
-            position: absolute;
-            bottom: 40px;
-            text-align: center;
-            width: 100%;
-            color: rgba(255,255,255,0.4);
-            font-size: 0.85rem;
-        }
-
-        /* Content Pages */
-        .header-bar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 3px solid var(--accent);
-            padding-bottom: 15px;
-            margin-bottom: 35px;
-        }
-
-        .header-logo {
-            font-size: 1.3rem;
-            font-weight: 800;
-            color: var(--primary);
-        }
-
-        .header-logo span { color: var(--accent); }
-
-        .page-title {
-            font-size: 0.85rem;
-            color: var(--accent);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        h2 {
-            font-size: 1.6rem;
-            font-weight: 800;
-            color: var(--primary);
-            margin-bottom: 20px;
-        }
-
-        h3 {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--primary);
-            margin-bottom: 10px;
-            margin-top: 25px;
-        }
-
-        p { margin-bottom: 12px; color: #555; }
-
-        .highlight-box {
-            background: #f8f9fa;
-            border-left: 4px solid var(--accent);
-            padding: 20px 25px;
-            border-radius: 0 10px 10px 0;
-            margin: 20px 0;
-        }
-
-        .highlight-box p { margin: 0; color: #444; }
-
-        /* Pricing Table */
-        .pricing-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-        }
-
-        .pricing-table th {
-            background: var(--primary);
-            color: white;
-            padding: 12px 15px;
-            text-align: left;
-            font-weight: 600;
-            font-size: 0.9rem;
-        }
-
-        .pricing-table td {
-            padding: 12px 15px;
-            border-bottom: 1px solid #eee;
-            font-size: 0.9rem;
-        }
-
-        .pricing-table tr:nth-child(even) { background: #f8f9fa; }
-
-        .pricing-table .plan-name-cell {
-            font-weight: 700;
-            color: var(--primary);
-        }
-
-        .pricing-table .price-cell {
-            font-weight: 800;
-            color: var(--accent);
-            font-size: 1.05rem;
-        }
-
-        /* Feature list */
-        .feature-list {
-            list-style: none;
-            padding: 0;
-        }
-
-        .feature-list li {
-            padding: 8px 0;
-            border-bottom: 1px solid #f0f0f0;
-            font-size: 0.95rem;
-            color: #555;
-        }
-
-        .feature-list li::before {
-            content: '✓';
-            color: var(--accent);
-            font-weight: 700;
-            margin-right: 12px;
-        }
-
-        /* Discount table */
-        .discount-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
-            margin: 20px 0;
-        }
-
-        .discount-card {
-            background: #f8f9fa;
-            border-radius: 10px;
-            padding: 20px;
-            text-align: center;
-        }
-
-        .discount-card .period {
-            font-weight: 700;
-            color: var(--primary);
-            font-size: 1rem;
-            margin-bottom: 5px;
-        }
-
-        .discount-card .discount {
-            font-size: 1.8rem;
-            font-weight: 900;
-            color: var(--accent);
-        }
-
-        .discount-card .label {
-            font-size: 0.8rem;
-            color: #888;
-        }
-
-        /* Contact box */
-        .contact-box {
-            background: linear-gradient(135deg, var(--primary), #0f3460);
-            color: white;
-            border-radius: 12px;
-            padding: 30px;
-            text-align: center;
-            margin-top: 30px;
-        }
-
-        .contact-box h3 {
-            color: white;
-            font-size: 1.3rem;
-            margin-top: 0;
-        }
-
-        .contact-box p {
-            color: rgba(255,255,255,0.7);
-            margin-bottom: 15px;
-        }
-
-        .contact-info {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-top: 15px;
-        }
-
-        .contact-item {
-            color: rgba(255,255,255,0.9);
-            font-size: 0.95rem;
-        }
-
-        .contact-item strong { color: var(--accent); }
-
-        .page-number {
-            position: absolute;
-            bottom: 25px;
-            right: 50px;
-            font-size: 0.8rem;
-            color: #ccc;
-        }
-
-        [lang="en"] { display: none; }
-        body.en [lang="en"] { display: block; }
-        body.en [lang="pt"] { display: none; }
-        body.en [lang="pt-inline"] { display: none; }
-        body:not(.en) [lang="en-inline"] { display: none; }
-        [lang="pt-inline"], [lang="en-inline"] { display: inline; }
-        body.en [lang="pt-inline"] { display: none; }
-        body.en [lang="en-inline"] { display: inline; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAW English — Proposta de Treinamento Corporativo</title>
+  <meta name="description" content="Proposta de treinamento corporativo de inglês da RAW English: aulas ao vivo, tutor de IA 24/7 e relatórios mensais para o RH." data-i18n-attr="content:__desc">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/logo-raw.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/corp-team.webp">
+  <link rel="stylesheet" href="assets/proposta.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-    <div class="lang-toggle no-print">
-        <button class="lang-btn active" onclick="setLang('pt')" title="Português">🇧🇷</button>
-        <button class="lang-btn" onclick="setLang('en')" title="English">🇺🇸</button>
+<main>
+  <!-- 00 · CAPA -->
+  <header class="cover" id="capa">
+    <div class="topbar">
+      <div class="wrap">
+        <a class="brand" href="./">
+          <img src="assets/logo-raw.png" alt="RAW English" width="88" height="88">
+          <span>RAW English<small data-i18n="brandSub">Treinamento corporativo de inglês</small></span>
+        </a>
+        <div class="topbar-actions">
+          <a class="back-link no-print" href="./" aria-label="Voltar ao site" data-i18n-attr="aria-label:backAria">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            <span data-i18n="backShort">Site</span>
+          </a>
+          <div data-lang-toggle class="no-print"></div>
+        </div>
+      </div>
     </div>
 
-    <!-- PAGE 1: Cover -->
-    <div class="page cover">
-        <img src="logo.jpg" alt="Raw English" style="height:100px;border-radius:14px;margin-bottom:15px;">
-        <div class="cover-logo">Raw<span>English</span></div>
-        <div class="cover-tagline">Corporate English Training</div>
-        
-        <div lang="pt">
-            <h1>Proposta de <em>Treinamento Corporativo</em> de Inglês</h1>
-            <p class="cover-sub">Capacite sua equipe com inglês real para negócios — com imersão cultural e inteligência artificial.</p>
-        </div>
-        <div lang="en">
-            <h1><em>Corporate English</em> Training Proposal</h1>
-            <p class="cover-sub">Empower your team with real business English — with cultural immersion and artificial intelligence.</p>
-        </div>
-
-        <div class="cover-footer">
-            Raw English © 2026 | fb.com/RawEnglishConsultant
-        </div>
+    <div class="wrap">
+      <p class="cover-kicker"><span data-i18n="kicker">Proposta comercial</span><span class="dot" aria-hidden="true"></span><span>2026</span></p>
+      <h1 data-i18n="coverTitle">Sua equipe falando inglês <span class="serif">com confiança</span> — na reunião, no e-mail, na negociação.</h1>
+      <p class="cover-sub" data-i18n="coverSub">Treinamento corporativo de inglês que une imersão cultural real, aulas ao vivo e um tutor de inteligência artificial disponível 24 horas — com relatórios mensais para o RH.</p>
+      <div class="btn-row no-print">
+        <a class="btn btn-lime js-wa" href="https://wa.me/5561998229223?text=Ol%C3%A1%20Andr%C3%A9%21%20Vi%20a%20proposta%20de%20treinamento%20corporativo%20da%20Raw%20English%20e%20gostaria%20de%20agendar%20a%20avalia%C3%A7%C3%A3o%20gratuita%20de%20n%C3%ADvel%20da%20nossa%20equipe." target="_blank" rel="noopener" data-i18n-attr="href:waHref">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          <span data-i18n="ctaWa">Agendar avaliação gratuita da equipe</span>
+        </a>
+        <a class="btn btn-ghost" href="#planos" data-i18n="ctaPlans">Ver planos e investimento</a>
+      </div>
+      <dl class="cover-meta">
+        <div><dt data-i18n="metaFormat">Formato</dt><dd data-i18n="metaFormatV">Aulas ao vivo online + IA 24/7</dd></div>
+        <div><dt data-i18n="metaRhythm">Ritmo</dt><dd data-i18n="metaRhythmV">2 aulas por semana, 45min–1h</dd></div>
+        <div><dt data-i18n="metaStart">Primeiro passo</dt><dd data-i18n="metaStartV">Avaliação de nível gratuita</dd></div>
+      </dl>
     </div>
+  </header>
 
-    <!-- PAGE 2: About & Differentiators -->
-    <div class="page">
-        <div class="header-bar">
-            <div class="header-logo">Raw<span>English</span></div>
-            <div class="page-title">
-                <span lang="pt-inline">Proposta Comercial</span>
-                <span lang="en-inline">Business Proposal</span>
-            </div>
-        </div>
-
-        <div lang="pt">
-            <h2>Quem Somos</h2>
-            <p>A Raw English é uma empresa de treinamento corporativo de inglês fundada por André Raw, professor brasileiro com mais de <strong>18 anos vivendo nos Estados Unidos</strong>.</p>
-            <p>Diferente de escolas tradicionais, nosso método combina <strong>imersão cultural real</strong> — expressões, etiqueta empresarial e comunicação do dia a dia — com <strong>inteligência artificial</strong> que personaliza o aprendizado de cada aluno.</p>
-
-            <div class="highlight-box">
-                <p><strong>Nossa missão:</strong> Fazer sua equipe falar inglês com confiança em reuniões, negociações e viagens de negócio — em menos tempo e com resultados mensuráveis.</p>
-            </div>
-
-            <h2>Por que a Raw English?</h2>
-            <h3>🌎 Imersão Cultural Real</h3>
-            <p>Seu time aprende o inglês que se fala de verdade — gírias, expressões, etiqueta de negócios. Não é inglês de livro didático.</p>
-
-            <h3>🤖 Inteligência Artificial Personalizada</h3>
-            <p>Cada aluno recebe um tutor de IA que identifica pontos fracos, cria exercícios sob medida e está disponível 24 horas por dia para prática de conversação.</p>
-
-            <h3>💼 Foco em Resultados Corporativos</h3>
-            <p>Treinamento direcionado para o que sua empresa precisa: e-mails profissionais, conference calls, apresentações, negociações internacionais.</p>
-
-            <h3>📊 Relatórios Mensais para o RH</h3>
-            <p>Acompanhe a evolução de cada colaborador com relatórios detalhados de progresso, frequência e desempenho.</p>
-        </div>
-
-        <div lang="en">
-            <h2>Who We Are</h2>
-            <p>Raw English is a corporate English training company founded by André Raw, a Brazilian teacher with over <strong>18 years living in the United States</strong>.</p>
-            <p>Unlike traditional schools, our method combines <strong>real cultural immersion</strong> — expressions, business etiquette, and everyday communication — with <strong>artificial intelligence</strong> that personalizes each student's learning path.</p>
-
-            <div class="highlight-box">
-                <p><strong>Our mission:</strong> Make your team speak English with confidence in meetings, negotiations, and business travel — in less time with measurable results.</p>
-            </div>
-
-            <h2>Why Raw English?</h2>
-            <h3>🌎 Real Cultural Immersion</h3>
-            <p>Your team learns the English people actually speak — slang, expressions, business etiquette. Not textbook English.</p>
-
-            <h3>🤖 Personalized Artificial Intelligence</h3>
-            <p>Each student gets an AI tutor that identifies weaknesses, creates tailored exercises, and is available 24/7 for conversation practice.</p>
-
-            <h3>💼 Corporate Results Focus</h3>
-            <p>Training targeted to what your company needs: professional emails, conference calls, presentations, international negotiations.</p>
-
-            <h3>📊 Monthly Reports for HR</h3>
-            <p>Track each employee's progress with detailed reports on performance, attendance, and development.</p>
-        </div>
-
-        <div class="page-number">2</div>
+  <!-- 01 · O DESAFIO -->
+  <section class="sec" id="desafio" aria-labelledby="desafio-h">
+    <div class="wrap challenge-grid">
+      <div class="reveal">
+        <p class="eyebrow"><span class="num">01</span><span data-i18n="chEyebrow">O desafio</span></p>
+        <h2 class="h2" id="desafio-h" data-i18n="chTitle">Por que equipes <span class="serif">travam</span> no inglês</h2>
+        <p class="lead" data-i18n="chLead">Muita gente estudou inglês por anos — e mesmo assim congela quando a câmera liga e o cliente é estrangeiro. O problema raramente é falta de gramática.</p>
+        <p class="big-quote" data-i18n="chQuote">Saber inglês não é o mesmo que <mark>usar inglês</mark> com segurança no trabalho.</p>
+      </div>
+      <div class="reveal">
+        <ol class="pain-list">
+          <li><strong data-i18n="p1t">Inglês de livro, não de reunião</strong><p data-i18n="p1d">O curso ensinou regras, mas não as expressões, o ritmo e a etiqueta que se usam de verdade numa call ou num e-mail profissional.</p></li>
+          <li><strong data-i18n="p2t">Medo de errar na frente dos outros</strong><p data-i18n="p2d">Diante de colegas, chefes e clientes, a insegurança fala mais alto — e a pessoa prefere ficar calada.</p></li>
+          <li><strong data-i18n="p3t">Pouca prática entre uma aula e outra</strong><p data-i18n="p3d">Sem prática diária, o que se aprende na aula se perde antes da próxima.</p></li>
+          <li><strong data-i18n="p4t">O RH não enxerga a evolução</strong><p data-i18n="p4d">A empresa investe, mas não tem dados claros de frequência, nível e progresso de cada colaborador.</p></li>
+        </ol>
+        <figure class="photo challenge-photo">
+          <img src="assets/reuniao.webp" alt="Profissional falando inglês com confiança numa reunião por vídeo" width="1600" height="900" data-i18n-attr="alt:imgMeeting">
+        </figure>
+      </div>
     </div>
+  </section>
 
-    <!-- PAGE 3: Plans & Pricing -->
-    <div class="page">
-        <div class="header-bar">
-            <div class="header-logo">Raw<span>English</span></div>
-            <div class="page-title">
-                <span lang="pt-inline">Planos & Investimento</span>
-                <span lang="en-inline">Plans & Investment</span>
-            </div>
+  <!-- 02 · SOLUÇÃO -->
+  <section class="sec sec-dark" id="solucao" aria-labelledby="solucao-h">
+    <div class="wrap">
+      <div class="sol-head reveal">
+        <div>
+          <p class="eyebrow"><span class="num">02</span><span data-i18n="solEyebrow">A solução</span></p>
+          <h2 class="h2" id="solucao-h" data-i18n="solTitle">Três frentes, <span class="serif">um só método</span></h2>
+          <p class="lead" data-i18n="solLead">Diferente de escolas tradicionais, o método RAW combina imersão cultural real — expressões, etiqueta empresarial e comunicação do dia a dia — com inteligência artificial que personaliza o aprendizado de cada aluno.</p>
         </div>
+        <p class="mission" data-i18n="mission"><strong>Nossa missão:</strong> fazer sua equipe falar inglês com confiança em reuniões, negociações e viagens de negócio — em menos tempo e com resultados mensuráveis.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar pillar-feature reveal">
+          <span class="pillar-tag" data-i18n="pl1Tag">Aulas ao vivo</span>
+          <h3 data-i18n="pl1Title">Com o professor André, 2x por semana</h3>
+          <p data-i18n="pl1Desc">Aulas em grupo de 45min a 1h, focadas no que a empresa precisa: e-mails profissionais, conference calls, apresentações e negociações internacionais. O inglês que se fala de verdade — não o de livro didático.</p>
+          <figure class="photo pillar-photo">
+            <img src="assets/aula-online.webp" alt="Aluna rindo durante aula de inglês online ao vivo" width="1600" height="1208" data-i18n-attr="alt:imgClass">
+          </figure>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar-tag" data-i18n="pl2Tag">Tutor de IA 24/7</span>
+          <h3 data-i18n="pl2Title">Prática diária, no ritmo de cada um</h3>
+          <ul>
+            <li data-i18n="ai1">Adapta exercícios ao nível e progresso de cada aluno</li>
+            <li data-i18n="ai2">Pratica conversação 24/7 — como ter um professor particular sempre disponível</li>
+            <li data-i18n="ai3">Corrige gramática, pronúncia e vocabulário em tempo real</li>
+            <li data-i18n="ai4">Gera conteúdo relevante para a área de atuação da empresa</li>
+          </ul>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar-tag" data-i18n="pl3Tag">Relatórios para o RH</span>
+          <h3 data-i18n="pl3Title">Evolução visível, todo mês</h3>
+          <p data-i18n="pl3Desc">Relatório mensal enviado ao RH com a evolução de cada colaborador:</p>
+          <ul>
+            <li data-i18n="rh1">Frequência e participação nas aulas</li>
+            <li data-i18n="rh2">Evolução de nível (testes periódicos)</li>
+            <li data-i18n="rh3">Horas de prática com IA</li>
+            <li data-i18n="rh4">Áreas de destaque e pontos de atenção</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <div lang="pt">
-            <h2>Planos Corporativos</h2>
-            <p>Oferecemos três planos flexíveis para atender equipes de todos os tamanhos e necessidades.</p>
-        </div>
-        <div lang="en">
-            <h2>Corporate Plans</h2>
-            <p>We offer three flexible plans to serve teams of all sizes and needs.</p>
-        </div>
+  <!-- 03 · COMO FUNCIONA -->
+  <section class="sec" id="como-funciona" aria-labelledby="como-h">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow"><span class="num">03</span><span data-i18n="howEyebrow">Como funciona</span></p>
+        <h2 class="h2" id="como-h" data-i18n="howTitle">Do diagnóstico à <span class="serif">fluência no trabalho</span></h2>
+        <p class="lead" data-i18n="howLead">Um processo simples, em quatro etapas, pensado para não atrapalhar a rotina da equipe.</p>
+      </div>
+      <ol class="steps reveal">
+        <li class="step">
+          <span class="step-n" aria-hidden="true">1</span>
+          <h3 data-i18n="s1t">Avaliação diagnóstica</h3>
+          <p data-i18n="s1d">Teste de nível aplicado a todos os colaboradores para identificar proficiência, pontos fortes e áreas de melhoria.</p>
+          <span class="badge" data-i18n="s1b">Gratuita</span>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">2</span>
+          <h3 data-i18n="s2t">Formação de turmas</h3>
+          <p data-i18n="s2d">Agrupamos colaboradores por nível (básico, intermediário, avançado) para que todos evoluam no mesmo ritmo.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">3</span>
+          <h3 data-i18n="s3t">Aulas ao vivo + prática com IA</h3>
+          <p data-i18n="s3d">2 aulas semanais com o professor André (45min–1h cada), complementadas por prática diária com o tutor de IA.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">4</span>
+          <h3 data-i18n="s4t">Acompanhamento contínuo</h3>
+          <p data-i18n="s4d">Relatórios mensais ao RH com frequência, evolução de nível, horas de prática e pontos de atenção.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
 
-        <table class="pricing-table">
+  <!-- 04 · PLANOS -->
+  <section class="sec sec-paper2" id="planos" aria-labelledby="planos-h">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow"><span class="num">04</span><span data-i18n="plEyebrow">Planos &amp; investimento</span></p>
+        <h2 class="h2" id="planos-h" data-i18n="plTitle">Planos corporativos <span class="serif">flexíveis</span></h2>
+        <p class="lead" data-i18n="plLead">Três planos para atender equipes de todos os tamanhos e necessidades. Valores por aluno, por mês.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <h3 class="plan-name">Essencial</h3>
+          <p class="plan-price"><span class="amt">R$97</span><span class="per" data-i18n="perStudent">/aluno/mês</span></p>
+          <p class="plan-desc" data-i18n="essDesc">Prática autônoma com inteligência artificial e acompanhamento.</p>
+          <ul>
+            <li data-i18n="ess1">Tutor de IA 24/7</li>
+            <li data-i18n="ess2">Exercícios semanais</li>
+            <li data-i18n="ess3">Relatórios mensais</li>
+          </ul>
+        </article>
+        <article class="plan plan-pro reveal">
+          <span class="plan-flag" data-i18n="popular">Mais popular</span>
+          <h3 class="plan-name">Pro</h3>
+          <p class="plan-price"><span class="amt">R$497</span><span class="per" data-i18n="perStudent2">/aluno/mês</span></p>
+          <span class="plan-min" data-i18n="proMin">Mínimo de 4 alunos por turma</span>
+          <p class="plan-desc" data-i18n="proDesc">Tudo do Essencial + aulas em grupo ao vivo com professor.</p>
+          <ul>
+            <li data-i18n="pro1">Tudo do plano Essencial</li>
+            <li data-i18n="pro2">Aulas em grupo 2x/semana (45min–1h) com o professor</li>
+            <li data-i18n="pro3">Preço por aluno cai conforme a turma cresce</li>
+          </ul>
+        </article>
+        <article class="plan reveal">
+          <h3 class="plan-name">VIP</h3>
+          <p class="plan-price"><span class="amt">R$800</span><span class="per" data-i18n="perStudent3">/aluno/mês</span></p>
+          <p class="plan-desc" data-i18n="vipDesc">Tudo do Pro + atenção individual e preparatório.</p>
+          <ul>
+            <li data-i18n="vip1">Tudo do plano Pro</li>
+            <li data-i18n="vip2">Aulas individuais 1-on-1</li>
+            <li data-i18n="vip3">Preparatório TOEFL</li>
+            <li data-i18n="vip4">Currículo personalizado com IA</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="pricing-extra">
+        <div class="panel reveal">
+          <h3 data-i18n="volTitle">Plano Pro — valor por tamanho de turma</h3>
+          <p class="sub" data-i18n="volSub">Quanto maior a turma, menor o investimento por aluno.</p>
+          <table class="vol-table">
             <thead>
-                <tr>
-                    <th><span lang="pt-inline">Plano</span><span lang="en-inline">Plan</span></th>
-                    <th><span lang="pt-inline">O que inclui</span><span lang="en-inline">What's Included</span></th>
-                    <th><span lang="pt-inline">Investimento</span><span lang="en-inline">Investment</span></th>
-                </tr>
+              <tr>
+                <th scope="col" data-i18n="thGroup">Alunos por turma</th>
+                <th scope="col" data-i18n="thPer">Valor por aluno</th>
+                <th scope="col" data-i18n="thTotal">Total mensal</th>
+              </tr>
             </thead>
             <tbody>
-                <tr>
-                    <td class="plan-name-cell">Essencial</td>
-                    <td>
-                        <span lang="pt-inline">Tutor IA 24/7 + exercícios semanais + relatórios mensais</span>
-                        <span lang="en-inline">24/7 AI Tutor + weekly exercises + monthly reports</span>
-                    </td>
-                    <td class="price-cell">R$97<span style="font-size:0.8rem;color:#888;font-weight:400;">
-                        <span lang="pt-inline">/aluno/mês</span>
-                        <span lang="en-inline">/student/mo</span>
-                    </span></td>
-                </tr>
-                <tr>
-                    <td class="plan-name-cell">Pro ⭐</td>
-                    <td>
-                        <span lang="pt-inline">Tudo do Essencial + aulas em grupo 2x/semana (45min–1h) com professor</span>
-                        <span lang="en-inline">Everything in Essencial + group classes 2x/week (45min–1h) with teacher</span>
-                    </td>
-                    <td class="price-cell">R$497<span style="font-size:0.8rem;color:#888;font-weight:400;">
-                        <span lang="pt-inline">/aluno/mês</span>
-                        <span lang="en-inline">/student/mo</span>
-                    </span></td>
-                </tr>
-                <tr>
-                    <td class="plan-name-cell">VIP</td>
-                    <td>
-                        <span lang="pt-inline">Tudo do Pro + aulas individuais 1-on-1 + preparatório TOEFL + currículo personalizado IA</span>
-                        <span lang="en-inline">Everything in Pro + 1-on-1 private classes + TOEFL prep + AI-personalized curriculum</span>
-                    </td>
-                    <td class="price-cell">R$800<span style="font-size:0.8rem;color:#888;font-weight:400;">
-                        <span lang="pt-inline">/aluno/mês</span>
-                        <span lang="en-inline">/student/mo</span>
-                    </span></td>
-                </tr>
+              <tr><td><span>4</span> <span data-i18n="students4">alunos</span></td><td>R$497</td><td>R$1.988</td></tr>
+              <tr><td><span>5</span> <span data-i18n="students5">alunos</span></td><td>R$457</td><td>R$2.285</td></tr>
+              <tr class="best"><td><span>6</span> <span data-i18n="students6">alunos</span></td><td>R$397</td><td>R$2.382</td></tr>
             </tbody>
-        </table>
-
-        <div lang="pt">
-            <h3>Plano Pro — Detalhamento (Mais Popular)</h3>
+          </table>
         </div>
-        <div lang="en">
-            <h3>Pro Plan — Breakdown (Most Popular)</h3>
+        <div class="panel reveal">
+          <h3 data-i18n="discTitle">Descontos por compromisso</h3>
+          <p class="sub" data-i18n="discSub">Sobre o valor mensal, conforme o período contratado.</p>
+          <div class="disc">
+            <div><span class="pct">5%</span><span class="per" data-i18n="q">Trimestral</span><span class="lbl" data-i18n="off1">de desconto</span></div>
+            <div><span class="pct">10%</span><span class="per" data-i18n="s">Semestral</span><span class="lbl" data-i18n="off2">de desconto</span></div>
+            <div><span class="pct">15%</span><span class="per" data-i18n="a">Anual</span><span class="lbl" data-i18n="off3">de desconto</span></div>
+          </div>
         </div>
+      </div>
 
-        <table class="pricing-table">
-            <thead>
-                <tr>
-                    <th><span lang="pt-inline">Alunos por Turma</span><span lang="en-inline">Students per Group</span></th>
-                    <th><span lang="pt-inline">Valor por Aluno</span><span lang="en-inline">Price per Student</span></th>
-                    <th><span lang="pt-inline">Total Mensal</span><span lang="en-inline">Monthly Total</span></th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>4 <span lang="pt-inline">alunos</span><span lang="en-inline">students</span></td>
-                    <td>R$497</td>
-                    <td class="price-cell">R$1.988</td>
-                </tr>
-                <tr>
-                    <td>5 <span lang="pt-inline">alunos</span><span lang="en-inline">students</span></td>
-                    <td>R$457</td>
-                    <td class="price-cell">R$2.285</td>
-                </tr>
-                <tr>
-                    <td>6 <span lang="pt-inline">alunos</span><span lang="en-inline">students</span></td>
-                    <td>R$397</td>
-                    <td class="price-cell">R$2.382</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <div lang="pt"><h2>Descontos por Compromisso</h2></div>
-        <div lang="en"><h2>Commitment Discounts</h2></div>
-
-        <div class="discount-grid">
-            <div class="discount-card">
-                <div class="period">
-                    <span lang="pt-inline">Trimestral</span>
-                    <span lang="en-inline">Quarterly</span>
-                </div>
-                <div class="discount">5%</div>
-                <div class="label">
-                    <span lang="pt-inline">de desconto</span>
-                    <span lang="en-inline">discount</span>
-                </div>
-            </div>
-            <div class="discount-card">
-                <div class="period">
-                    <span lang="pt-inline">Semestral</span>
-                    <span lang="en-inline">Semi-Annual</span>
-                </div>
-                <div class="discount">10%</div>
-                <div class="label">
-                    <span lang="pt-inline">de desconto</span>
-                    <span lang="en-inline">discount</span>
-                </div>
-            </div>
-            <div class="discount-card">
-                <div class="period">
-                    <span lang="pt-inline">Anual</span>
-                    <span lang="en-inline">Annual</span>
-                </div>
-                <div class="discount">15%</div>
-                <div class="label">
-                    <span lang="pt-inline">de desconto</span>
-                    <span lang="en-inline">discount</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="highlight-box">
-            <div lang="pt">
-                <p><strong>📋 Avaliação de nível gratuita</strong> — Antes de começar, avaliamos o inglês de cada colaborador sem nenhum custo. Isso nos permite montar turmas homogêneas e maximizar resultados.</p>
-            </div>
-            <div lang="en">
-                <p><strong>📋 Free level assessment</strong> — Before starting, we assess each employee's English at no cost. This allows us to create homogeneous groups and maximize results.</p>
-            </div>
-        </div>
-
-        <div class="page-number">3</div>
+      <div class="free-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <p data-i18n="freeNote"><strong>Avaliação de nível gratuita.</strong> Antes de começar, avaliamos o inglês de cada colaborador sem nenhum custo. Isso nos permite montar turmas homogêneas e maximizar resultados.</p>
+      </div>
     </div>
+  </section>
 
-    <!-- PAGE 4: Method & Contact -->
-    <div class="page">
-        <div class="header-bar">
-            <div class="header-logo">Raw<span>English</span></div>
-            <div class="page-title">
-                <span lang="pt-inline">Metodologia & Contato</span>
-                <span lang="en-inline">Methodology & Contact</span>
-            </div>
+  <!-- 05 · RELATÓRIO RH -->
+  <section class="sec" id="relatorio" aria-labelledby="relatorio-h">
+    <div class="wrap report-grid">
+      <div class="reveal">
+        <p class="eyebrow"><span class="num">05</span><span data-i18n="repEyebrow">Relatório para o RH</span></p>
+        <h2 class="h2" id="relatorio-h" data-i18n="repTitle">O investimento, <span class="serif">com dados</span></h2>
+        <p class="lead" data-i18n="repLead">Todo mês o RH recebe um relatório por colaborador. Sem planilhas para preencher: você só acompanha a evolução.</p>
+        <ul class="report-list">
+          <li data-i18n="rl1">Frequência e participação nas aulas</li>
+          <li data-i18n="rl2">Evolução de nível, com testes periódicos</li>
+          <li data-i18n="rl3">Horas de prática com o tutor de IA</li>
+          <li data-i18n="rl4">Áreas de destaque e pontos de atenção</li>
+        </ul>
+      </div>
+      <figure class="report-card reveal" aria-label="Exemplo ilustrativo de relatório mensal para o RH" data-i18n-attr="aria-label:repAria">
+        <span class="sample-tag" data-i18n="sampleTag">Exemplo</span>
+        <div class="report-top">
+          <strong data-i18n="repCardTitle">Relatório mensal · RAW English</strong>
+          <span data-i18n="repCardPeriod">Período: mês de referência</span>
         </div>
-
-        <div lang="pt">
-            <h2>Nossa Metodologia</h2>
-
-            <h3>1. Avaliação Diagnóstica</h3>
-            <p>Teste de nível aplicado a todos os colaboradores para identificar proficiência, pontos fortes e áreas de melhoria.</p>
-
-            <h3>2. Formação de Turmas</h3>
-            <p>Agrupamos colaboradores por nível (básico, intermediário, avançado) para garantir que todos evoluam no mesmo ritmo.</p>
-
-            <h3>3. Aulas Ao Vivo + Prática com IA</h3>
-            <p>2 aulas semanais com o professor André (45min–1h cada), complementadas por prática diária com nosso tutor de IA que:</p>
-            <ul class="feature-list">
-                <li>Adapta exercícios ao nível e progresso de cada aluno</li>
-                <li>Pratica conversação 24/7 — como ter um professor particular sempre disponível</li>
-                <li>Corrige gramática, pronúncia e vocabulário em tempo real</li>
-                <li>Gera conteúdo relevante para a área de atuação da empresa</li>
-            </ul>
-
-            <h3>4. Acompanhamento Contínuo</h3>
-            <p>Relatórios mensais enviados ao RH com métricas de:</p>
-            <ul class="feature-list">
-                <li>Frequência e participação nas aulas</li>
-                <li>Evolução de nível (testes periódicos)</li>
-                <li>Horas de prática com IA</li>
-                <li>Áreas de destaque e pontos de atenção</li>
-            </ul>
+        <div class="report-body">
+          <div class="report-person">
+            <div><b data-i18n="repName">Colaborador(a) A</b><small data-i18n="repTeam">Turma Pro · Intermediário</small></div>
+            <span class="lvl"><span data-i18n="repLevel">Nível</span>: B1 → <em>B1+</em></span>
+          </div>
+          <div class="metrics">
+            <div class="metric"><small data-i18n="mAtt">Frequência</small><b>7/8</b><div class="bar"><i style="width:87%"></i></div></div>
+            <div class="metric"><small data-i18n="mAi">Prática IA</small><b>6h40</b><div class="bar"><i style="width:66%"></i></div></div>
+            <div class="metric"><small data-i18n="mTest">Teste</small><b>78%</b><div class="bar"><i style="width:78%"></i></div></div>
+          </div>
+          <div class="notes">
+            <div class="note note-good"><small data-i18n="nGood">Destaque</small><span data-i18n="nGoodT">Mais segurança para se apresentar em calls.</span></div>
+            <div class="note note-watch"><small data-i18n="nWatch">Atenção</small><span data-i18n="nWatchT">Revisar tempos verbais no passado.</span></div>
+          </div>
+          <p class="report-foot" data-i18n="repFoot">Exemplo ilustrativo com dados fictícios — o relatório real é montado com os dados de cada colaborador.</p>
         </div>
-
-        <div lang="en">
-            <h2>Our Methodology</h2>
-
-            <h3>1. Diagnostic Assessment</h3>
-            <p>Level test applied to all employees to identify proficiency, strengths, and areas for improvement.</p>
-
-            <h3>2. Group Formation</h3>
-            <p>We group employees by level (beginner, intermediate, advanced) to ensure everyone progresses at the right pace.</p>
-
-            <h3>3. Live Classes + AI Practice</h3>
-            <p>2 weekly classes with teacher André (45min–1h each), complemented by daily practice with our AI tutor that:</p>
-            <ul class="feature-list">
-                <li>Adapts exercises to each student's level and progress</li>
-                <li>Practices conversation 24/7 — like having a private tutor always available</li>
-                <li>Corrects grammar, pronunciation, and vocabulary in real-time</li>
-                <li>Generates content relevant to the company's industry</li>
-            </ul>
-
-            <h3>4. Continuous Monitoring</h3>
-            <p>Monthly reports sent to HR with metrics on:</p>
-            <ul class="feature-list">
-                <li>Class attendance and participation</li>
-                <li>Level progression (periodic tests)</li>
-                <li>Hours of AI practice</li>
-                <li>Highlights and areas needing attention</li>
-            </ul>
-        </div>
-
-        <div class="contact-box">
-            <div lang="pt">
-                <h3>Vamos Começar?</h3>
-                <p>Entre em contato para agendar uma avaliação gratuita da sua equipe.</p>
-            </div>
-            <div lang="en">
-                <h3>Ready to Start?</h3>
-                <p>Get in touch to schedule a free assessment for your team.</p>
-            </div>
-            <div class="contact-info">
-                <div class="contact-item"><strong>📱 WhatsApp:</strong> +55 61 99822-9223</div>
-                <div class="contact-item"><strong>📧 Email:</strong> rawandre@gmail.com</div>
-                <div class="contact-item"><strong>🌐 Facebook:</strong> /RawEnglishConsultant</div>
-            </div>
-        </div>
-
-        <div class="page-number">4</div>
+      </figure>
     </div>
+  </section>
 
-    <script>
-        function setLang(lang) {
-            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-            if (lang === 'en') {
-                document.body.classList.add('en');
-                document.querySelector('.lang-btn:nth-child(2)').classList.add('active');
-            } else {
-                document.body.classList.remove('en');
-                document.querySelector('.lang-btn:nth-child(1)').classList.add('active');
-            }
-        }
-    </script>
+  <!-- 06 · SOBRE O PROFESSOR -->
+  <section class="sec sec-paper2" id="professor" aria-labelledby="prof-h">
+    <div class="wrap teacher-grid">
+      <figure class="photo teacher-photo reveal">
+        <img src="assets/tl-brasilia.webp" alt="Mesa de aula particular em Brasília com a Catedral ao fundo" width="1600" height="1200" data-i18n-attr="alt:imgBanner">
+        <figcaption data-i18n="bannerCap">Aulas em Brasília, com o inglês de quem viveu 18 anos nos EUA.</figcaption>
+      </figure>
+      <div class="reveal">
+        <p class="eyebrow"><span class="num">06</span><span data-i18n="profEyebrow">Sobre o professor</span></p>
+        <h2 class="h2" id="prof-h" data-i18n="profTitle">André Raw, <span class="serif">brasileiro que viveu o inglês</span></h2>
+        <p class="lead" data-i18n="profLead">A RAW English foi fundada por André Raw, professor brasileiro que ensina inglês desde 2000 e viveu 18 anos nos Estados Unidos. Ele sabe exatamente onde o brasileiro trava — porque já passou por isso — e ensina o inglês que se usa no dia a dia e no trabalho.</p>
+        <div class="facts">
+          <div class="fact"><b>2000</b><span data-i18n="f1">ensinando inglês desde então</span></div>
+          <div class="fact"><b>18 <span class="serif" data-i18n="f2u">anos</span></b><span data-i18n="f2">vivendo nos Estados Unidos</span></div>
+          <div class="fact"><b><span class="serif" data-i18n="f3u">Nunca</span></b><span data-i18n="f3">ficou sem alunos</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · PRÓXIMOS PASSOS -->
+  <section class="sec next" id="proximos-passos" aria-labelledby="next-h">
+    <div class="wrap">
+      <p class="eyebrow"><span class="num">07</span><span data-i18n="nextEyebrow">Próximos passos</span></p>
+      <h2 class="h2" id="next-h" data-i18n="nextTitle">Vamos começar <span class="serif">pela avaliação?</span></h2>
+      <p class="lead" data-i18n="nextLead">Entre em contato para agendar uma avaliação gratuita da sua equipe. Sem compromisso.</p>
+      <ol class="next-list">
+        <li><b data-i18n="n1k">Passo 1</b><span data-i18n="n1">Conversa rápida para entender o objetivo da empresa e o tamanho da equipe.</span></li>
+        <li><b data-i18n="n2k">Passo 2</b><span data-i18n="n2">Avaliação de nível gratuita de cada colaborador.</span></li>
+        <li><b data-i18n="n3k">Passo 3</b><span data-i18n="n3">Proposta final com turmas, plano e período de compromisso.</span></li>
+      </ol>
+      <div class="btn-row no-print">
+        <a class="btn btn-lime" href="https://wa.me/5561998229223?text=Ol%C3%A1%20Andr%C3%A9%21%20Vi%20a%20proposta%20de%20treinamento%20corporativo%20da%20Raw%20English%20e%20gostaria%20de%20agendar%20a%20avalia%C3%A7%C3%A3o%20gratuita%20de%20n%C3%ADvel%20da%20nossa%20equipe." target="_blank" rel="noopener" data-i18n-attr="href:waHref">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          <span data-i18n="ctaWa2">Agendar avaliação gratuita da equipe</span>
+        </a>
+        <a class="btn btn-ghost" href="./" data-i18n="ctaBack">Voltar ao site</a>
+      </div>
+      <dl class="contact">
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5561998229223">+55 61 99822-9223</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:rawandre@gmail.com">rawandre@gmail.com</a></dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://fb.com/RawEnglishConsultant" target="_blank" rel="noopener">/RawEnglishConsultant</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 RAW English · <span data-i18n="footNote">Treinamento corporativo de inglês</span></span>
+    <span class="ver">v2.1.0</span>
+  </div>
+</footer>
+
+<script>
+  window.RAW_I18N = {
+    __title: 'RAW English — Corporate Training Proposal',
+    __desc: 'RAW English corporate English training proposal: live classes, a 24/7 AI tutor and monthly HR reports.',
+    brandSub: 'Corporate English training',
+    backAria: 'Back to the website',
+    backShort: 'Site',
+    kicker: 'Business proposal',
+    coverTitle: 'Your team speaking English <span class="serif">with confidence</span> — in meetings, emails and negotiations.',
+    coverSub: 'Corporate English training that combines real cultural immersion, live classes and an AI tutor available 24/7 — with monthly reports for HR.',
+    waHref: 'https://wa.me/5561998229223?text=Hi%20Andr%C3%A9%21%20I%20read%20the%20Raw%20English%20corporate%20training%20proposal%20and%20would%20like%20to%20schedule%20the%20free%20level%20assessment%20for%20our%20team.',
+    ctaWa: 'Book the free team assessment',
+    ctaWa2: 'Book the free team assessment',
+    ctaPlans: 'See plans and pricing',
+    ctaBack: 'Back to the website',
+    metaFormat: 'Format',
+    metaFormatV: 'Live online classes + 24/7 AI',
+    metaRhythm: 'Rhythm',
+    metaRhythmV: '2 classes a week, 45min–1h',
+    metaStart: 'First step',
+    metaStartV: 'Free level assessment',
+
+    chEyebrow: 'The challenge',
+    chTitle: 'Why teams <span class="serif">freeze</span> in English',
+    chLead: 'Many people studied English for years — and still freeze when the camera turns on and the client is a foreigner. The problem is rarely a lack of grammar.',
+    chQuote: 'Knowing English is not the same as <mark>using English</mark> confidently at work.',
+    p1t: 'Textbook English, not meeting English',
+    p1d: 'Courses taught the rules, but not the expressions, rhythm and etiquette people actually use on a call or in a professional email.',
+    p2t: 'Fear of making mistakes in front of others',
+    p2d: 'In front of colleagues, managers and clients, insecurity wins — and people choose to stay quiet.',
+    p3t: 'Little practice between classes',
+    p3d: 'Without daily practice, what is learned in class fades before the next one.',
+    p4t: 'HR can’t see the progress',
+    p4d: 'The company invests, but has no clear data on each employee’s attendance, level and progress.',
+    imgMeeting: 'Professional speaking English confidently on a video call',
+
+    solEyebrow: 'The solution',
+    solTitle: 'Three fronts, <span class="serif">one method</span>',
+    solLead: 'Unlike traditional schools, the RAW method combines real cultural immersion — expressions, business etiquette and everyday communication — with artificial intelligence that personalizes each student’s learning.',
+    mission: '<strong>Our mission:</strong> make your team speak English with confidence in meetings, negotiations and business travel — in less time and with measurable results.',
+    pl1Tag: 'Live classes',
+    pl1Title: 'With teacher André, twice a week',
+    pl1Desc: 'Group classes of 45min to 1h, focused on what the company needs: professional emails, conference calls, presentations and international negotiations. The English people actually speak — not textbook English.',
+    imgClass: 'Student laughing during a live online English class',
+    pl2Tag: '24/7 AI tutor',
+    pl2Title: 'Daily practice, at each person’s pace',
+    ai1: 'Adapts exercises to each student’s level and progress',
+    ai2: 'Practices conversation 24/7 — like having a private tutor always available',
+    ai3: 'Corrects grammar, pronunciation and vocabulary in real time',
+    ai4: 'Generates content relevant to the company’s industry',
+    pl3Tag: 'Reports for HR',
+    pl3Title: 'Visible progress, every month',
+    pl3Desc: 'A monthly report sent to HR with each employee’s progress:',
+    rh1: 'Class attendance and participation',
+    rh2: 'Level progression (periodic tests)',
+    rh3: 'Hours of AI practice',
+    rh4: 'Highlights and areas needing attention',
+
+    howEyebrow: 'How it works',
+    howTitle: 'From diagnosis to <span class="serif">fluency at work</span>',
+    howLead: 'A simple four-step process, designed not to disrupt the team’s routine.',
+    s1t: 'Diagnostic assessment',
+    s1d: 'A level test for every employee to identify proficiency, strengths and areas for improvement.',
+    s1b: 'Free',
+    s2t: 'Group formation',
+    s2d: 'We group employees by level (beginner, intermediate, advanced) so everyone progresses at the same pace.',
+    s3t: 'Live classes + AI practice',
+    s3d: '2 weekly classes with teacher André (45min–1h each), complemented by daily practice with the AI tutor.',
+    s4t: 'Continuous monitoring',
+    s4d: 'Monthly reports to HR with attendance, level progression, practice hours and points of attention.',
+
+    plEyebrow: 'Plans &amp; investment',
+    plTitle: '<span class="serif">Flexible</span> corporate plans',
+    plLead: 'Three plans to serve teams of all sizes and needs. Prices per student, per month.',
+    perStudent: '/student/mo',
+    perStudent2: '/student/mo',
+    perStudent3: '/student/mo',
+    essDesc: 'Self-paced practice with artificial intelligence and monitoring.',
+    ess1: '24/7 AI tutor',
+    ess2: 'Weekly exercises',
+    ess3: 'Monthly reports',
+    popular: 'Most popular',
+    proMin: 'Minimum of 4 students per group',
+    proDesc: 'Everything in Essencial + live group classes with a teacher.',
+    pro1: 'Everything in the Essencial plan',
+    pro2: 'Group classes 2x/week (45min–1h) with the teacher',
+    pro3: 'Price per student drops as the group grows',
+    vipDesc: 'Everything in Pro + individual attention and test prep.',
+    vip1: 'Everything in the Pro plan',
+    vip2: '1-on-1 private classes',
+    vip3: 'TOEFL prep',
+    vip4: 'AI-personalized curriculum',
+    volTitle: 'Pro plan — price by group size',
+    volSub: 'The bigger the group, the lower the investment per student.',
+    thGroup: 'Students per group',
+    thPer: 'Price per student',
+    thTotal: 'Monthly total',
+    students4: 'students',
+    students5: 'students',
+    students6: 'students',
+    discTitle: 'Commitment discounts',
+    discSub: 'Applied to the monthly price, based on the contracted period.',
+    q: 'Quarterly',
+    s: 'Semi-annual',
+    a: 'Annual',
+    off1: 'discount',
+    off2: 'discount',
+    off3: 'discount',
+    freeNote: '<strong>Free level assessment.</strong> Before starting, we assess each employee’s English at no cost. This lets us build homogeneous groups and maximize results.',
+
+    repEyebrow: 'Report for HR',
+    repTitle: 'Your investment, <span class="serif">backed by data</span>',
+    repLead: 'Every month HR receives a report per employee. No spreadsheets to fill in: you simply follow the progress.',
+    rl1: 'Class attendance and participation',
+    rl2: 'Level progression, with periodic tests',
+    rl3: 'Hours of practice with the AI tutor',
+    rl4: 'Highlights and points of attention',
+    repAria: 'Illustrative example of a monthly HR report',
+    sampleTag: 'Example',
+    repCardTitle: 'Monthly report · RAW English',
+    repCardPeriod: 'Period: reference month',
+    repName: 'Employee A',
+    repTeam: 'Pro group · Intermediate',
+    repLevel: 'Level',
+    mAtt: 'Attendance',
+    mAi: 'AI practice',
+    mTest: 'Test',
+    nGood: 'Highlight',
+    nGoodT: 'More confident presenting on calls.',
+    nWatch: 'Attention',
+    nWatchT: 'Review past verb tenses.',
+    repFoot: 'Illustrative example with fictitious data — the real report is built from each employee’s own data.',
+
+    profEyebrow: 'About the teacher',
+    profTitle: 'André Raw, <span class="serif">a Brazilian who lived English</span>',
+    profLead: 'RAW English was founded by André Raw, a Brazilian teacher who has been teaching English since 2000 and lived 18 years in the United States. He knows exactly where Brazilians get stuck — because he has been there — and teaches the English people use in daily life and at work.',
+    imgBanner: 'Private lesson table in Brasília with the Cathedral in the background',
+    bannerCap: 'Classes in Brasília, with the English of someone who lived 18 years in the US.',
+    f1: 'teaching English since',
+    f2u: 'years',
+    f2: 'living in the United States',
+    f3u: 'Never',
+    f3: 'without students',
+
+    nextEyebrow: 'Next steps',
+    nextTitle: 'Shall we start <span class="serif">with the assessment?</span>',
+    nextLead: 'Get in touch to schedule a free assessment for your team. No commitment.',
+    n1k: 'Step 1',
+    n1: 'A quick conversation to understand the company’s goal and team size.',
+    n2k: 'Step 2',
+    n2: 'Free level assessment for each employee.',
+    n3k: 'Step 3',
+    n3: 'Final proposal with groups, plan and commitment period.',
+    footNote: 'Corporate English training'
+  };
+</script>
+<script src="assets/lang.js"></script>
+<script>
+  /* Back-compat for generate-pdf.js, which calls setLang('en') before printing. */
+  window.setLang = (lang) => window.RawLang && window.RawLang.set(lang === 'en' ? 'en' : 'pt');
+
+  (() => {
+    const items = document.querySelectorAll('.reveal');
+    const showAll = () => items.forEach((el) => el.classList.add('in'));
+    window.addEventListener('beforeprint', showAll);
+    if (!('IntersectionObserver' in window) || navigator.webdriver) { showAll(); return; }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach((el) => io.observe(el));
+  })();
+</script>
 </body>
 </html>
