@@ -136,7 +136,6 @@
   ];
 
   const TOTAL = QUESTIONS.length;
-  const FORMSPREE_URL = 'https://formspree.io/f/xzdajazj';
   const WA_NUMBER = '5561998229223';
   const OPTION_KEYS = ['a', 'b', 'c', 'd'];
   const SWAP_MS = 240;
@@ -418,43 +417,19 @@
     }
   }
 
-  /* ---------- Formspree (hidden iframe POST, works on all browsers) ---------- */
+  /* ---------- Lead + result (assets/leads.js → pipeline, Formspree as safety net) ---------- */
   function sendResultsEmail(name, email, phone, totalScore, level, basic, inter, adv) {
-    const iframe = document.createElement('iframe');
-    iframe.name = 'formspree_target';
-    iframe.title = 'formspree';
-    iframe.style.display = 'none';
-    document.body.appendChild(iframe);
-
-    const form = document.createElement('form');
-    form.method = 'POST';
-    form.action = FORMSPREE_URL;
-    form.target = 'formspree_target';
-    form.style.display = 'none';
-
-    const fields = {
-      '_subject': '🎯 Novo Teste — ' + (name || 'Anônimo') + ' (' + totalScore + '/15)',
-      'Nome': name || 'Não informado',
-      'Email': email || 'Não informado',
-      'Telefone/WhatsApp': phone || 'Não informado',
-      'Score': totalScore + '/15',
-      'Nivel': level,
-      'Basico': basic + '/5',
-      'Intermediario': inter + '/5',
-      'Avancado': adv + '/5',
-      'Data': new Date().toLocaleString('pt-BR')
-    };
-
-    Object.keys(fields).forEach((key) => {
-      const input = document.createElement('input');
-      input.type = 'hidden';
-      input.name = key;
-      input.value = fields[key];
-      form.appendChild(input);
-    });
-
-    document.body.appendChild(form);
-    form.submit();
+    if (!window.RawLeadSend) return;
+    window.RawLeadSend({
+      Nome: name || 'Não informado',
+      WhatsApp: phone || '',
+      Email: email || '',
+      Interesse: 'Teste de nível',
+      Nivel: level.replace(/[🔤📚🎓] /u, ''),
+      Score: totalScore,
+      Objetivo: `Teste: ${totalScore}/15 (básico ${basic}/5, intermediário ${inter}/5, avançado ${adv}/5)`,
+      Origem: 'Teste de nível',
+    }).catch(() => { /* result still shown on screen + WhatsApp button */ });
   }
 
   /* ---------- Background parallax ---------- */

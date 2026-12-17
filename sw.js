@@ -1,14 +1,15 @@
 /* RAW English site service worker — network-first for pages, cache-first for static assets.
  * Scope "/" ; /app/ keeps its own worker (more specific scope wins there). */
-const VERSION = 'raw-site-v2.2.2';
+const VERSION = 'raw-site-v2.3.1';
 const PRECACHE = [
   '/',
   '/index.html',
   '/assets/site.css?v=2.2.1',
-  '/assets/site.js?v=2.2.1',
+  '/assets/site.js?v=2.3.0',
+  '/assets/leads.js?v=2.3.1',
   '/assets/lang.js?v=2.2.1',
   '/assets/i18n-index.js?v=2.2.1',
-  '/assets/mascot.js?v=2.2.1',
+  '/assets/mascot.js?v=2.3.0',
   '/assets/pwa.js?v=2.2.1',
   '/assets/logo-raw.png',
   '/assets/mascot.webp',
@@ -51,7 +52,7 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // fonts, Formspree, WhatsApp: straight to network
-  if (url.pathname.startsWith('/app/')) return; // tutor app manages itself
+  if (url.pathname.startsWith('/app/') || url.pathname.startsWith('/pipeline/')) return; // tutor + pipeline manage themselves
 
   const isStatic = /\.(css|js|webp|png|jpg|svg|mp4|woff2?)$/.test(url.pathname);
   if (isStatic) {

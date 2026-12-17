@@ -195,23 +195,10 @@
     video.play().catch(() => { /* autoplay blocked: poster stays visible */ });
   }
 
-  /* ---------- Leads (Formspree → André's e-mail) ---------- */
-  const FORMSPREE_URL = 'https://formspree.io/f/xzdajazj';
-
+  /* ---------- Leads (assets/leads.js → pipeline, Formspree as safety net) ---------- */
   async function submitLead(fields) {
-    const payload = {
-      _subject: `🔥 Novo lead site — ${fields.Nome || 'sem nome'} (${fields.Interesse || 'contato'})`,
-      Pagina: window.location.href,
-      Data: new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }),
-      ...fields,
-    };
-    const res = await fetch(FORMSPREE_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    if (!res.ok) throw new Error(`Formspree HTTP ${res.status}`);
-    return true;
+    if (!window.RawLeadSend) throw new Error('leads.js not loaded');
+    return window.RawLeadSend(fields);
   }
 
   window.RawLeads = { submit: submitLead, waLink };
