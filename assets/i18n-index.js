@@ -22,7 +22,7 @@ window.RAW_I18N = {
   'hero.pill': 'February 2027 class · enrollment open',
   'hero.title': 'You understand English. Now you’ll <span class="serif">speak it.</span>',
   'hero.sub': 'Live classes with André Raw, a teacher since 2000 who lived 18 years in the US, plus an AI Tutor that practices with you every day between classes.',
-  'hero.p1': '<b>26 years</b> teaching, never without students',
+  'hero.p1': '<b>Since 2000</b> teaching, never without students',
   'hero.p2': '<b>18 years</b> living in the US',
   'hero.p3': '<b>100% online</b>, live',
 
@@ -53,7 +53,7 @@ window.RAW_I18N = {
   'as.lead': 'No strings attached, no fluff. You’ll know exactly where you are and what it takes to get where you want.',
   'as.s1T': 'Online level test',
   'as.s1P': '15 quick questions on grammar, vocabulary and comprehension.',
-  'as.s1t': '10 min · at your own pace',
+  'as.s1t': '~5 min · at your own pace',
   'as.s2T': 'Live conversation with André',
   'as.s2P': 'A short video call to hear how you really speak, because that’s where most people freeze.',
   'as.s2t': '15–20 min · video or WhatsApp',
@@ -139,7 +139,7 @@ window.RAW_I18N = {
   'fq.q3': 'I’m a total beginner. Is it for me?',
   'fq.a3': 'Yes. The free assessment sets your level, and you join a group at your level or the private plan. The AI Tutor has a beginner mode that explains things in Portuguese.',
   'fq.q4': 'How does the AI Tutor work?',
-  'fq.a4': 'It’s an app you install on your phone. It talks with you in English, corrects your mistakes, translates when you get stuck and drills the topics André covered in class.',
+  'fq.a4': 'It’s an app you install on your phone. You talk to it by voice, in English only (no translation: when you get stuck it explains with simple words and examples), get instant corrections and a pronunciation score, and drill the topics André covered in class.',
   'fq.q5': 'What times are available?',
   'fq.a5': 'Group times are agreed with each group’s students, usually evenings or lunchtime. On VIP, you choose the time.',
   'fq.q6': 'How does the trial class work?',
@@ -147,7 +147,7 @@ window.RAW_I18N = {
   'fq.q7': 'How do I pay?',
   'fq.a7': 'Via PIX. Enrollment is a 12-month plan with monthly payments. André explains the contract details when you enroll.',
 
-  'fi.eyebrow': 'February class · limited spots',
+  'fi.eyebrow': 'February class · Pro group closes at 4',
   'fi.title': 'In February, you <span class="serif">speak.</span>',
   'fi.p': 'Start with the free assessment. In 30 minutes you’ll know your level and your path to fluency.',
 

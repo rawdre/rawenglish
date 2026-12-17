@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /pipeline/
+Disallow: /app/admin.html
+
+Sitemap: https://rawenglish.com.br/sitemap.xml
