@@ -189,7 +189,79 @@
     video.play().catch(() => { /* autoplay blocked: poster stays visible */ });
   }
 
+  /* ---------- Leads (Formspree → André's e-mail) ---------- */
+  const FORMSPREE_URL = 'https://formspree.io/f/xzdajazj';
+
+  async function submitLead(fields) {
+    const payload = {
+      _subject: `🔥 Novo lead site — ${fields.Nome || 'sem nome'} (${fields.Interesse || 'contato'})`,
+      Pagina: window.location.href,
+      Data: new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }),
+      ...fields,
+    };
+    const res = await fetch(FORMSPREE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) throw new Error(`Formspree HTTP ${res.status}`);
+    return true;
+  }
+
+  window.RawLeads = { submit: submitLead, waLink };
+
+  function initLeadForm() {
+    const form = document.getElementById('lead-form');
+    if (!form) return;
+    const status = document.getElementById('form-status');
+    const btn = form.querySelector('button[type="submit"]');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      if (data._gotcha) return; // bot
+      delete data._gotcha;
+      const digits = (data.WhatsApp || '').replace(/\D/g, '');
+      if (!data.Nome || data.Nome.trim().length < 2) { status.textContent = 'Por favor, preencha seu nome.'; form.Nome.focus(); return; }
+      if (digits.length < 10 || digits.length > 13) { status.textContent = 'Confira seu WhatsApp com DDD, ex.: (61) 9 9999-9999.'; form.WhatsApp.focus(); return; }
+      if (!document.getElementById('f-lgpd').checked) { status.textContent = 'Marque a autorização de contato para continuar.'; return; }
+
+      btn.disabled = true;
+      btn.textContent = 'Enviando…';
+      status.textContent = '';
+      const summary = `Olá André! Acabei de preencher o site.\nNome: ${data.Nome}\nQuero: ${data.Interesse}\nNível: ${data.Nivel}\nMelhor horário: ${data.Periodo}${data.Objetivo ? `\nObjetivo: ${data.Objetivo}` : ''}`;
+      const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(summary)}`;
+      try {
+        await submitLead({ ...data, Origem: 'Formulário do site' });
+        form.classList.add('sent');
+        form.replaceChildren(buildSuccess(data.Nome, waUrl));
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = 'Quero reservar meu horário';
+        status.replaceChildren(document.createTextNode('Não conseguimos enviar agora. '), Object.assign(document.createElement('a'), { href: waUrl, target: '_blank', rel: 'noopener', textContent: 'Envie pelo WhatsApp →' }));
+      }
+    });
+  }
+
+  function buildSuccess(name, waUrl) {
+    const wrap = document.createElement('div');
+    wrap.className = 'form-success';
+    const h = document.createElement('h3');
+    h.textContent = `Recebido, ${name.split(' ')[0]}! ✅`;
+    const p = document.createElement('p');
+    p.textContent = 'O André vai te chamar em até 24 h úteis para confirmar seu horário. Quer adiantar? Mande seus dados direto no WhatsApp:';
+    const a = document.createElement('a');
+    a.className = 'btn btn-lime';
+    a.href = waUrl;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'Enviar no WhatsApp';
+    wrap.append(h, p, a);
+    return wrap;
+  }
+
   initWhatsAppLinks();
+  initLeadForm();
   initHeader();
   initMenu();
   initBubbles();

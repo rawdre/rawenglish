@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/hero-poster.webp">
-  <link rel="stylesheet" href="assets/site.css?v=2.0.0">
+  <link rel="stylesheet" href="assets/site.css?v=2.1.0">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"EducationalOrganization","name":"Raw English Consultant","url":"https://rawenglish.com.br/","logo":"https://rawenglish.com.br/assets/logo-raw.png","telephone":"+55-61-99822-9223","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"},"sameAs":["https://instagram.com/rawenglishconsultant","https://fb.com/RawEnglishConsultant"],"founder":{"@type":"Person","name":"André Raw"}}
   </script>
@@ -37,7 +37,7 @@
         <li><a href="#andre">O professor</a></li>
         <li><a href="#planos">Planos</a></li>
         <li><a href="#empresas">Empresas</a></li>
-        <li><a class="btn btn-lime" href="#avaliacao">Quero minha vaga</a></li>
+        <li><a class="btn btn-lime" href="#agendar">Agendar aula</a></li>
       </ul>
     </nav>
     <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
@@ -47,6 +47,7 @@
 <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
   <a href="#metodo">O <em class="serif">método</em></a>
   <a href="#avaliacao">Avaliação <em class="serif">grátis</em></a>
+  <a href="#agendar">Aula <em class="serif">experimental</em></a>
   <a href="#andre">O professor</a>
   <a href="#planos">Planos</a>
   <a href="#instagram">Dicas</a>
@@ -166,6 +167,58 @@
           <a class="btn btn-lime" data-wa="avaliacao" href="#">Agendar conversa no WhatsApp</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- TRIAL + LEAD FORM -->
+  <section class="trial" id="agendar" aria-labelledby="trial-title">
+    <div class="wrap trial-grid">
+      <div class="trial-offer reveal">
+        <span class="eyebrow">Aula experimental</span>
+        <h2 class="h2" id="trial-title">Faça uma aula de verdade com o André.</h2>
+        <p class="lead">Não é uma demonstração. É uma aula completa, no seu nível, sobre o que você precisa.</p>
+        <div class="ticket">
+          <div class="ticket-price"><span>R$</span>100</div>
+          <div class="ticket-body">
+            <b>Aula experimental individual · 45 min</b>
+            <p>Se você fechar a matrícula, os <b>R$100 voltam integralmente</b> como desconto na sua primeira mensalidade.</p>
+          </div>
+        </div>
+        <ul class="trial-list">
+          <li>Você escolhe o melhor dia e horário</li>
+          <li>O André te liga para confirmar e montar a aula para o seu objetivo</li>
+          <li>Pagamento via PIX só depois de confirmar o horário</li>
+        </ul>
+      </div>
+
+      <form class="lead-form reveal" id="lead-form" novalidate>
+        <h3>Reserve seu horário</h3>
+        <p class="form-note">O André retorna em até 24 h úteis.</p>
+        <div class="field"><label for="f-nome">Nome completo *</label><input id="f-nome" name="Nome" autocomplete="name" required maxlength="80"></div>
+        <div class="field-row">
+          <div class="field"><label for="f-whats">WhatsApp *</label><input id="f-whats" name="WhatsApp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 9 9999-9999" required maxlength="20"></div>
+          <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="Email" type="email" autocomplete="email" maxlength="120"></div>
+        </div>
+        <div class="field"><label for="f-interesse">Quero</label>
+          <select id="f-interesse" name="Interesse">
+            <option>Aula experimental (R$100, abatido na matrícula)</option>
+            <option>Avaliação gratuita de nível</option>
+            <option>Vaga na Turma de Fevereiro (Pro)</option>
+            <option>Aulas particulares (VIP)</option>
+            <option>Treinamento para minha empresa</option>
+          </select></div>
+        <div class="field-row">
+          <div class="field"><label for="f-nivel">Meu nível</label>
+            <select id="f-nivel" name="Nivel"><option>Não sei</option><option>Nunca estudei</option><option>Básico</option><option>Intermediário</option><option>Avançado</option></select></div>
+          <div class="field"><label for="f-periodo">Melhor horário</label>
+            <select id="f-periodo" name="Periodo"><option>Manhã</option><option>Almoço</option><option>Tarde</option><option selected>Noite</option><option>Sábado</option></select></div>
+        </div>
+        <div class="field"><label for="f-objetivo">Para que você precisa do inglês?</label><input id="f-objetivo" name="Objetivo" maxlength="200" placeholder="Ex.: reuniões no trabalho, viagem, entrevista…"></div>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent"><input type="checkbox" id="f-lgpd" required> Autorizo o contato da Raw English por WhatsApp, ligação ou e-mail sobre as aulas (LGPD).</label>
+        <button class="btn btn-lime" type="submit">Quero reservar meu horário</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
@@ -291,7 +344,8 @@
         <details><summary>Eu sou iniciante total. Serve para mim?</summary><p>Serve. A avaliação gratuita define o seu nível, e você entra numa turma do seu nível ou no plano particular. O Tutor de IA tem um modo iniciante que explica em português.</p></details>
         <details><summary>Como funciona o Tutor de IA?</summary><p>É um app que você instala no celular. Ele conversa com você em inglês, corrige seus erros, traduz quando você trava e treina os temas que o André passou na aula.</p></details>
         <details><summary>Quais horários vocês têm?</summary><p>Os horários das turmas são combinados com os alunos de cada grupo, normalmente à noite ou no horário de almoço. No VIP, o horário é seu.</p></details>
-        <details><summary>Como faço o pagamento?</summary><p>Mensalidade via PIX. Os detalhes são passados pelo WhatsApp na matrícula.</p></details>
+        <details><summary>Como funciona a aula experimental?</summary><p>É uma aula individual de 45 minutos com o André, por R$100. Se você fechar a matrícula, os R$100 voltam inteiros como desconto na primeira mensalidade. <a href="#agendar">Reserve seu horário aqui.</a></p></details>
+        <details><summary>Como faço o pagamento?</summary><p>Via PIX. A matrícula é um plano de 12 meses com mensalidade. Os detalhes do contrato são explicados pelo André na matrícula.</p></details>
       </div>
     </div>
   </section>
@@ -321,17 +375,38 @@
       <a href="https://instagram.com/rawenglishconsultant" target="_blank" rel="noopener">Instagram</a>
       <a href="mailto:rawandre@gmail.com">rawandre@gmail.com</a>
     </nav>
-    <p class="legal">© 2026 Raw English Consultant · Brasília-DF. Seus dados (nome, e-mail e WhatsApp) são usados apenas para contato sobre as aulas, conforme a LGPD, e nunca são compartilhados. <span class="ver">v2.0.0</span></p>
+    <p class="legal">© 2026 Raw English Consultant · Brasília-DF. Seus dados (nome, e-mail e WhatsApp) são usados apenas para contato sobre as aulas, conforme a LGPD, e nunca são compartilhados. <span class="ver">v2.1.0</span></p>
   </div>
 </footer>
 
 <div class="sticky-cta" id="sticky-cta">
-  <a class="btn btn-lime" href="#avaliacao">Avaliação grátis</a>
+  <a class="btn btn-lime" href="#agendar">Agendar aula</a>
   <a class="btn wa" data-wa="geral" href="#" aria-label="Falar no WhatsApp">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
   </a>
 </div>
 
-<script src="assets/site.js?v=2.0.0" defer></script>
+<!-- Mascot chat -->
+<button class="chat-fab" type="button" data-chat-open aria-label="Tirar dúvidas com o Rawzinho">
+  <img src="assets/mascot.webp" alt="" width="72" height="72">
+  <span class="chat-fab-hint">Dúvidas? Fala comigo!</span>
+</button>
+<div class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+  <div class="chat-head">
+    <img src="assets/mascot.webp" alt="" width="44" height="44">
+    <div><b id="chat-title">Rawzinho</b><small>Online · responde na hora</small></div>
+    <button type="button" class="chat-close" data-chat-close aria-label="Fechar">×</button>
+  </div>
+  <div class="chat-log" id="chat-log" aria-live="polite"></div>
+  <div class="chat-chips" id="chat-chips"></div>
+  <form class="chat-input" id="chat-form">
+    <label class="sr-only" for="chat-text">Sua pergunta</label>
+    <input id="chat-text" autocomplete="off" maxlength="200" placeholder="Pergunte qualquer coisa…">
+    <button type="submit" aria-label="Enviar">➤</button>
+  </form>
+</div>
+
+<script src="assets/site.js?v=2.1.0" defer></script>
+<script src="assets/mascot.js?v=2.1.0" defer></script>
 </body>
 </html>
