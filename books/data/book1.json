@@ -1,0 +1,1991 @@
+{
+ "id": "book1",
+ "title": "Book One",
+ "level": "Beginner",
+ "grammar": "Simple present",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Lesson One",
+   "focus": "Work, family & greetings",
+   "verbs": [
+    {
+     "word": "to want",
+     "examples": [
+      "I want a coffee, please.",
+      "Ana wants a new job in Brasília."
+     ]
+    },
+    {
+     "word": "to work",
+     "examples": [
+      "I work in an office downtown.",
+      "My father works on Saturday."
+     ]
+    },
+    {
+     "word": "to speak",
+     "examples": [
+      "I speak Portuguese and a little English.",
+      "Pedro speaks Spanish with his friend."
+     ]
+    },
+    {
+     "word": "to study",
+     "examples": [
+      "I study English in the morning.",
+      "My sister studies at night."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "I",
+     "examples": [
+      "I work in Brasília.",
+      "I study English with my friend."
+     ]
+    },
+    {
+     "word": "today",
+     "examples": [
+      "I work at home today."
+     ]
+    },
+    {
+     "word": "you",
+     "examples": [
+      "You speak English very well.",
+      "Do you work today?"
+     ]
+    },
+    {
+     "word": "tomorrow",
+     "examples": [
+      "I study English tomorrow."
+     ]
+    },
+    {
+     "word": "English",
+     "examples": [
+      "I want to speak English."
+     ]
+    },
+    {
+     "word": "Portuguese",
+     "examples": [
+      "My family speaks Portuguese at home."
+     ]
+    },
+    {
+     "word": "Spanish",
+     "examples": [
+      "Carla studies Spanish on Monday."
+     ]
+    },
+    {
+     "word": "with",
+     "examples": [
+      "I study with my brother."
+     ]
+    },
+    {
+     "word": "my",
+     "examples": [
+      "My mother works in a bank."
+     ]
+    },
+    {
+     "word": "and",
+     "examples": [
+      "I speak English and Portuguese.",
+      "My father and my mother work today."
+     ]
+    },
+    {
+     "word": "family",
+     "examples": [
+      "My family is from Brasília."
+     ]
+    },
+    {
+     "word": "father",
+     "examples": [
+      "My father works in an office."
+     ]
+    },
+    {
+     "word": "mother",
+     "examples": [
+      "My mother speaks Spanish."
+     ]
+    },
+    {
+     "word": "sister",
+     "examples": [
+      "My sister studies in the morning."
+     ]
+    },
+    {
+     "word": "brother",
+     "examples": [
+      "My brother wants a new car."
+     ]
+    },
+    {
+     "word": "friend",
+     "examples": [
+      "Lucas is my friend from work."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "please",
+     "examples": [
+      "A coffee, please.",
+      "Please speak slowly."
+     ]
+    },
+    {
+     "text": "thank you",
+     "examples": [
+      "Here is your coffee. — Thank you!"
+     ]
+    },
+    {
+     "text": "hi",
+     "examples": [
+      "Hi, Ana! How are you?"
+     ]
+    },
+    {
+     "text": "bye",
+     "examples": [
+      "Bye, Pedro! See you tomorrow."
+     ]
+    },
+    {
+     "text": "in the morning",
+     "examples": [
+      "I study English in the morning."
+     ]
+    },
+    {
+     "text": "in the afternoon",
+     "examples": [
+      "My father works in the afternoon."
+     ]
+    },
+    {
+     "text": "at night",
+     "examples": [
+      "I study at night."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Lesson Two",
+   "focus": "Work, home, food & sports",
+   "verbs": [
+    {
+     "word": "to have",
+     "examples": [
+      "I have two children.",
+      "Carla has a meeting with the boss."
+     ]
+    },
+    {
+     "word": "to sleep",
+     "examples": [
+      "I sleep eight hours at night.",
+      "My son sleeps late on Sunday."
+     ]
+    },
+    {
+     "word": "to eat",
+     "examples": [
+      "We eat rice and beans for lunch.",
+      "Pedro eats bread for breakfast."
+     ]
+    },
+    {
+     "word": "to play",
+     "examples": [
+      "I play soccer with my friends.",
+      "My daughter plays volleyball at school."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "manager",
+     "examples": [
+      "The manager works on Saturday."
+     ]
+    },
+    {
+     "word": "boss",
+     "examples": [
+      "My boss speaks English and Spanish."
+     ]
+    },
+    {
+     "word": "client",
+     "examples": [
+      "I have a client from São Paulo."
+     ]
+    },
+    {
+     "word": "children",
+     "examples": [
+      "My children play soccer after school."
+     ]
+    },
+    {
+     "word": "son",
+     "examples": [
+      "My son eats chicken for lunch."
+     ]
+    },
+    {
+     "word": "daughter",
+     "examples": [
+      "My daughter studies English."
+     ]
+    },
+    {
+     "word": "parents",
+     "examples": [
+      "My parents live in Brasília."
+     ]
+    },
+    {
+     "word": "your",
+     "examples": [
+      "Is this your coffee?",
+      "Your boss speaks English very well."
+     ]
+    },
+    {
+     "word": "home",
+     "examples": [
+      "I go home at six."
+     ]
+    },
+    {
+     "word": "at home",
+     "examples": [
+      "I work at home on Friday."
+     ]
+    },
+    {
+     "word": "fish",
+     "examples": [
+      "My mother eats fish on Friday."
+     ]
+    },
+    {
+     "word": "meat",
+     "examples": [
+      "I eat meat with rice and beans."
+     ]
+    },
+    {
+     "word": "chicken",
+     "examples": [
+      "We have chicken for dinner."
+     ]
+    },
+    {
+     "word": "bread",
+     "examples": [
+      "I eat bread and cheese for breakfast."
+     ]
+    },
+    {
+     "word": "cheese",
+     "examples": [
+      "Pedro likes cheese bread."
+     ]
+    },
+    {
+     "word": "ham",
+     "examples": [
+      "I want a ham sandwich, please."
+     ]
+    },
+    {
+     "word": "breakfast",
+     "examples": [
+      "I have breakfast at seven."
+     ]
+    },
+    {
+     "word": "lunch",
+     "examples": [
+      "We have lunch with the client."
+     ]
+    },
+    {
+     "word": "dinner",
+     "examples": [
+      "My family eats dinner together."
+     ]
+    },
+    {
+     "word": "soccer",
+     "examples": [
+      "Lucas plays soccer on the weekend."
+     ]
+    },
+    {
+     "word": "cards",
+     "examples": [
+      "My parents play cards at night."
+     ]
+    },
+    {
+     "word": "volleyball",
+     "examples": [
+      "We play volleyball on the beach."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "for breakfast",
+     "examples": [
+      "I have coffee and bread for breakfast."
+     ]
+    },
+    {
+     "text": "for lunch",
+     "examples": [
+      "We eat rice and beans for lunch."
+     ]
+    },
+    {
+     "text": "for dinner",
+     "examples": [
+      "What do you eat for dinner? — Fish."
+     ]
+    },
+    {
+     "text": "this morning",
+     "examples": [
+      "I have a meeting this morning."
+     ]
+    },
+    {
+     "text": "this afternoon",
+     "examples": [
+      "I play volleyball this afternoon."
+     ]
+    },
+    {
+     "text": "tonight",
+     "examples": [
+      "We have pizza tonight."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Lesson Three",
+   "focus": "Drinks, places & people",
+   "verbs": [
+    {
+     "word": "to need",
+     "examples": [
+      "I need a coffee in the morning.",
+      "Ana needs a new book."
+     ]
+    },
+    {
+     "word": "to drink",
+     "examples": [
+      "I drink water at work.",
+      "My father drinks coffee with milk."
+     ]
+    },
+    {
+     "word": "to stay",
+     "examples": [
+      "I stay at home on Sunday.",
+      "Pedro stays in the office until six."
+     ]
+    },
+    {
+     "word": "to read",
+     "examples": [
+      "I read the newspaper at breakfast.",
+      "My mother reads a book at night."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "water",
+     "examples": [
+      "I drink a lot of water."
+     ]
+    },
+    {
+     "word": "coffee",
+     "examples": [
+      "Brazilians drink coffee every day."
+     ]
+    },
+    {
+     "word": "milk",
+     "examples": [
+      "My son drinks milk for breakfast."
+     ]
+    },
+    {
+     "word": "tea",
+     "examples": [
+      "My mother drinks tea at night."
+     ]
+    },
+    {
+     "word": "juice",
+     "examples": [
+      "I want an orange juice, please."
+     ]
+    },
+    {
+     "word": "beer",
+     "examples": [
+      "We drink beer on the weekend."
+     ]
+    },
+    {
+     "word": "in the office",
+     "examples": [
+      "I stay in the office until six."
+     ]
+    },
+    {
+     "word": "house",
+     "examples": [
+      "My parents have a big house."
+     ]
+    },
+    {
+     "word": "alone",
+     "examples": [
+      "My brother lives alone."
+     ]
+    },
+    {
+     "word": "here",
+     "examples": [
+      "I work here.",
+      "Please stay here."
+     ]
+    },
+    {
+     "word": "there",
+     "examples": [
+      "The bank is there.",
+      "My friend lives there."
+     ]
+    },
+    {
+     "word": "newspaper",
+     "examples": [
+      "My father reads the newspaper every morning."
+     ]
+    },
+    {
+     "word": "magazine",
+     "examples": [
+      "Carla reads a magazine on the bus."
+     ]
+    },
+    {
+     "word": "book",
+     "examples": [
+      "I need a book for English class."
+     ]
+    },
+    {
+     "word": "letter",
+     "examples": [
+      "My grandmother writes a letter every month."
+     ]
+    },
+    {
+     "word": "this",
+     "examples": [
+      "This is my book.",
+      "I need this coffee."
+     ]
+    },
+    {
+     "word": "that",
+     "examples": [
+      "That is my house.",
+      "I want that magazine."
+     ]
+    },
+    {
+     "word": "again",
+     "examples": [
+      "Please read it again."
+     ]
+    },
+    {
+     "word": "woman",
+     "examples": [
+      "That woman is my teacher."
+     ]
+    },
+    {
+     "word": "man",
+     "examples": [
+      "The man drinks coffee alone."
+     ]
+    },
+    {
+     "word": "boy",
+     "examples": [
+      "The boy plays soccer after school."
+     ]
+    },
+    {
+     "word": "girl",
+     "examples": [
+      "The girl reads a book."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "see you tomorrow",
+     "examples": [
+      "Bye, Ana! — See you tomorrow!"
+     ]
+    },
+    {
+     "text": "see you tonight",
+     "examples": [
+      "Dinner at eight? — Yes, see you tonight."
+     ]
+    },
+    {
+     "text": "see you later",
+     "examples": [
+      "I need to work now. See you later!"
+     ]
+    },
+    {
+     "text": "see you this afternoon",
+     "examples": [
+      "The meeting is at three. See you this afternoon."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Lesson Four",
+   "focus": "Food, school & the days of the week",
+   "verbs": [
+    {
+     "word": "to like",
+     "examples": [
+      "I like rice and beans.",
+      "My sister likes French wine."
+     ]
+    },
+    {
+     "word": "to write",
+     "examples": [
+      "I write emails in English.",
+      "Pedro writes a postcard to his mother."
+     ]
+    },
+    {
+     "word": "to learn",
+     "examples": [
+      "I learn new words every day.",
+      "My son learns German at school."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "when",
+     "examples": [
+      "When do you study English?",
+      "I drink coffee when I work."
+     ]
+    },
+    {
+     "word": "sometimes",
+     "examples": [
+      "I sometimes work on Saturday."
+     ]
+    },
+    {
+     "word": "how",
+     "examples": [
+      "How do you say this in English?"
+     ]
+    },
+    {
+     "word": "fruit",
+     "examples": [
+      "I eat fruit for breakfast."
+     ]
+    },
+    {
+     "word": "wine",
+     "examples": [
+      "My father likes red wine."
+     ]
+    },
+    {
+     "word": "postcard",
+     "examples": [
+      "Carla writes a postcard from the beach."
+     ]
+    },
+    {
+     "word": "German",
+     "examples": [
+      "My boss speaks German."
+     ]
+    },
+    {
+     "word": "French",
+     "examples": [
+      "I like French bread."
+     ]
+    },
+    {
+     "word": "relative",
+     "examples": [
+      "I have a relative in the USA."
+     ]
+    },
+    {
+     "word": "school",
+     "examples": [
+      "My children go to school in the morning."
+     ]
+    },
+    {
+     "word": "store",
+     "examples": [
+      "The store opens at nine."
+     ]
+    },
+    {
+     "word": "noon",
+     "examples": [
+      "We have lunch at noon."
+     ]
+    },
+    {
+     "word": "rice",
+     "examples": [
+      "Brazilians eat rice every day."
+     ]
+    },
+    {
+     "word": "beans",
+     "examples": [
+      "I like rice and beans for lunch."
+     ]
+    },
+    {
+     "word": "salad",
+     "examples": [
+      "I eat salad with chicken."
+     ]
+    },
+    {
+     "word": "but",
+     "examples": [
+      "I like fish, but I prefer meat.",
+      "I speak English, but not Spanish."
+     ]
+    },
+    {
+     "word": "or",
+     "examples": [
+      "Coffee or tea?",
+      "Do you work on Saturday or Sunday?"
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "on the weekend",
+     "examples": [
+      "I play soccer on the weekend."
+     ]
+    },
+    {
+     "text": "very much",
+     "examples": [
+      "I like Brasília very much.",
+      "Thank you very much!"
+     ]
+    },
+    {
+     "text": "a lot",
+     "examples": [
+      "My son eats a lot.",
+      "I like English a lot."
+     ]
+    },
+    {
+     "text": "days of the week",
+     "examples": [
+      "Monday and Friday are days of the week."
+     ]
+    },
+    {
+     "text": "Sunday",
+     "examples": [
+      "My family has lunch together on Sunday."
+     ]
+    },
+    {
+     "text": "Monday",
+     "examples": [
+      "I start work early on Monday."
+     ]
+    },
+    {
+     "text": "Tuesday",
+     "examples": [
+      "I study English on Tuesday."
+     ]
+    },
+    {
+     "text": "Wednesday",
+     "examples": [
+      "Lucas plays soccer on Wednesday."
+     ]
+    },
+    {
+     "text": "Thursday",
+     "examples": [
+      "We have a meeting on Thursday."
+     ]
+    },
+    {
+     "text": "Friday",
+     "examples": [
+      "I work at home on Friday."
+     ]
+    },
+    {
+     "text": "Saturday",
+     "examples": [
+      "We go to the beach on Saturday."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Lesson Five",
+   "focus": "Review of lessons 1–4",
+   "review": true,
+   "reviewOf": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verbs": [],
+   "vocab": [],
+   "expressions": []
+  },
+  {
+   "n": 6,
+   "title": "Lesson Six",
+   "focus": "Places in the city & habits",
+   "verbs": [
+    {
+     "word": "to prefer",
+     "examples": [
+      "I prefer coffee to tea.",
+      "Ana prefers the beach to the city."
+     ]
+    },
+    {
+     "word": "to go",
+     "examples": [
+      "I go to the bank on Monday.",
+      "My wife goes to church on Sunday."
+     ]
+    },
+    {
+     "word": "to visit",
+     "examples": [
+      "We visit my parents on the weekend.",
+      "Pedro visits his girlfriend every Friday."
+     ]
+    },
+    {
+     "word": "to help",
+     "examples": [
+      "I help my mother at home.",
+      "The teacher helps the students."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "movies",
+     "examples": [
+      "We go to the movies on Saturday."
+     ]
+    },
+    {
+     "word": "church",
+     "examples": [
+      "My grandmother goes to church every Sunday."
+     ]
+    },
+    {
+     "word": "bank",
+     "examples": [
+      "I go to the bank at noon."
+     ]
+    },
+    {
+     "word": "downtown",
+     "examples": [
+      "My office is downtown."
+     ]
+    },
+    {
+     "word": "airport",
+     "examples": [
+      "The airport in Brasília is big."
+     ]
+    },
+    {
+     "word": "beach",
+     "examples": [
+      "We love the beach in Bahia."
+     ]
+    },
+    {
+     "word": "drugstore",
+     "examples": [
+      "The drugstore opens at eight."
+     ]
+    },
+    {
+     "word": "post office",
+     "examples": [
+      "The post office is near the bank."
+     ]
+    },
+    {
+     "word": "restaurant",
+     "examples": [
+      "We have lunch at a restaurant downtown."
+     ]
+    },
+    {
+     "word": "doctor",
+     "examples": [
+      "My sister is a doctor."
+     ]
+    },
+    {
+     "word": "dentist",
+     "examples": [
+      "I visit the dentist in June."
+     ]
+    },
+    {
+     "word": "teacher",
+     "examples": [
+      "My English teacher is from Brasília."
+     ]
+    },
+    {
+     "word": "husband",
+     "examples": [
+      "My husband cooks on Sunday."
+     ]
+    },
+    {
+     "word": "wife",
+     "examples": [
+      "His wife works at the airport."
+     ]
+    },
+    {
+     "word": "boyfriend",
+     "examples": [
+      "Carla's boyfriend plays volleyball."
+     ]
+    },
+    {
+     "word": "girlfriend",
+     "examples": [
+      "Lucas and his girlfriend go to the movies."
+     ]
+    },
+    {
+     "word": "what",
+     "examples": [
+      "What do you want for lunch?",
+      "What is your name?"
+     ]
+    },
+    {
+     "word": "where",
+     "examples": [
+      "Where do you work?",
+      "Where is the drugstore?"
+     ]
+    },
+    {
+     "word": "usually",
+     "examples": [
+      "I usually have lunch at noon."
+     ]
+    },
+    {
+     "word": "always",
+     "examples": [
+      "My father always reads the newspaper."
+     ]
+    },
+    {
+     "word": "never",
+     "examples": [
+      "I never work on Sunday."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "every day",
+     "examples": [
+      "I study English every day."
+     ]
+    },
+    {
+     "text": "every morning",
+     "examples": [
+      "I drink coffee every morning."
+     ]
+    },
+    {
+     "text": "every afternoon",
+     "examples": [
+      "My son plays soccer every afternoon."
+     ]
+    },
+    {
+     "text": "every night",
+     "examples": [
+      "My mother reads every night."
+     ]
+    },
+    {
+     "text": "by the way",
+     "examples": [
+      "By the way, where do you work?"
+     ]
+    },
+    {
+     "text": "I see",
+     "examples": [
+      "I work from home on Friday. — I see."
+     ]
+    },
+    {
+     "text": "how about",
+     "examples": [
+      "How about pizza tonight?",
+      "How about a coffee?"
+     ]
+    },
+    {
+     "text": "all right",
+     "examples": [
+      "Lunch at noon? — All right!"
+     ]
+    },
+    {
+     "text": "right now",
+     "examples": [
+      "I need help right now.",
+      "My boss is in a meeting right now."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Lesson Seven",
+   "focus": "Shopping, food & object pronouns",
+   "verbs": [
+    {
+     "word": "to know",
+     "examples": [
+      "I know a good restaurant downtown.",
+      "Ana knows my brother."
+     ]
+    },
+    {
+     "word": "to buy",
+     "examples": [
+      "I buy bread every morning.",
+      "My father buys flowers for my mother."
+     ]
+    },
+    {
+     "word": "to sell",
+     "examples": [
+      "They sell cars in that store.",
+      "Pedro sells tickets at the airport."
+     ]
+    },
+    {
+     "word": "to come",
+     "examples": [
+      "My parents come to Brasília in July.",
+      "Carla comes to work by bus."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "why",
+     "examples": [
+      "Why do you study English?"
+     ]
+    },
+    {
+     "word": "because",
+     "examples": [
+      "I study English because I travel a lot."
+     ]
+    },
+    {
+     "word": "about",
+     "examples": [
+      "We talk about soccer every day."
+     ]
+    },
+    {
+     "word": "from",
+     "examples": [
+      "I am from Brasília.",
+      "Lucas is from Bahia."
+     ]
+    },
+    {
+     "word": "money",
+     "examples": [
+      "I need money for the ticket."
+     ]
+    },
+    {
+     "word": "ticket",
+     "examples": [
+      "I buy a ticket for the soccer game."
+     ]
+    },
+    {
+     "word": "TV set",
+     "examples": [
+      "We have a new TV set at home."
+     ]
+    },
+    {
+     "word": "dessert",
+     "examples": [
+      "I want cake for dessert."
+     ]
+    },
+    {
+     "word": "food",
+     "examples": [
+      "I love Brazilian food."
+     ]
+    },
+    {
+     "word": "soda",
+     "examples": [
+      "My son drinks soda with lunch."
+     ]
+    },
+    {
+     "word": "cake",
+     "examples": [
+      "My mother makes a chocolate cake."
+     ]
+    },
+    {
+     "word": "car",
+     "examples": [
+      "My brother wants a new car."
+     ]
+    },
+    {
+     "word": "gas station",
+     "examples": [
+      "The gas station is near my house."
+     ]
+    },
+    {
+     "word": "bicycle",
+     "examples": [
+      "I go to work by bicycle."
+     ]
+    },
+    {
+     "word": "vacation",
+     "examples": [
+      "We go to the beach on vacation."
+     ]
+    },
+    {
+     "word": "flower",
+     "examples": [
+      "My husband buys me a flower."
+     ]
+    },
+    {
+     "word": "me",
+     "examples": [
+      "Please call me tomorrow.",
+      "My boss knows me."
+     ]
+    },
+    {
+     "word": "you",
+     "examples": [
+      "I know you.",
+      "I help you with your English."
+     ]
+    },
+    {
+     "word": "her",
+     "examples": [
+      "I visit her on Sunday.",
+      "Ana is my friend. I like her."
+     ]
+    },
+    {
+     "word": "him",
+     "examples": [
+      "Pedro is here. I see him.",
+      "I call him every day."
+     ]
+    },
+    {
+     "word": "his",
+     "examples": [
+      "His car is new.",
+      "Lucas loves his family."
+     ]
+    },
+    {
+     "word": "it",
+     "examples": [
+      "I like this cake. I want it.",
+      "It is a big city."
+     ]
+    },
+    {
+     "word": "us",
+     "examples": [
+      "My boss helps us.",
+      "Please visit us in Brasília."
+     ]
+    },
+    {
+     "word": "them",
+     "examples": [
+      "I love my parents. I visit them.",
+      "I buy flowers and give them to her."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "something",
+     "examples": [
+      "I want something to drink.",
+      "Do you need something? — No, thanks."
+     ]
+    },
+    {
+     "text": "anything",
+     "examples": [
+      "Do you need anything from the store?"
+     ]
+    },
+    {
+     "text": "nothing",
+     "examples": [
+      "I eat nothing before lunch.",
+      "What do you want? — Nothing, thanks."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Lesson Eight",
+   "focus": "City life, work & transportation",
+   "verbs": [
+    {
+     "word": "to live",
+     "examples": [
+      "I live in an apartment in Brasília.",
+      "My sister lives on a farm."
+     ]
+    },
+    {
+     "word": "to cook",
+     "examples": [
+      "I cook rice and beans every day.",
+      "My husband cooks on the weekend."
+     ]
+    },
+    {
+     "word": "to say",
+     "examples": [
+      "What do you say in English?",
+      "My boss always says thank you."
+     ]
+    },
+    {
+     "word": "to take",
+     "examples": [
+      "I take the bus to work.",
+      "Ana takes her son to school."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "city",
+     "examples": [
+      "Brasília is a beautiful city."
+     ]
+    },
+    {
+     "word": "apartment",
+     "examples": [
+      "We live in a small apartment."
+     ]
+    },
+    {
+     "word": "park",
+     "examples": [
+      "I walk in the park on Sunday."
+     ]
+    },
+    {
+     "word": "game",
+     "examples": [
+      "We watch the game at home."
+     ]
+    },
+    {
+     "word": "soccer game",
+     "examples": [
+      "My father loves a good soccer game."
+     ]
+    },
+    {
+     "word": "circus",
+     "examples": [
+      "The children love the circus."
+     ]
+    },
+    {
+     "word": "swimming pool",
+     "examples": [
+      "Our apartment has a swimming pool."
+     ]
+    },
+    {
+     "word": "farm",
+     "examples": [
+      "My grandparents live on a farm in Goiás."
+     ]
+    },
+    {
+     "word": "hospital",
+     "examples": [
+      "My sister works at the hospital."
+     ]
+    },
+    {
+     "word": "business",
+     "examples": [
+      "My father has a small business."
+     ]
+    },
+    {
+     "word": "company",
+     "examples": [
+      "I work for a big company."
+     ]
+    },
+    {
+     "word": "factory",
+     "examples": [
+      "Lucas works in a car factory."
+     ]
+    },
+    {
+     "word": "job",
+     "examples": [
+      "I like my job very much."
+     ]
+    },
+    {
+     "word": "week",
+     "examples": [
+      "I study English three times a week."
+     ]
+    },
+    {
+     "word": "month",
+     "examples": [
+      "I visit my parents every month."
+     ]
+    },
+    {
+     "word": "some",
+     "examples": [
+      "I want some coffee, please.",
+      "Some people work on Sunday."
+     ]
+    },
+    {
+     "word": "more",
+     "examples": [
+      "I need more money.",
+      "More coffee, please!"
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "by car",
+     "examples": [
+      "I go to work by car."
+     ]
+    },
+    {
+     "text": "by bus",
+     "examples": [
+      "My son goes to school by bus."
+     ]
+    },
+    {
+     "text": "by train",
+     "examples": [
+      "In São Paulo, I go downtown by train."
+     ]
+    },
+    {
+     "text": "by plane",
+     "examples": [
+      "We go to Salvador by plane."
+     ]
+    },
+    {
+     "text": "by motorcycle",
+     "examples": [
+      "Pedro comes to work by motorcycle."
+     ]
+    },
+    {
+     "text": "how many",
+     "examples": [
+      "How many children do you have? — Two."
+     ]
+    },
+    {
+     "text": "how much",
+     "examples": [
+      "How much is the ticket?"
+     ]
+    },
+    {
+     "text": "to take a trip",
+     "examples": [
+      "We like to take a trip in July."
+     ]
+    },
+    {
+     "text": "numbers 1–1000",
+     "examples": [
+      "Numbers: one, ten, one hundred, one thousand."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Lesson Nine",
+   "focus": "Countries, time & the months of the year",
+   "verbs": [
+    {
+     "word": "to understand",
+     "examples": [
+      "I understand English when you speak slowly.",
+      "My boss understands Spanish."
+     ]
+    },
+    {
+     "word": "to travel",
+     "examples": [
+      "I travel to São Paulo every month.",
+      "Carla travels for work."
+     ]
+    },
+    {
+     "word": "to close",
+     "examples": [
+      "The bank closes at four.",
+      "Please close the door."
+     ]
+    },
+    {
+     "word": "to open",
+     "examples": [
+      "The store opens at nine.",
+      "My son opens the window in the morning."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "he",
+     "examples": [
+      "He works at the airport.",
+      "This is Pedro. He is my friend."
+     ]
+    },
+    {
+     "word": "she",
+     "examples": [
+      "She speaks French.",
+      "Ana is a teacher. She works downtown."
+     ]
+    },
+    {
+     "word": "country",
+     "examples": [
+      "Brazil is a big country."
+     ]
+    },
+    {
+     "word": "in the USA",
+     "examples": [
+      "My cousin lives in the USA."
+     ]
+    },
+    {
+     "word": "in Spain",
+     "examples": [
+      "They speak Spanish in Spain."
+     ]
+    },
+    {
+     "word": "in France",
+     "examples": [
+      "People drink wine in France."
+     ]
+    },
+    {
+     "word": "in England",
+     "examples": [
+      "My friend studies in England."
+     ]
+    },
+    {
+     "word": "in Brazil",
+     "examples": [
+      "We eat rice and beans in Brazil."
+     ]
+    },
+    {
+     "word": "year",
+     "examples": [
+      "I travel to the beach once a year."
+     ]
+    },
+    {
+     "word": "holiday",
+     "examples": [
+      "We stay at home on the holiday."
+     ]
+    },
+    {
+     "word": "door",
+     "examples": [
+      "Please open the door."
+     ]
+    },
+    {
+     "word": "window",
+     "examples": [
+      "I close the window at night."
+     ]
+    },
+    {
+     "word": "gift",
+     "examples": [
+      "I buy a gift for my mother."
+     ]
+    },
+    {
+     "word": "so",
+     "examples": [
+      "I am tired, so I stay home.",
+      "I love you so much."
+     ]
+    },
+    {
+     "word": "together",
+     "examples": [
+      "My family has lunch together on Sunday."
+     ]
+    },
+    {
+     "word": "part time",
+     "examples": [
+      "My sister works part time."
+     ]
+    },
+    {
+     "word": "full time",
+     "examples": [
+      "I work full time in an office."
+     ]
+    },
+    {
+     "word": "watch",
+     "examples": [
+      "My father has a new watch."
+     ]
+    },
+    {
+     "word": "secretary",
+     "examples": [
+      "The secretary opens the office at eight."
+     ]
+    },
+    {
+     "word": "before",
+     "examples": [
+      "I drink coffee before work."
+     ]
+    },
+    {
+     "word": "after",
+     "examples": [
+      "We play soccer after school."
+     ]
+    },
+    {
+     "word": "months of the year",
+     "examples": [
+      "There are twelve months of the year."
+     ]
+    },
+    {
+     "word": "January",
+     "examples": [
+      "We go to the beach in January."
+     ]
+    },
+    {
+     "word": "February",
+     "examples": [
+      "Brazilians love Carnival in February."
+     ]
+    },
+    {
+     "word": "March",
+     "examples": [
+      "School starts in March."
+     ]
+    },
+    {
+     "word": "April",
+     "examples": [
+      "My birthday is in April."
+     ]
+    },
+    {
+     "word": "May",
+     "examples": [
+      "I visit my parents in May."
+     ]
+    },
+    {
+     "word": "June",
+     "examples": [
+      "We eat popcorn at June parties."
+     ]
+    },
+    {
+     "word": "July",
+     "examples": [
+      "My children have vacation in July."
+     ]
+    },
+    {
+     "word": "August",
+     "examples": [
+      "It is very dry in Brasília in August."
+     ]
+    },
+    {
+     "word": "September",
+     "examples": [
+      "I start a new course in September."
+     ]
+    },
+    {
+     "word": "October",
+     "examples": [
+      "It rains a lot in October."
+     ]
+    },
+    {
+     "word": "November",
+     "examples": [
+      "My company has a meeting in November."
+     ]
+    },
+    {
+     "word": "December",
+     "examples": [
+      "My family has a big dinner in December."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "it's ok",
+     "examples": [
+      "Sorry, I'm late! — It's ok."
+     ]
+    },
+    {
+     "text": "you're welcome",
+     "examples": [
+      "Thank you for the coffee! — You're welcome."
+     ]
+    },
+    {
+     "text": "how do you like",
+     "examples": [
+      "How do you like Brasília?",
+      "How do you like your coffee? — Black."
+     ]
+    },
+    {
+     "text": "nowadays",
+     "examples": [
+      "Nowadays I work at home."
+     ]
+    },
+    {
+     "text": "to go out",
+     "examples": [
+      "We like to go out on Friday night."
+     ]
+    },
+    {
+     "text": "no problem",
+     "examples": [
+      "Can you help me? — No problem!",
+      "Thanks a lot! — No problem."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Lesson Ten",
+   "focus": "Plans, parties & how often",
+   "verbs": [
+    {
+     "word": "to think",
+     "examples": [
+      "I think English is easy.",
+      "My wife thinks about a new job."
+     ]
+    },
+    {
+     "word": "to start",
+     "examples": [
+      "I start work at eight.",
+      "The class starts at seven."
+     ]
+    },
+    {
+     "word": "to finish",
+     "examples": [
+      "I finish work at six.",
+      "My son finishes school at noon."
+     ]
+    },
+    {
+     "word": "to call",
+     "examples": [
+      "I call my mother every day.",
+      "Ana calls the client in the morning."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "we",
+     "examples": [
+      "We live in Brasília.",
+      "We eat dinner together."
+     ]
+    },
+    {
+     "word": "they",
+     "examples": [
+      "They work at the bank.",
+      "My parents are nice. They help me."
+     ]
+    },
+    {
+     "word": "who",
+     "examples": [
+      "Who is your teacher?",
+      "Who works on Saturday?"
+     ]
+    },
+    {
+     "word": "next",
+     "examples": [
+      "I travel next month."
+     ]
+    },
+    {
+     "word": "until",
+     "examples": [
+      "I work until six."
+     ]
+    },
+    {
+     "word": "midnight",
+     "examples": [
+      "We dance until midnight."
+     ]
+    },
+    {
+     "word": "soon",
+     "examples": [
+      "My birthday is soon."
+     ]
+    },
+    {
+     "word": "cousin",
+     "examples": [
+      "My cousin lives in Goiânia."
+     ]
+    },
+    {
+     "word": "new",
+     "examples": [
+      "I have a new job."
+     ]
+    },
+    {
+     "word": "during",
+     "examples": [
+      "I never call my mother during work."
+     ]
+    },
+    {
+     "word": "ice",
+     "examples": [
+      "I want my soda with ice, please."
+     ]
+    },
+    {
+     "word": "barbecue",
+     "examples": [
+      "We have a barbecue every Sunday."
+     ]
+    },
+    {
+     "word": "popcorn",
+     "examples": [
+      "We eat popcorn at the movies."
+     ]
+    },
+    {
+     "word": "sandwich",
+     "examples": [
+      "I eat a sandwich for lunch."
+     ]
+    },
+    {
+     "word": "rose",
+     "examples": [
+      "He gives her a red rose."
+     ]
+    },
+    {
+     "word": "birthday",
+     "examples": [
+      "Today is my birthday!"
+     ]
+    },
+    {
+     "word": "dress",
+     "examples": [
+      "She wants a new dress for the party."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "once",
+     "examples": [
+      "I visit my grandmother once a month."
+     ]
+    },
+    {
+     "text": "twice",
+     "examples": [
+      "I study English twice a week."
+     ]
+    },
+    {
+     "text": "a day",
+     "examples": [
+      "I drink coffee three times a day."
+     ]
+    },
+    {
+     "text": "a week",
+     "examples": [
+      "We play soccer twice a week."
+     ]
+    },
+    {
+     "text": "a month",
+     "examples": [
+      "I go to the dentist once a month."
+     ]
+    },
+    {
+     "text": "a year",
+     "examples": [
+      "We go to the beach once a year."
+     ]
+    },
+    {
+     "text": "tomorrow morning",
+     "examples": [
+      "I have a meeting tomorrow morning."
+     ]
+    },
+    {
+     "text": "tomorrow night",
+     "examples": [
+      "We have a barbecue tomorrow night."
+     ]
+    },
+    {
+     "text": "overtime",
+     "examples": [
+      "I work overtime on Friday."
+     ]
+    },
+    {
+     "text": "on the other hand",
+     "examples": [
+      "My job is hard. On the other hand, I love it."
+     ]
+    },
+    {
+     "text": "just",
+     "examples": [
+      "I just want a coffee.",
+      "Just a moment, please."
+     ]
+    },
+    {
+     "text": "to work out",
+     "examples": [
+      "I like to work out in the morning.",
+      "Lucas works out at the gym."
+     ]
+    },
+    {
+     "text": "then",
+     "examples": [
+      "I have breakfast, then I go to work."
+     ]
+    },
+    {
+     "text": "once in a while",
+     "examples": [
+      "I eat pizza once in a while."
+     ]
+    },
+    {
+     "text": "bucks",
+     "examples": [
+      "This ticket is twenty bucks."
+     ]
+    },
+    {
+     "text": "what kind of",
+     "examples": [
+      "What kind of music do you like?",
+      "What kind of food do you prefer?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Lesson Eleven",
+   "focus": "Review of lessons 6–10",
+   "review": true,
+   "reviewOf": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "verbs": [],
+   "vocab": [],
+   "expressions": []
+  }
+ ]
+}

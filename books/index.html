@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Livros Raw English — Book One, Two e Three online</title>
+  <meta name="description" content="Os livros originais de André Raw, agora interativos: toque numa palavra, ouça a pronúncia, veja imagens e pratique com flashcards. 100% em inglês.">
+  <meta name="theme-color" content="#0b1626">
+  <link rel="canonical" href="https://rawenglish.com.br/books/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Livros Raw English — interativos">
+  <meta property="og:description" content="Book One, Two e Three: palavras, frases e expressões com áudio, imagens e flashcards.">
+  <meta property="og:image" content="https://rawenglish.com.br/assets/hero-poster.webp">
+  <link rel="icon" href="../assets/logo-raw.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="books.css?v=1.0.0">
+</head>
+<body>
+<a class="skip" href="#view" data-i18n="ui.skip">Pular para o conteúdo</a>
+
+<header class="bk-header">
+  <div class="bk-wrap bk-nav">
+    <a class="bk-brand" href="#/" aria-label="Raw English Books">
+      <img src="../assets/logo-raw.png" alt="" width="61" height="40">
+      <span>Raw English<small data-i18n="ui.brandSub">Livros interativos</small></span>
+    </a>
+    <div class="bk-tools">
+      <a class="bk-back" href="../" data-i18n="ui.site">← Site</a>
+      <div data-lang-toggle></div>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="bk-view" tabindex="-1" aria-live="polite">
+  <div class="bk-wrap bk-loading" data-i18n="ui.loading">Carregando…</div>
+</main>
+
+<footer class="bk-footer">
+  <div class="bk-wrap bk-foot">
+    <p><span data-i18n="ui.footNote">Livros originais de André Raw · Raw English Consultant · Brasília-DF.</span></p>
+    <p class="bk-foot-links">
+      <a href="../" data-i18n="ui.footSite">Site</a>
+      <a href="../app/" data-i18n="ui.footTutor">Tutor IA</a>
+      <span class="bk-ver">v1.0.0</span>
+    </p>
+  </div>
+</footer>
+
+<!-- Word sheet (bottom sheet on mobile, side panel on desktop) -->
+<div class="sheet-scrim" id="sheet-scrim" hidden></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-word" hidden>
+  <div class="sheet-grab" aria-hidden="true"></div>
+  <button type="button" class="sheet-close" id="sheet-close" aria-label="Fechar" data-i18n-attr="aria-label:ui.close">×</button>
+  <div class="sheet-body" id="sheet-body"></div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+  window.RAW_I18N = {
+    __title: 'Raw English Books — Book One, Two and Three online',
+    'ui.skip': 'Skip to content',
+    'ui.brandSub': 'Interactive books',
+    'ui.site': '← Website',
+    'ui.loading': 'Loading…',
+    'ui.footNote': 'Original books by André Raw · Raw English Consultant · Brasília, Brazil.',
+    'ui.footSite': 'Website',
+    'ui.footTutor': 'AI Tutor',
+    'ui.close': 'Close'
+  };
+</script>
+<script src="../assets/lang.js?v=2.2.0"></script>
+<script src="js/core.js?v=1.0.0" defer></script>
+<script src="js/views.js?v=1.0.0" defer></script>
+<script src="js/sheet.js?v=1.0.0" defer></script>
+<script src="js/practice.js?v=1.0.0" defer></script>
+<script src="books.js?v=1.0.0" defer></script>
+</body>
+</html>

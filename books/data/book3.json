@@ -1,0 +1,1842 @@
+{
+ "id": "book3",
+ "title": "Book Three",
+ "level": "Pre-intermediate",
+ "grammar": "Used to, modals, going to, comparisons",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Lesson One",
+   "focus": "Used to + how often",
+   "verbs": [
+    {
+     "word": "to use",
+     "forms": "use – used",
+     "examples": [
+      "I used to use the bus to go to work.",
+      "How often do you use your car in Brasília?"
+     ]
+    },
+    {
+     "word": "to prepare",
+     "forms": "prepare – prepared",
+     "examples": [
+      "My grandmother used to prepare feijoada on Saturdays.",
+      "How often do you prepare dinner at home?"
+     ]
+    },
+    {
+     "word": "to spend",
+     "forms": "spend – spent",
+     "examples": [
+      "We used to spend our vacations in Bahia.",
+      "Last year I spent a week in Rio."
+     ]
+    },
+    {
+     "word": "to feel",
+     "forms": "feel – felt",
+     "examples": [
+      "I used to feel nervous before English class.",
+      "How often do you feel tired after work?"
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "supper",
+     "examples": [
+      "We used to have a light supper at eight."
+     ]
+    },
+    {
+     "word": "leftovers",
+     "examples": [
+      "I usually take leftovers to work for lunch."
+     ]
+    },
+    {
+     "word": "snack",
+     "examples": [
+      "How often do you eat a snack in the afternoon?"
+     ]
+    },
+    {
+     "word": "snack bar",
+     "examples": [
+      "There used to be a snack bar near my school."
+     ]
+    },
+    {
+     "word": "confident",
+     "examples": [
+      "Now I feel confident when I speak English."
+     ]
+    },
+    {
+     "word": "seafood",
+     "examples": [
+      "We used to eat seafood every summer in Salvador."
+     ]
+    },
+    {
+     "word": "excited",
+     "examples": [
+      "The kids were excited about the trip to Rio."
+     ]
+    },
+    {
+     "word": "sleepy",
+     "examples": [
+      "I always feel sleepy after a big lunch."
+     ]
+    },
+    {
+     "word": "appetizer",
+     "examples": [
+      "We ordered cheese bread as an appetizer."
+     ]
+    },
+    {
+     "word": "vinegar",
+     "examples": [
+      "Put some olive oil and vinegar on the salad."
+     ]
+    },
+    {
+     "word": "olive oil",
+     "examples": [
+      "My mother used to cook everything with olive oil."
+     ]
+    },
+    {
+     "word": "candy",
+     "examples": [
+      "I used to eat a lot of candy as a kid."
+     ]
+    },
+    {
+     "word": "garbage",
+     "examples": [
+      "How often do you take out the garbage?"
+     ]
+    },
+    {
+     "word": "dirty",
+     "examples": [
+      "My shoes got dirty in the rain."
+     ]
+    },
+    {
+     "word": "embarrassed",
+     "examples": [
+      "I felt embarrassed when I forgot his name."
+     ]
+    },
+    {
+     "word": "gold",
+     "examples": [
+      "She has a beautiful gold necklace."
+     ]
+    },
+    {
+     "word": "silver",
+     "examples": [
+      "My father used to wear a silver watch."
+     ]
+    },
+    {
+     "word": "angry",
+     "examples": [
+      "My boss was angry because I was late."
+     ]
+    },
+    {
+     "word": "thing",
+     "examples": [
+      "I need to buy a few things at the store."
+     ]
+    },
+    {
+     "word": "toast",
+     "examples": [
+      "I used to have toast and coffee for breakfast."
+     ]
+    },
+    {
+     "word": "spice",
+     "examples": [
+      "This dish has too much spice for me."
+     ]
+    },
+    {
+     "word": "sugar",
+     "examples": [
+      "I don't put sugar in my coffee anymore."
+     ]
+    },
+    {
+     "word": "cash",
+     "examples": [
+      "Do you pay with cash or a card?"
+     ]
+    },
+    {
+     "word": "ring",
+     "examples": [
+      "He bought a ring for his girlfriend."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "to feel down",
+     "examples": [
+      "I felt down after I lost my job.",
+      "You look down today. — Yes, I feel down."
+     ]
+    },
+    {
+     "text": "to feel sorry",
+     "examples": [
+      "I feel sorry for Ana. She missed her flight."
+     ]
+    },
+    {
+     "text": "instead of",
+     "examples": [
+      "I drink tea instead of coffee now.",
+      "Let's take the metro instead of the car."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Lesson Two",
+   "focus": "Can / could + be able to",
+   "verbs": [
+    {
+     "word": "to teach",
+     "forms": "teach – taught",
+     "examples": [
+      "Can you teach me how to cook rice?",
+      "My father taught me to swim when I was six."
+     ]
+    },
+    {
+     "word": "to learn",
+     "forms": "learn – learned",
+     "examples": [
+      "I couldn't speak English, but I learned fast.",
+      "You will be able to learn faster with practice."
+     ]
+    },
+    {
+     "word": "to remember",
+     "forms": "remember – remembered",
+     "examples": [
+      "I can't remember her phone number.",
+      "He wasn't able to remember my name."
+     ]
+    },
+    {
+     "word": "to believe",
+     "forms": "believe – believed",
+     "examples": [
+      "I can't believe it's already December!",
+      "Nobody believed he could finish the marathon."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "attention",
+     "examples": [
+      "Can I have your attention, please?"
+     ]
+    },
+    {
+     "word": "noisy",
+     "examples": [
+      "The office was too noisy, so I couldn't work."
+     ]
+    },
+    {
+     "word": "noise",
+     "examples": [
+      "I can't sleep with all this noise."
+     ]
+    },
+    {
+     "word": "quiet",
+     "examples": [
+      "The library is quiet, so I can study there."
+     ]
+    },
+    {
+     "word": "silence",
+     "examples": [
+      "We sat in silence for a minute."
+     ]
+    },
+    {
+     "word": "salesman",
+     "examples": [
+      "The salesman couldn't answer my question."
+     ]
+    },
+    {
+     "word": "saleswoman",
+     "examples": [
+      "The saleswoman was able to give me a discount."
+     ]
+    },
+    {
+     "word": "employee",
+     "examples": [
+      "Every employee can work from home on Fridays."
+     ]
+    },
+    {
+     "word": "employer",
+     "examples": [
+      "My employer pays for my English classes."
+     ]
+    },
+    {
+     "word": "beginning",
+     "examples": [
+      "At the beginning, I couldn't understand anything."
+     ]
+    },
+    {
+     "word": "product",
+     "examples": [
+      "Can you show me your new product?"
+     ]
+    },
+    {
+     "word": "available",
+     "examples": [
+      "Is the manager available this afternoon?"
+     ]
+    },
+    {
+     "word": "punctual",
+     "examples": [
+      "Brazilian trains aren't always punctual, but I am."
+     ]
+    },
+    {
+     "word": "impatient",
+     "examples": [
+      "My son is impatient. He can't wait for anything."
+     ]
+    },
+    {
+     "word": "forgetful",
+     "examples": [
+      "I'm forgetful, so I write everything down."
+     ]
+    },
+    {
+     "word": "kids",
+     "examples": [
+      "The kids can play in the park after school."
+     ]
+    },
+    {
+     "word": "teenager",
+     "examples": [
+      "As a teenager, I could play soccer all day."
+     ]
+    },
+    {
+     "word": "semester",
+     "examples": [
+      "This semester I'm able to study three times a week."
+     ]
+    },
+    {
+     "word": "sale",
+     "examples": [
+      "The store has a big sale this weekend."
+     ]
+    },
+    {
+     "word": "lady",
+     "examples": [
+      "That lady can help you with your bags."
+     ]
+    },
+    {
+     "word": "coworker",
+     "examples": [
+      "My coworker can speak three languages."
+     ]
+    },
+    {
+     "word": "end",
+     "examples": [
+      "At the end of the class, we can ask questions."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "pay attention",
+     "examples": [
+      "Please pay attention. This part is important.",
+      "I couldn't pay attention because I was tired."
+     ]
+    },
+    {
+     "text": "in order to",
+     "examples": [
+      "I study every day in order to travel abroad."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Lesson Three",
+   "focus": "Might + may",
+   "verbs": [
+    {
+     "word": "to build",
+     "forms": "build – built",
+     "examples": [
+      "They might build a new mall in Águas Claras.",
+      "Brasília was built in less than four years."
+     ]
+    },
+    {
+     "word": "to get married",
+     "forms": "get married – got married",
+     "examples": [
+      "Carla and Lucas may get married next year.",
+      "My parents got married in 1990."
+     ]
+    },
+    {
+     "word": "to tell",
+     "forms": "tell – told",
+     "examples": [
+      "I might tell my boss about the problem today.",
+      "She told me a funny story at lunch."
+     ]
+    },
+    {
+     "word": "may / might",
+     "examples": [
+      "It may rain this afternoon. Take an umbrella.",
+      "I might go to the beach this weekend."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "anxious",
+     "examples": [
+      "I might feel anxious before the interview."
+     ]
+    },
+    {
+     "word": "wedding",
+     "examples": [
+      "The wedding may be in a church in Goiânia."
+     ]
+    },
+    {
+     "word": "everybody",
+     "examples": [
+      "Everybody may come to the party on Saturday."
+     ]
+    },
+    {
+     "word": "groom",
+     "examples": [
+      "The groom might be late for the ceremony."
+     ]
+    },
+    {
+     "word": "bride",
+     "examples": [
+      "The bride looked beautiful in her dress."
+     ]
+    },
+    {
+     "word": "Italian",
+     "examples": [
+      "We might have Italian food tonight."
+     ]
+    },
+    {
+     "word": "Mexican",
+     "examples": [
+      "There's a new Mexican restaurant in Asa Sul."
+     ]
+    },
+    {
+     "word": "nobody",
+     "examples": [
+      "Nobody called me today.",
+      "Nobody may know the answer to that question."
+     ]
+    },
+    {
+     "word": "joke",
+     "examples": [
+      "He told a joke, and everybody laughed."
+     ]
+    },
+    {
+     "word": "somebody",
+     "examples": [
+      "Somebody left a bag in the office.",
+      "Somebody might help you at the front desk."
+     ]
+    },
+    {
+     "word": "truth",
+     "examples": [
+      "Please tell me the truth."
+     ]
+    },
+    {
+     "word": "lie",
+     "examples": [
+      "Don't tell a lie. It's always a bad idea."
+     ]
+    },
+    {
+     "word": "serious",
+     "examples": [
+      "My boss is very serious, but he's fair."
+     ]
+    },
+    {
+     "word": "funny",
+     "examples": [
+      "My uncle is so funny at family dinners."
+     ]
+    },
+    {
+     "word": "anybody",
+     "examples": [
+      "Does anybody have a pen?",
+      "I didn't see anybody at the gym today."
+     ]
+    },
+    {
+     "word": "strong",
+     "examples": [
+      "You might need a strong coffee this morning."
+     ]
+    },
+    {
+     "word": "body",
+     "examples": [
+      "Exercise is good for your body and mind."
+     ]
+    },
+    {
+     "word": "thin",
+     "examples": [
+      "She was very thin when she was a teenager."
+     ]
+    },
+    {
+     "word": "fat",
+     "examples": [
+      "My cat is getting fat. He eats too much."
+     ]
+    },
+    {
+     "word": "own",
+     "examples": [
+      "I might have my own business one day."
+     ]
+    },
+    {
+     "word": "completely",
+     "examples": [
+      "I completely forgot about the meeting."
+     ]
+    },
+    {
+     "word": "appointment",
+     "examples": [
+      "I may have a doctor's appointment on Monday."
+     ]
+    },
+    {
+     "word": "address",
+     "examples": [
+      "What's your address? I might visit you."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "(to be) extremely important",
+     "examples": [
+      "This meeting is extremely important. Please don't be late.",
+      "Sleep is extremely important for your health."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Lesson Four",
+   "focus": "Must + should",
+   "verbs": [
+    {
+     "word": "to promise",
+     "forms": "promise – promised",
+     "examples": [
+      "You should promise to call your mother more.",
+      "He promised to help me, but he didn't."
+     ]
+    },
+    {
+     "word": "to listen",
+     "forms": "listen – listened",
+     "examples": [
+      "You should listen to English podcasts every day.",
+      "Students must listen to the teacher."
+     ]
+    },
+    {
+     "word": "to stop",
+     "forms": "stop – stopped",
+     "examples": [
+      "You must stop at the red light.",
+      "You should stop working so late."
+     ]
+    },
+    {
+     "word": "to change",
+     "forms": "change – changed",
+     "examples": [
+      "You should change your password every month.",
+      "She changed jobs last year."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "warm",
+     "examples": [
+      "You should bring a warm coat to São Paulo."
+     ]
+    },
+    {
+     "word": "sunny",
+     "examples": [
+      "It's sunny today. You should wear a hat."
+     ]
+    },
+    {
+     "word": "rainy",
+     "examples": [
+      "In Brasília, the rainy season starts in October."
+     ]
+    },
+    {
+     "word": "season",
+     "examples": [
+      "What's your favorite season of the year?"
+     ]
+    },
+    {
+     "word": "spring",
+     "examples": [
+      "Spring in New York is beautiful."
+     ]
+    },
+    {
+     "word": "summer",
+     "examples": [
+      "We should go to the beach this summer."
+     ]
+    },
+    {
+     "word": "fall",
+     "examples": [
+      "In the fall, the leaves change color."
+     ]
+    },
+    {
+     "word": "winter",
+     "examples": [
+      "Winter in Brasília is dry and sunny."
+     ]
+    },
+    {
+     "word": "disappointed",
+     "examples": [
+      "I was disappointed with the movie."
+     ]
+    },
+    {
+     "word": "concert",
+     "examples": [
+      "We should buy tickets for the concert early."
+     ]
+    },
+    {
+     "word": "invitation",
+     "examples": [
+      "Thanks for the invitation to your party!"
+     ]
+    },
+    {
+     "word": "artist",
+     "examples": [
+      "That artist painted a mural in downtown Brasília."
+     ]
+    },
+    {
+     "word": "around",
+     "examples": [
+      "Let's walk around the lake after lunch."
+     ]
+    },
+    {
+     "word": "world",
+     "examples": [
+      "You should see the world while you're young."
+     ]
+    },
+    {
+     "word": "immediately",
+     "examples": [
+      "You must call the doctor immediately."
+     ]
+    },
+    {
+     "word": "cab",
+     "examples": [
+      "We should take a cab to the airport."
+     ]
+    },
+    {
+     "word": "song",
+     "examples": [
+      "This is my favorite song!"
+     ]
+    },
+    {
+     "word": "driver",
+     "examples": [
+      "The driver must stop at the crosswalk."
+     ]
+    },
+    {
+     "word": "loud",
+     "examples": [
+      "The music is too loud. Can you turn it down?"
+     ]
+    },
+    {
+     "word": "low",
+     "examples": [
+      "Please speak in a low voice in the hospital."
+     ]
+    },
+    {
+     "word": "which",
+     "examples": [
+      "Which bus goes to the airport?",
+      "Which do you prefer, coffee or tea?"
+     ]
+    },
+    {
+     "word": "hat",
+     "examples": [
+      "You should wear a hat in the sun."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "right away",
+     "examples": [
+      "I need this report right away, please."
+     ]
+    },
+    {
+     "text": "right now",
+     "examples": [
+      "I'm busy right now. Can I call you later?"
+     ]
+    },
+    {
+     "text": "right here",
+     "examples": [
+      "Wait for me right here. I'll be back soon."
+     ]
+    },
+    {
+     "text": "right there",
+     "examples": [
+      "Your keys are right there, on the table."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Lesson Five",
+   "focus": "Review: lessons one to four",
+   "review": true,
+   "reviewOf": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verbs": [],
+   "vocab": [],
+   "expressions": []
+  },
+  {
+   "n": 6,
+   "title": "Lesson Six",
+   "focus": "Be going to",
+   "verbs": [
+    {
+     "word": "to order",
+     "forms": "order – ordered",
+     "examples": [
+      "I'm going to order a pizza tonight.",
+      "We ordered fish at the restaurant yesterday."
+     ]
+    },
+    {
+     "word": "to lend",
+     "forms": "lend – lent",
+     "examples": [
+      "My brother is going to lend me his car.",
+      "I lent my book to a friend."
+     ]
+    },
+    {
+     "word": "to borrow",
+     "forms": "borrow – borrowed",
+     "examples": [
+      "I'm going to borrow some money from the bank.",
+      "Can I borrow your pen for a second?"
+     ]
+    },
+    {
+     "word": "to make",
+     "forms": "make – made",
+     "examples": [
+      "We're going to make a cake for Mom's birthday.",
+      "She made a big mistake at work."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "bank account",
+     "examples": [
+      "I'm going to open a bank account next week."
+     ]
+    },
+    {
+     "word": "amount",
+     "examples": [
+      "What's the total amount of the bill?"
+     ]
+    },
+    {
+     "word": "mother in law",
+     "examples": [
+      "My mother-in-law is going to visit us in July."
+     ]
+    },
+    {
+     "word": "father in law",
+     "examples": [
+      "My father-in-law lives in Goiânia."
+     ]
+    },
+    {
+     "word": "son in law",
+     "examples": [
+      "Their son-in-law is going to cook the barbecue."
+     ]
+    },
+    {
+     "word": "daughter in law",
+     "examples": [
+      "Her daughter-in-law works at a bank."
+     ]
+    },
+    {
+     "word": "salary",
+     "examples": [
+      "I'm going to ask for a better salary."
+     ]
+    },
+    {
+     "word": "interest",
+     "examples": [
+      "The interest on this loan is very high."
+     ]
+    },
+    {
+     "word": "minimum",
+     "examples": [
+      "The minimum payment is two hundred reais."
+     ]
+    },
+    {
+     "word": "personality",
+     "examples": [
+      "My sister has a great personality."
+     ]
+    },
+    {
+     "word": "mistake",
+     "examples": [
+      "I'm not going to make the same mistake again."
+     ]
+    },
+    {
+     "word": "danger",
+     "examples": [
+      "There's danger on this road at night."
+     ]
+    },
+    {
+     "word": "deal",
+     "examples": [
+      "It's a deal! I'm going to buy it."
+     ]
+    },
+    {
+     "word": "order",
+     "examples": [
+      "The waiter is going to take our order now."
+     ]
+    },
+    {
+     "word": "desperate",
+     "examples": [
+      "I was desperate when I lost my passport."
+     ]
+    },
+    {
+     "word": "impression",
+     "examples": [
+      "He made a good impression at the interview."
+     ]
+    },
+    {
+     "word": "phone",
+     "examples": [
+      "I'm going to call you on your phone later."
+     ]
+    },
+    {
+     "word": "phone book",
+     "examples": [
+      "Nobody uses a phone book anymore."
+     ]
+    },
+    {
+     "word": "change",
+     "examples": [
+      "Here's your change. Have a nice day!"
+     ]
+    },
+    {
+     "word": "collect call",
+     "examples": [
+      "My grandfather used to make a collect call home."
+     ]
+    },
+    {
+     "word": "between",
+     "examples": [
+      "The bank is between the pharmacy and the bakery.",
+      "Let's meet between two and three."
+     ]
+    },
+    {
+     "word": "international call",
+     "examples": [
+      "I'm going to make an international call to Miami."
+     ]
+    },
+    {
+     "word": "long distance call",
+     "examples": [
+      "A long-distance call used to be expensive."
+     ]
+    },
+    {
+     "word": "loan",
+     "examples": [
+      "We're going to get a loan for the new house."
+     ]
+    },
+    {
+     "word": "among",
+     "examples": [
+      "She is the best among all the students.",
+      "We shared the pizza among five friends."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "I'm out of...",
+     "examples": [
+      "I'm out of coffee. — I'm going to buy some.",
+      "Sorry, I'm out of time right now."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Lesson Seven",
+   "focus": "More than + less than",
+   "verbs": [
+    {
+     "word": "to find",
+     "forms": "find – found",
+     "examples": [
+      "It's more difficult to find a parking spot downtown.",
+      "I found a nice apartment for less than I expected."
+     ]
+    },
+    {
+     "word": "to lose",
+     "forms": "lose – lost",
+     "examples": [
+      "I lost more weight than my brother.",
+      "We lose less time when we take the metro."
+     ]
+    },
+    {
+     "word": "to laugh",
+     "forms": "laugh – laughed",
+     "examples": [
+      "Kids laugh more than adults.",
+      "We laughed a lot at the party last night."
+     ]
+    },
+    {
+     "word": "to worry",
+     "forms": "worry – worried",
+     "examples": [
+      "My mother worries more than my father.",
+      "You should worry less about small things."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "cute",
+     "examples": [
+      "Your baby is so cute!"
+     ]
+    },
+    {
+     "word": "hairdresser",
+     "examples": [
+      "My hairdresser charges less than yours."
+     ]
+    },
+    {
+     "word": "hair",
+     "examples": [
+      "Her hair is longer than mine."
+     ]
+    },
+    {
+     "word": "long",
+     "examples": [
+      "The flight to Lisbon is more than nine hours long."
+     ]
+    },
+    {
+     "word": "short",
+     "examples": [
+      "My new haircut is very short."
+     ]
+    },
+    {
+     "word": "unusual",
+     "examples": [
+      "It's unusual to see rain in Brasília in July."
+     ]
+    },
+    {
+     "word": "hairstyle",
+     "examples": [
+      "I like your new hairstyle!"
+     ]
+    },
+    {
+     "word": "suggestion",
+     "examples": [
+      "Do you have a suggestion for dinner?"
+     ]
+    },
+    {
+     "word": "rude",
+     "examples": [
+      "The waiter was rude to us."
+     ]
+    },
+    {
+     "word": "polite",
+     "examples": [
+      "Please be polite with our clients."
+     ]
+    },
+    {
+     "word": "upset",
+     "examples": [
+      "She was upset because he forgot her birthday."
+     ]
+    },
+    {
+     "word": "usual",
+     "examples": [
+      "The traffic was worse than usual today."
+     ]
+    },
+    {
+     "word": "finally",
+     "examples": [
+      "We finally arrived home after midnight."
+     ]
+    },
+    {
+     "word": "crowded",
+     "examples": [
+      "The bus is more crowded than the metro."
+     ]
+    },
+    {
+     "word": "large",
+     "examples": [
+      "I'd like a large coffee, please."
+     ]
+    },
+    {
+     "word": "reason",
+     "examples": [
+      "What's the reason for your trip?"
+     ]
+    },
+    {
+     "word": "tough",
+     "examples": [
+      "Monday was a tough day at work."
+     ]
+    },
+    {
+     "word": "calm",
+     "examples": [
+      "My wife is calmer than me."
+     ]
+    },
+    {
+     "word": "curious",
+     "examples": [
+      "Kids are more curious than adults."
+     ]
+    },
+    {
+     "word": "comfortable",
+     "examples": [
+      "This sofa is more comfortable than the old one."
+     ]
+    },
+    {
+     "word": "north",
+     "examples": [
+      "Manaus is in the north of Brazil."
+     ]
+    },
+    {
+     "word": "south",
+     "examples": [
+      "It's colder in the south of Brazil."
+     ]
+    },
+    {
+     "word": "west",
+     "examples": [
+      "The sun goes down in the west."
+     ]
+    },
+    {
+     "word": "east",
+     "examples": [
+      "The sun comes up in the east."
+     ]
+    },
+    {
+     "word": "less",
+     "examples": [
+      "I spend less money when I cook at home."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "to find out",
+     "examples": [
+      "I need to find out the time of my flight.",
+      "She found out the truth yesterday."
+     ]
+    },
+    {
+     "text": "to have my hair cut",
+     "examples": [
+      "I'm going to have my hair cut on Saturday.",
+      "I had my hair cut for less than fifty reais."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Lesson Eight",
+   "focus": "As... as",
+   "verbs": [
+    {
+     "word": "to hope",
+     "forms": "hope – hoped",
+     "examples": [
+      "I hope my English gets as good as yours.",
+      "We hoped for sun, but it rained."
+     ]
+    },
+    {
+     "word": "to keep",
+     "forms": "keep – kept",
+     "examples": [
+      "Keep your passport as safe as your money.",
+      "She kept all the photos from her trip."
+     ]
+    },
+    {
+     "word": "to happen",
+     "forms": "happen – happened",
+     "examples": [
+      "What happened? You look as pale as a ghost.",
+      "Accidents happen as often here as downtown."
+     ]
+    },
+    {
+     "word": "to decide",
+     "forms": "decide – decided",
+     "examples": [
+      "Please decide as soon as possible.",
+      "We decided to travel to Natal in January."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "medicine",
+     "examples": [
+      "This medicine isn't as strong as the other one."
+     ]
+    },
+    {
+     "word": "successful",
+     "examples": [
+      "My cousin is as successful as his father."
+     ]
+    },
+    {
+     "word": "difficult",
+     "examples": [
+      "English isn't as difficult as you think."
+     ]
+    },
+    {
+     "word": "sober",
+     "examples": [
+      "The driver must be sober."
+     ]
+    },
+    {
+     "word": "drunk",
+     "examples": [
+      "He was drunk at the party, so he took a cab."
+     ]
+    },
+    {
+     "word": "ambitious",
+     "examples": [
+      "She is as ambitious as her sister."
+     ]
+    },
+    {
+     "word": "professional",
+     "examples": [
+      "Our new manager is very professional."
+     ]
+    },
+    {
+     "word": "competent",
+     "examples": [
+      "He's as competent as anybody in the office."
+     ]
+    },
+    {
+     "word": "Germany",
+     "examples": [
+      "My brother lives in Germany."
+     ]
+    },
+    {
+     "word": "hope",
+     "examples": [
+      "There's still hope. Don't give up!"
+     ]
+    },
+    {
+     "word": "previous",
+     "examples": [
+      "My previous job was in São Paulo."
+     ]
+    },
+    {
+     "word": "famous",
+     "examples": [
+      "Rio is as famous as New York."
+     ]
+    },
+    {
+     "word": "advertisement",
+     "examples": [
+      "I saw an advertisement for the job online."
+     ]
+    },
+    {
+     "word": "speech",
+     "examples": [
+      "The president gave a long speech."
+     ]
+    },
+    {
+     "word": "decision",
+     "examples": [
+      "It was a difficult decision for our family."
+     ]
+    },
+    {
+     "word": "insecure",
+     "examples": [
+      "I felt insecure about my English before."
+     ]
+    },
+    {
+     "word": "secret",
+     "examples": [
+      "Can you keep a secret?"
+     ]
+    },
+    {
+     "word": "rest room",
+     "examples": [
+      "Excuse me, where is the restroom?"
+     ]
+    },
+    {
+     "word": "men's room",
+     "examples": [
+      "The men's room is on the left."
+     ]
+    },
+    {
+     "word": "ladies' room",
+     "examples": [
+      "The ladies' room is next to the elevator."
+     ]
+    },
+    {
+     "word": "society",
+     "examples": [
+      "Education is important for society."
+     ]
+    },
+    {
+     "word": "confusion",
+     "examples": [
+      "There was a lot of confusion at the airport."
+     ]
+    },
+    {
+     "word": "chance",
+     "examples": [
+      "This is a great chance to practice English."
+     ]
+    },
+    {
+     "word": "dream",
+     "examples": [
+      "My dream is to visit Japan."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "as soon as possible",
+     "examples": [
+      "Please call me as soon as possible.",
+      "I need the report as soon as possible. — No problem."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Lesson Nine",
+   "focus": "Comparative + superlative",
+   "verbs": [
+    {
+     "word": "to belong",
+     "forms": "belong – belonged",
+     "examples": [
+      "This is the oldest car that belongs to our family.",
+      "That bag belonged to my grandmother."
+     ]
+    },
+    {
+     "word": "to explain",
+     "forms": "explain – explained",
+     "examples": [
+      "Our teacher explains things better than anybody.",
+      "He explained the problem more clearly this time."
+     ]
+    },
+    {
+     "word": "to receive",
+     "forms": "receive – received",
+     "examples": [
+      "I received the best news of the year today.",
+      "She receives more emails than her boss."
+     ]
+    },
+    {
+     "word": "to improve",
+     "forms": "improve – improved",
+     "examples": [
+      "My English improved faster than I expected.",
+      "Practice is the best way to improve."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "driver's license",
+     "examples": [
+      "I got my driver's license when I was eighteen."
+     ]
+    },
+    {
+     "word": "better than",
+     "examples": [
+      "Fresh juice is better than soda.",
+      "My English is better than last year."
+     ]
+    },
+    {
+     "word": "worse than",
+     "examples": [
+      "The traffic today is worse than yesterday.",
+      "This coffee is worse than the coffee at home."
+     ]
+    },
+    {
+     "word": "the best",
+     "examples": [
+      "This is the best restaurant in Brasília.",
+      "My mother is the best cook in the family."
+     ]
+    },
+    {
+     "word": "the worst",
+     "examples": [
+      "That was the worst movie of the year.",
+      "Monday is the worst day of the week."
+     ]
+    },
+    {
+     "word": "dark",
+     "examples": [
+      "It gets dark earlier in the winter."
+     ]
+    },
+    {
+     "word": "light",
+     "examples": [
+      "I prefer light colors in the summer."
+     ]
+    },
+    {
+     "word": "high",
+     "examples": [
+      "Prices are higher in São Paulo than here."
+     ]
+    },
+    {
+     "word": "necessary",
+     "examples": [
+      "Is it necessary to bring my passport?"
+     ]
+    },
+    {
+     "word": "colors",
+     "examples": [
+      "What colors do you like the most?"
+     ]
+    },
+    {
+     "word": "yellow",
+     "examples": [
+      "The Brazilian team wears yellow shirts."
+     ]
+    },
+    {
+     "word": "orange",
+     "examples": [
+      "I want an orange juice, please."
+     ]
+    },
+    {
+     "word": "green",
+     "examples": [
+      "Brasília is greener in the rainy season."
+     ]
+    },
+    {
+     "word": "black",
+     "examples": [
+      "I drink my coffee black."
+     ]
+    },
+    {
+     "word": "white",
+     "examples": [
+      "She wore a white dress at her wedding."
+     ]
+    },
+    {
+     "word": "purple",
+     "examples": [
+      "Purple is my daughter's favorite color."
+     ]
+    },
+    {
+     "word": "pink",
+     "examples": [
+      "The ipê trees in Brasília are pink in July."
+     ]
+    },
+    {
+     "word": "brown",
+     "examples": [
+      "He has brown eyes, like his father."
+     ]
+    },
+    {
+     "word": "gray",
+     "examples": [
+      "The sky is gray today. It might rain."
+     ]
+    },
+    {
+     "word": "blue",
+     "examples": [
+      "The sky over Brasília is the bluest I know."
+     ]
+    },
+    {
+     "word": "red",
+     "examples": [
+      "Stop at the red light."
+     ]
+    },
+    {
+     "word": "owner",
+     "examples": [
+      "The owner of the restaurant is from Minas."
+     ]
+    },
+    {
+     "word": "while",
+     "examples": [
+      "I listen to music while I drive.",
+      "She called while I was in a meeting."
+     ]
+    },
+    {
+     "word": "toy",
+     "examples": [
+      "This is my son's favorite toy."
+     ]
+    },
+    {
+     "word": "parking lot",
+     "examples": [
+      "The mall's parking lot is the biggest in town."
+     ]
+    },
+    {
+     "word": "whose",
+     "examples": [
+      "Whose car is this?",
+      "Whose phone is ringing?"
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "unless",
+     "examples": [
+      "I'll go to the party unless it rains."
+     ]
+    },
+    {
+     "text": "although",
+     "examples": [
+      "Although it was late, we went out for pizza."
+     ]
+    },
+    {
+     "text": "otherwise",
+     "examples": [
+      "Leave now; otherwise you'll miss the bus."
+     ]
+    },
+    {
+     "text": "to keep on",
+     "examples": [
+      "Keep on practicing. Your English is getting better!"
+     ]
+    },
+    {
+     "text": "to be through",
+     "examples": [
+      "Are you through with the report? — Almost done."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Lesson Ten",
+   "focus": "Many / few + much / little",
+   "verbs": [
+    {
+     "word": "to book",
+     "forms": "book – booked",
+     "examples": [
+      "I booked a few rooms at the hotel.",
+      "We didn't book many tickets for the show."
+     ]
+    },
+    {
+     "word": "to miss",
+     "forms": "miss – missed",
+     "examples": [
+      "I miss my family very much.",
+      "Many passengers missed the flight because of the traffic."
+     ]
+    },
+    {
+     "word": "to agree",
+     "forms": "agree – agreed",
+     "examples": [
+      "Few people agree with the new rule.",
+      "We agreed on a price for the car."
+     ]
+    },
+    {
+     "word": "to disagree",
+     "forms": "disagree – disagreed",
+     "examples": [
+      "Many people disagree with my opinion.",
+      "I disagreed with my boss a little."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "round trip ticket",
+     "examples": [
+      "A round-trip ticket to Recife isn't much money."
+     ]
+    },
+    {
+     "word": "coach",
+     "examples": [
+      "We always fly coach. It's much cheaper."
+     ]
+    },
+    {
+     "word": "first class",
+     "examples": [
+      "Few people fly first class."
+     ]
+    },
+    {
+     "word": "Visa",
+     "examples": [
+      "Do you need a visa to travel to the USA?"
+     ]
+    },
+    {
+     "word": "ID card",
+     "examples": [
+      "Please show your ID card at the gate."
+     ]
+    },
+    {
+     "word": "flight",
+     "examples": [
+      "There are many flights from Brasília to São Paulo."
+     ]
+    },
+    {
+     "word": "one way ticket",
+     "examples": [
+      "I bought a one-way ticket to Lisbon."
+     ]
+    },
+    {
+     "word": "check in",
+     "examples": [
+      "You can check in online the day before."
+     ]
+    },
+    {
+     "word": "check out",
+     "examples": [
+      "We have to check out of the hotel at noon."
+     ]
+    },
+    {
+     "word": "exchange rate",
+     "examples": [
+      "The exchange rate isn't good this month."
+     ]
+    },
+    {
+     "word": "abroad",
+     "examples": [
+      "Many Brazilians want to study abroad."
+     ]
+    },
+    {
+     "word": "reservation",
+     "examples": [
+      "I have a reservation for two at eight."
+     ]
+    },
+    {
+     "word": "to take off",
+     "examples": [
+      "The plane is going to take off in ten minutes."
+     ]
+    },
+    {
+     "word": "to land",
+     "examples": [
+      "We landed in Miami a little late."
+     ]
+    },
+    {
+     "word": "flight attendant",
+     "examples": [
+      "The flight attendant brought us a little water."
+     ]
+    },
+    {
+     "word": "boarding pass",
+     "examples": [
+      "Please have your boarding pass ready."
+     ]
+    },
+    {
+     "word": "aisle",
+     "examples": [
+      "I prefer an aisle seat on long flights."
+     ]
+    },
+    {
+     "word": "seat",
+     "examples": [
+      "Excuse me, I think this is my seat."
+     ]
+    },
+    {
+     "word": "passenger",
+     "examples": [
+      "There were few passengers on the early flight."
+     ]
+    },
+    {
+     "word": "exit",
+     "examples": [
+      "The exit is on your right."
+     ]
+    },
+    {
+     "word": "airline",
+     "examples": [
+      "Which airline do you usually fly?"
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "not even",
+     "examples": [
+      "I didn't have much time. Not even for lunch."
+     ]
+    },
+    {
+     "text": "to hold on",
+     "examples": [
+      "Hold on a minute, please. I'll check.",
+      "Can you hold on? — Sure, no problem."
+     ]
+    },
+    {
+     "text": "to try on",
+     "examples": [
+      "Can I try on these shoes?",
+      "I tried on a few jackets, but none fit."
+     ]
+    },
+    {
+     "text": "to take care",
+     "examples": [
+      "Take care! See you next week.",
+      "Please take care of the kids tonight."
+     ]
+    }
+   ]
+  }
+ ]
+}

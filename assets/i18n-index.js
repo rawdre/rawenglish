@@ -153,6 +153,8 @@ window.RAW_I18N = {
 
   'ft.test': 'Level test',
   'ft.app': 'AI Tutor (students)',
+  'ft.books': 'Interactive books',
+  'm.books': 'Books',
   'ft.prop': 'Corporate proposal',
   'ft.legal': '© 2026 Raw English Consultant · Brasília-DF. Your data (name, e-mail and WhatsApp) is used only to contact you about classes, under Brazil’s LGPD, and is never shared.',
 

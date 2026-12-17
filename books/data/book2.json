@@ -1,0 +1,1849 @@
+{
+ "id": "book2",
+ "title": "Book Two",
+ "level": "Elementary",
+ "grammar": "Simple past",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Lesson One",
+   "focus": "Simple past: need, travel, buy, sell, be",
+   "verbs": [
+    {
+     "word": "to need",
+     "forms": "need – needed",
+     "examples": [
+      "I needed a new coat in New York.",
+      "Ana needs help in the kitchen."
+     ]
+    },
+    {
+     "word": "to travel",
+     "forms": "travel – traveled",
+     "examples": [
+      "We traveled to Orlando last July.",
+      "My boss travels to São Paulo every month."
+     ]
+    },
+    {
+     "word": "to buy",
+     "forms": "buy – bought",
+     "examples": [
+      "Pedro bought a new shirt yesterday.",
+      "I buy fruit at the market on Saturday."
+     ]
+    },
+    {
+     "word": "to sell",
+     "forms": "sell – sold",
+     "examples": [
+      "My neighbor sold his car last week.",
+      "Carla sells furniture in Brasília."
+     ]
+    },
+    {
+     "word": "to be",
+     "forms": "be – was / were",
+     "examples": [
+      "I was tired after work yesterday.",
+      "We were in Miami last Christmas."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "coat",
+     "examples": [
+      "I bought a warm coat in Chicago."
+     ]
+    },
+    {
+     "word": "shirt",
+     "examples": [
+      "Lucas wore a blue shirt to work."
+     ]
+    },
+    {
+     "word": "neighbor",
+     "examples": [
+      "My neighbor helped me with the boxes."
+     ]
+    },
+    {
+     "word": "kitchen",
+     "examples": [
+      "Mom cooked dinner in the kitchen."
+     ]
+    },
+    {
+     "word": "furniture",
+     "examples": [
+      "We bought new furniture for the apartment."
+     ]
+    },
+    {
+     "word": "box",
+     "examples": [
+      "I put the books in a box."
+     ]
+    },
+    {
+     "word": "peach",
+     "examples": [
+      "Ana ate a sweet peach after lunch."
+     ]
+    },
+    {
+     "word": "turkey",
+     "examples": [
+      "We had turkey for Thanksgiving in Texas."
+     ]
+    },
+    {
+     "word": "tall",
+     "examples": [
+      "My brother is very tall."
+     ]
+    },
+    {
+     "word": "short",
+     "examples": [
+      "My grandmother is short and funny."
+     ]
+    },
+    {
+     "word": "tired",
+     "examples": [
+      "I was tired after the long flight."
+     ]
+    },
+    {
+     "word": "married",
+     "examples": [
+      "Carla and Pedro were married in 2015."
+     ]
+    },
+    {
+     "word": "single",
+     "examples": [
+      "My cousin is single and lives alone."
+     ]
+    },
+    {
+     "word": "Brazilian",
+     "examples": [
+      "Our new manager is Brazilian, from Brasília."
+     ]
+    },
+    {
+     "word": "American",
+     "examples": [
+      "I met an American client at the airport."
+     ]
+    },
+    {
+     "word": "happy",
+     "examples": [
+      "The kids were happy at the beach."
+     ]
+    },
+    {
+     "word": "sad",
+     "examples": [
+      "She was sad on her last day at work."
+     ]
+    },
+    {
+     "word": "slow",
+     "examples": [
+      "The internet was slow this morning."
+     ]
+    },
+    {
+     "word": "fast",
+     "examples": [
+      "The train in Japan is very fast."
+     ]
+    },
+    {
+     "word": "old",
+     "examples": [
+      "My father sold his old car."
+     ]
+    },
+    {
+     "word": "information",
+     "examples": [
+      "I needed information about the flight."
+     ]
+    },
+    {
+     "word": "end",
+     "examples": [
+      "We traveled at the end of the year."
+     ]
+    },
+    {
+     "word": "price",
+     "examples": [
+      "The price of coffee was high in Miami."
+     ]
+    },
+    {
+     "word": "accident",
+     "examples": [
+      "There was an accident on the highway today."
+     ]
+    },
+    {
+     "word": "his",
+     "examples": [
+      "Pedro sold his car last month.",
+      "His wife works at a bank."
+     ]
+    },
+    {
+     "word": "her",
+     "examples": [
+      "Ana called her mother yesterday.",
+      "Her office is downtown."
+     ]
+    },
+    {
+     "word": "its",
+     "examples": [
+      "I like this hotel and its pool.",
+      "The company changed its name."
+     ]
+    },
+    {
+     "word": "our",
+     "examples": [
+      "Our neighbor is American.",
+      "We cleaned our kitchen on Sunday."
+     ]
+    },
+    {
+     "word": "your",
+     "examples": [
+      "Is this your coat?",
+      "How was your trip to Orlando?"
+     ]
+    },
+    {
+     "word": "their",
+     "examples": [
+      "My parents sold their old house.",
+      "Their kids study in Brasília."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "this time",
+     "examples": [
+      "This time I traveled with my family.",
+      "Last year I went alone. This time, with friends."
+     ]
+    },
+    {
+     "text": "first time",
+     "examples": [
+      "It was my first time in New York.",
+      "Was it your first time on a plane? — Yes, it was!"
+     ]
+    },
+    {
+     "text": "congratulations",
+     "examples": [
+      "I got the job! — Congratulations!",
+      "Congratulations on your new apartment, Carla!"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Lesson Two",
+   "focus": "Simple past: like, sleep, start, finish",
+   "verbs": [
+    {
+     "word": "to like",
+     "forms": "like – liked",
+     "examples": [
+      "I liked the food in Rio.",
+      "My son likes soccer a lot."
+     ]
+    },
+    {
+     "word": "to sleep",
+     "forms": "sleep – slept",
+     "examples": [
+      "I slept nine hours last night.",
+      "The baby sleeps in the afternoon."
+     ]
+    },
+    {
+     "word": "to start",
+     "forms": "start – started",
+     "examples": [
+      "Class started at seven thirty.",
+      "I start work at eight every day."
+     ]
+    },
+    {
+     "word": "to finish",
+     "forms": "finish – finished",
+     "examples": [
+      "We finished the report before lunch.",
+      "She finishes work at six."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "healthy",
+     "examples": [
+      "My grandfather is old but very healthy."
+     ]
+    },
+    {
+     "word": "sick",
+     "examples": [
+      "Lucas was sick, so he stayed home."
+     ]
+    },
+    {
+     "word": "fever",
+     "examples": [
+      "My daughter had a fever last night."
+     ]
+    },
+    {
+     "word": "exercise",
+     "examples": [
+      "I exercise in the park every morning."
+     ]
+    },
+    {
+     "word": "very well",
+     "examples": [
+      "She speaks English very well."
+     ]
+    },
+    {
+     "word": "rich",
+     "examples": [
+      "The rich man bought a big boat."
+     ]
+    },
+    {
+     "word": "poor",
+     "examples": [
+      "They were poor, but they were happy."
+     ]
+    },
+    {
+     "word": "difficult",
+     "examples": [
+      "The test was difficult for me."
+     ]
+    },
+    {
+     "word": "easy",
+     "examples": [
+      "The first lesson was easy."
+     ]
+    },
+    {
+     "word": "already",
+     "examples": [
+      "I already finished my homework."
+     ]
+    },
+    {
+     "word": "smart",
+     "examples": [
+      "Your daughter is very smart."
+     ]
+    },
+    {
+     "word": "stranger",
+     "examples": [
+      "A stranger asked me for directions."
+     ]
+    },
+    {
+     "word": "pretty",
+     "examples": [
+      "Brasília looked pretty at sunset."
+     ]
+    },
+    {
+     "word": "handsome",
+     "examples": [
+      "Her boyfriend is tall and handsome."
+     ]
+    },
+    {
+     "word": "ugly",
+     "examples": [
+      "The hotel was old and ugly."
+     ]
+    },
+    {
+     "word": "all",
+     "examples": [
+      "We all liked the barbecue."
+     ]
+    },
+    {
+     "word": "businessman",
+     "examples": [
+      "My uncle is a businessman in São Paulo."
+     ]
+    },
+    {
+     "word": "businesswoman",
+     "examples": [
+      "Carla is a successful businesswoman."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "really",
+     "examples": [
+      "I slept twelve hours. — Really?",
+      "I really liked the movie."
+     ]
+    },
+    {
+     "text": "because of",
+     "examples": [
+      "I stayed home because of the rain."
+     ]
+    },
+    {
+     "text": "all over",
+     "examples": [
+      "I traveled all over Brazil last year."
+     ]
+    },
+    {
+     "text": "it's early",
+     "examples": [
+      "It's early. Let's have coffee first."
+     ]
+    },
+    {
+     "text": "it's late",
+     "examples": [
+      "It's late. I need to go home."
+     ]
+    },
+    {
+     "text": "it's five after three",
+     "examples": [
+      "What time is it? — It's five after three."
+     ]
+    },
+    {
+     "text": "a quarter to six",
+     "examples": [
+      "The meeting finished at a quarter to six."
+     ]
+    },
+    {
+     "text": "three thirty",
+     "examples": [
+      "Class starts at three thirty."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Lesson Three",
+   "focus": "Simple past: meet, speak, help, call",
+   "verbs": [
+    {
+     "word": "to meet",
+     "forms": "meet – met",
+     "examples": [
+      "I met my wife in Brasília.",
+      "We meet for lunch every Friday."
+     ]
+    },
+    {
+     "word": "to speak",
+     "forms": "speak – spoke",
+     "examples": [
+      "I spoke English with the waiter.",
+      "My boss speaks Spanish too."
+     ]
+    },
+    {
+     "word": "to help",
+     "forms": "help – helped",
+     "examples": [
+      "My neighbor helped me yesterday.",
+      "Ana helps her mother on Sundays."
+     ]
+    },
+    {
+     "word": "to call",
+     "forms": "call – called",
+     "examples": [
+      "I called the hotel this morning.",
+      "My mom calls me every night."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "mashed potatoes",
+     "examples": [
+      "I ordered steak with mashed potatoes."
+     ]
+    },
+    {
+     "word": "baked potatoes",
+     "examples": [
+      "The baked potatoes were delicious."
+     ]
+    },
+    {
+     "word": "french fries",
+     "examples": [
+      "The kids wanted french fries and soda."
+     ]
+    },
+    {
+     "word": "ice cream",
+     "examples": [
+      "We had ice cream after dinner."
+     ]
+    },
+    {
+     "word": "steak",
+     "examples": [
+      "Pedro ordered a big steak."
+     ]
+    },
+    {
+     "word": "well done",
+     "examples": [
+      "I like my steak well done."
+     ]
+    },
+    {
+     "word": "medium",
+     "examples": [
+      "Medium, please. Not too rare."
+     ]
+    },
+    {
+     "word": "rare",
+     "examples": [
+      "My father likes his steak rare."
+     ]
+    },
+    {
+     "word": "spicy",
+     "examples": [
+      "The Mexican food was very spicy."
+     ]
+    },
+    {
+     "word": "hungry",
+     "examples": [
+      "I was hungry after the game."
+     ]
+    },
+    {
+     "word": "thirsty",
+     "examples": [
+      "We were thirsty, so we ordered juice."
+     ]
+    },
+    {
+     "word": "waiter",
+     "examples": [
+      "The waiter brought the menu."
+     ]
+    },
+    {
+     "word": "waitress",
+     "examples": [
+      "The waitress spoke Portuguese with us."
+     ]
+    },
+    {
+     "word": "other",
+     "examples": [
+      "I called the other hotel."
+     ]
+    },
+    {
+     "word": "same",
+     "examples": [
+      "We ordered the same dish."
+     ]
+    },
+    {
+     "word": "different",
+     "examples": [
+      "American coffee is different from Brazilian coffee."
+     ]
+    },
+    {
+     "word": "hotel",
+     "examples": [
+      "We stayed at a hotel near the beach."
+     ]
+    },
+    {
+     "word": "middle",
+     "examples": [
+      "The restaurant is in the middle of the block."
+     ]
+    },
+    {
+     "word": "block",
+     "examples": [
+      "The bank is two blocks from here."
+     ]
+    },
+    {
+     "word": "room",
+     "examples": [
+      "Our hotel room was small but clean."
+     ]
+    },
+    {
+     "word": "everything",
+     "examples": [
+      "Everything was delicious, thank you."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "in a hurry",
+     "examples": [
+      "Sorry, I'm in a hurry today.",
+      "He left in a hurry this morning."
+     ]
+    },
+    {
+     "text": "on time",
+     "examples": [
+      "The flight arrived on time."
+     ]
+    },
+    {
+     "text": "in time",
+     "examples": [
+      "We got to the airport just in time."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Lesson Four",
+   "focus": "Simple past: play, buy, close, open",
+   "verbs": [
+    {
+     "word": "to play",
+     "forms": "play – played",
+     "examples": [
+      "We played soccer after work.",
+      "My son plays video games every night."
+     ]
+    },
+    {
+     "word": "to buy",
+     "forms": "buy – bought",
+     "examples": [
+      "I bought a suitcase for my trip.",
+      "She buys candy for the kids."
+     ]
+    },
+    {
+     "word": "to close",
+     "forms": "close – closed",
+     "examples": [
+      "The store closed at ten last night.",
+      "The bank closes at four."
+     ]
+    },
+    {
+     "word": "to open",
+     "forms": "open – opened",
+     "examples": [
+      "I opened the fridge and took a soda.",
+      "The restaurant opens at noon."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "mechanic",
+     "examples": [
+      "The mechanic fixed my car yesterday."
+     ]
+    },
+    {
+     "word": "old",
+     "examples": [
+      "My grandparents are old but active."
+     ]
+    },
+    {
+     "word": "young",
+     "examples": [
+      "Our teacher is young and smart."
+     ]
+    },
+    {
+     "word": "student",
+     "examples": [
+      "I was a student at UnB."
+     ]
+    },
+    {
+     "word": "police officer",
+     "examples": [
+      "A police officer helped us after the accident."
+     ]
+    },
+    {
+     "word": "bill",
+     "examples": [
+      "I paid the electricity bill online."
+     ]
+    },
+    {
+     "word": "boat",
+     "examples": [
+      "We took a boat on Lake Paranoá."
+     ]
+    },
+    {
+     "word": "check",
+     "examples": [
+      "Can we have the check, please?"
+     ]
+    },
+    {
+     "word": "key",
+     "examples": [
+      "I lost my car key at the mall."
+     ]
+    },
+    {
+     "word": "fridge",
+     "examples": [
+      "There's milk in the fridge."
+     ]
+    },
+    {
+     "word": "can",
+     "examples": [
+      "He opened a can of soda."
+     ]
+    },
+    {
+     "word": "suitcase",
+     "examples": [
+      "My suitcase was very heavy."
+     ]
+    },
+    {
+     "word": "candy",
+     "examples": [
+      "The kids ate a lot of candy."
+     ]
+    },
+    {
+     "word": "pie",
+     "examples": [
+      "Grandma made an apple pie."
+     ]
+    },
+    {
+     "word": "favorite",
+     "examples": [
+      "Feijoada is my favorite food."
+     ]
+    },
+    {
+     "word": "busy",
+     "examples": [
+      "I was very busy at work today."
+     ]
+    },
+    {
+     "word": "full",
+     "examples": [
+      "The restaurant was full on Friday."
+     ]
+    },
+    {
+     "word": "empty",
+     "examples": [
+      "The fridge was empty, so we ordered pizza."
+     ]
+    },
+    {
+     "word": "behind",
+     "examples": [
+      "The car is behind the building."
+     ]
+    },
+    {
+     "word": "in front of",
+     "examples": [
+      "I waited in front of the hotel."
+     ]
+    },
+    {
+     "word": "first",
+     "examples": [
+      "It was my first trip abroad."
+     ]
+    },
+    {
+     "word": "right",
+     "examples": [
+      "You're right. The store closes at six."
+     ]
+    },
+    {
+     "word": "wrong",
+     "examples": [
+      "Sorry, I called the wrong number."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "to have fun",
+     "examples": [
+      "We had fun at the beach.",
+      "Have fun in Orlando!"
+     ]
+    },
+    {
+     "text": "what's the matter",
+     "examples": [
+      "What's the matter? — I'm tired."
+     ]
+    },
+    {
+     "text": "really",
+     "examples": [
+      "I bought a boat. — Really? Wow!"
+     ]
+    },
+    {
+     "text": "to figure out",
+     "examples": [
+      "I figured out the problem with my phone."
+     ]
+    },
+    {
+     "text": "after a while",
+     "examples": [
+      "After a while, the baby slept."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Lesson Five",
+   "focus": "Review of lessons 1–4",
+   "review": true,
+   "reviewOf": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verbs": [],
+   "vocab": [],
+   "expressions": []
+  },
+  {
+   "n": 6,
+   "title": "Lesson Six",
+   "focus": "Simple past: think, cook, sit, go",
+   "verbs": [
+    {
+     "word": "to think",
+     "forms": "think – thought",
+     "examples": [
+      "I thought the test was easy.",
+      "She thinks Brasília is beautiful."
+     ]
+    },
+    {
+     "word": "to cook",
+     "forms": "cook – cooked",
+     "examples": [
+      "My grandmother cooked soup for us.",
+      "I cook dinner on weekends."
+     ]
+    },
+    {
+     "word": "to sit",
+     "forms": "sit – sat",
+     "examples": [
+      "We sat outside and talked.",
+      "I usually sit near the window."
+     ]
+    },
+    {
+     "word": "to go",
+     "forms": "go – went",
+     "examples": [
+      "We went to the store after work.",
+      "My kids go to school by bus."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "grandparents",
+     "examples": [
+      "We visited my grandparents in Goiânia."
+     ]
+    },
+    {
+     "word": "grandchildren",
+     "examples": [
+      "My mother loves her grandchildren."
+     ]
+    },
+    {
+     "word": "grandson",
+     "examples": [
+      "Her grandson plays soccer every day."
+     ]
+    },
+    {
+     "word": "granddaughter",
+     "examples": [
+      "My granddaughter started school this year."
+     ]
+    },
+    {
+     "word": "store",
+     "examples": [
+      "I went to the store for milk."
+     ]
+    },
+    {
+     "word": "vegetables",
+     "examples": [
+      "Mom bought fresh vegetables at the market."
+     ]
+    },
+    {
+     "word": "salad dressing",
+     "examples": [
+      "This salad dressing is great."
+     ]
+    },
+    {
+     "word": "soup",
+     "examples": [
+      "I had soup for dinner last night."
+     ]
+    },
+    {
+     "word": "jelly",
+     "examples": [
+      "The kids like bread with jelly."
+     ]
+    },
+    {
+     "word": "interesting",
+     "examples": [
+      "The museum was very interesting."
+     ]
+    },
+    {
+     "word": "free",
+     "examples": [
+      "The concert in the park was free."
+     ]
+    },
+    {
+     "word": "experience",
+     "examples": [
+      "Living in the USA was a great experience."
+     ]
+    },
+    {
+     "word": "inside",
+     "examples": [
+      "It was cold, so we stayed inside."
+     ]
+    },
+    {
+     "word": "outside",
+     "examples": [
+      "We had lunch outside in the garden."
+     ]
+    },
+    {
+     "word": "news",
+     "examples": [
+      "I watched the news after dinner."
+     ]
+    },
+    {
+     "word": "Chinese",
+     "examples": [
+      "We went to a Chinese restaurant downtown."
+     ]
+    },
+    {
+     "word": "opinion",
+     "examples": [
+      "What's your opinion about the new boss?"
+     ]
+    },
+    {
+     "word": "cold",
+     "examples": [
+      "It was cold in New York in December."
+     ]
+    },
+    {
+     "word": "hot",
+     "examples": [
+      "Brasília is hot in September."
+     ]
+    },
+    {
+     "word": "idea",
+     "examples": [
+      "Pizza tonight? Good idea!"
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "coffee break",
+     "examples": [
+      "We talked about it during the coffee break."
+     ]
+    },
+    {
+     "text": "whatever",
+     "examples": [
+      "Pizza or sushi? — Whatever, I'm hungry."
+     ]
+    },
+    {
+     "text": "let's",
+     "examples": [
+      "Let's go to the mall after work."
+     ]
+    },
+    {
+     "text": "come on",
+     "examples": [
+      "Come on, we're late for the movie!"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Lesson Seven",
+   "focus": "Simple past: ask, answer, talk + there is / there are",
+   "verbs": [
+    {
+     "word": "to ask",
+     "forms": "ask – asked",
+     "examples": [
+      "The teacher asked me a question.",
+      "My son always asks about the USA."
+     ]
+    },
+    {
+     "word": "to answer",
+     "forms": "answer – answered",
+     "examples": [
+      "I answered all the emails this morning.",
+      "She never answers her phone."
+     ]
+    },
+    {
+     "word": "to talk",
+     "forms": "talk – talked",
+     "examples": [
+      "We talked about our vacation.",
+      "My boss talks a lot in meetings."
+     ]
+    },
+    {
+     "word": "there is / there are",
+     "examples": [
+      "There is a pen on the desk.",
+      "There are twenty students in my course."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "course",
+     "examples": [
+      "I finished an English course last year."
+     ]
+    },
+    {
+     "word": "college",
+     "examples": [
+      "My sister went to college in Brasília."
+     ]
+    },
+    {
+     "word": "private",
+     "examples": [
+      "Her kids go to a private school."
+     ]
+    },
+    {
+     "word": "public",
+     "examples": [
+      "I studied at a public university."
+     ]
+    },
+    {
+     "word": "if",
+     "examples": [
+      "Call me if you need help."
+     ]
+    },
+    {
+     "word": "file",
+     "examples": [
+      "I sent the file to my boss."
+     ]
+    },
+    {
+     "word": "test",
+     "examples": [
+      "The English test was on Friday."
+     ]
+    },
+    {
+     "word": "grade",
+     "examples": [
+      "Lucas got a good grade in math."
+     ]
+    },
+    {
+     "word": "schedule",
+     "examples": [
+      "My schedule is busy this week."
+     ]
+    },
+    {
+     "word": "report",
+     "examples": [
+      "I finished the report at midnight."
+     ]
+    },
+    {
+     "word": "fortunately",
+     "examples": [
+      "Fortunately, the flight was on time."
+     ]
+    },
+    {
+     "word": "unfortunately",
+     "examples": [
+      "Unfortunately, the store was closed."
+     ]
+    },
+    {
+     "word": "desk",
+     "examples": [
+      "My laptop is on my desk."
+     ]
+    },
+    {
+     "word": "notebook",
+     "examples": [
+      "I wrote the new words in my notebook."
+     ]
+    },
+    {
+     "word": "pencil",
+     "examples": [
+      "Can I borrow your pencil?"
+     ]
+    },
+    {
+     "word": "pen",
+     "examples": [
+      "There is a blue pen in my bag."
+     ]
+    },
+    {
+     "word": "ruler",
+     "examples": [
+      "My daughter needed a ruler for school."
+     ]
+    },
+    {
+     "word": "calendar",
+     "examples": [
+      "I checked the calendar for the holiday."
+     ]
+    },
+    {
+     "word": "eraser",
+     "examples": [
+      "Do you have an eraser?"
+     ]
+    },
+    {
+     "word": "folder",
+     "examples": [
+      "The documents are in the red folder."
+     ]
+    },
+    {
+     "word": "glue",
+     "examples": [
+      "The kids used glue for the project."
+     ]
+    },
+    {
+     "word": "stapler",
+     "examples": [
+      "There's a stapler on the secretary's desk."
+     ]
+    },
+    {
+     "word": "board",
+     "examples": [
+      "The teacher wrote the verbs on the board."
+     ]
+    },
+    {
+     "word": "wallet",
+     "examples": [
+      "I lost my wallet on the bus."
+     ]
+    },
+    {
+     "word": "enough",
+     "examples": [
+      "We didn't have enough time."
+     ]
+    },
+    {
+     "word": "slowly",
+     "examples": [
+      "Please speak slowly."
+     ]
+    },
+    {
+     "word": "ready",
+     "examples": [
+      "Are you ready for the test?"
+     ]
+    }
+   ],
+   "expressions": []
+  },
+  {
+   "n": 8,
+   "title": "Lesson Eight",
+   "focus": "Simple past: leave, watch, wait + there was / there were",
+   "verbs": [
+    {
+     "word": "to leave",
+     "forms": "leave – left",
+     "examples": [
+      "I left the office at six.",
+      "The bus leaves at seven."
+     ]
+    },
+    {
+     "word": "to watch",
+     "forms": "watch – watched",
+     "examples": [
+      "We watched a movie last night.",
+      "My dad watches the news every day."
+     ]
+    },
+    {
+     "word": "to wait",
+     "forms": "wait – waited",
+     "examples": [
+      "I waited for the bus for an hour.",
+      "She waits for her son after school."
+     ]
+    },
+    {
+     "word": "there was / there were",
+     "examples": [
+      "There was a message for you.",
+      "There were many people at the theater."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "employee",
+     "examples": [
+      "The new employee started on Monday."
+     ]
+    },
+    {
+     "word": "government",
+     "examples": [
+      "My father works for the government."
+     ]
+    },
+    {
+     "word": "great",
+     "examples": [
+      "The trip was great!"
+     ]
+    },
+    {
+     "word": "interested",
+     "examples": [
+      "I'm interested in the new course."
+     ]
+    },
+    {
+     "word": "building",
+     "examples": [
+      "My office is in a tall building."
+     ]
+    },
+    {
+     "word": "both",
+     "examples": [
+      "Both my sisters live in Brasília."
+     ]
+    },
+    {
+     "word": "nurse",
+     "examples": [
+      "My mother was a nurse for thirty years."
+     ]
+    },
+    {
+     "word": "theater",
+     "examples": [
+      "We went to the theater on Saturday."
+     ]
+    },
+    {
+     "word": "play",
+     "examples": [
+      "The play was funny and interesting."
+     ]
+    },
+    {
+     "word": "actor",
+     "examples": [
+      "The actor was very handsome."
+     ]
+    },
+    {
+     "word": "actress",
+     "examples": [
+      "She's a famous Brazilian actress."
+     ]
+    },
+    {
+     "word": "movie",
+     "examples": [
+      "We watched an old movie on TV."
+     ]
+    },
+    {
+     "word": "message",
+     "examples": [
+      "I left a message for my boss."
+     ]
+    },
+    {
+     "word": "moment",
+     "examples": [
+      "Wait a moment, please."
+     ]
+    },
+    {
+     "word": "amusement park",
+     "examples": [
+      "The kids loved the amusement park in Orlando."
+     ]
+    },
+    {
+     "word": "teller",
+     "examples": [
+      "The bank teller helped me with my account."
+     ]
+    },
+    {
+     "word": "picture",
+     "examples": [
+      "I took a picture of the cathedral."
+     ]
+    },
+    {
+     "word": "camera",
+     "examples": [
+      "I bought a new camera for the trip."
+     ]
+    },
+    {
+     "word": "leisure",
+     "examples": [
+      "I have little leisure time during the week."
+     ]
+    },
+    {
+     "word": "field",
+     "examples": [
+      "The boys played soccer in the field."
+     ]
+    }
+   ],
+   "expressions": []
+  },
+  {
+   "n": 9,
+   "title": "Lesson Nine",
+   "focus": "Simple past: arrive, put, rent",
+   "verbs": [
+    {
+     "word": "to arrive",
+     "forms": "arrive – arrived",
+     "examples": [
+      "We arrived in Miami at noon.",
+      "My boss arrives at eight every day."
+     ]
+    },
+    {
+     "word": "to put",
+     "forms": "put – put",
+     "examples": [
+      "I put my passport in my bag.",
+      "She always puts sugar in her coffee."
+     ]
+    },
+    {
+     "word": "to rent",
+     "forms": "rent – rented",
+     "examples": [
+      "We rented a car in Orlando.",
+      "They rent an apartment in Asa Norte."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "clothes",
+     "examples": [
+      "I bought new clothes for the trip."
+     ]
+    },
+    {
+     "word": "cap",
+     "examples": [
+      "He wore a cap to the game."
+     ]
+    },
+    {
+     "word": "rain",
+     "examples": [
+      "There was a lot of rain yesterday."
+     ]
+    },
+    {
+     "word": "snow",
+     "examples": [
+      "I saw snow for the first time in Chicago."
+     ]
+    },
+    {
+     "word": "weather",
+     "examples": [
+      "The weather was great in Rio."
+     ]
+    },
+    {
+     "word": "receipt",
+     "examples": [
+      "Can I have a receipt, please?"
+     ]
+    },
+    {
+     "word": "solution",
+     "examples": [
+      "We found a solution to the problem."
+     ]
+    },
+    {
+     "word": "passport",
+     "examples": [
+      "I forgot my passport at home!"
+     ]
+    },
+    {
+     "word": "document",
+     "examples": [
+      "The hotel asked for a document."
+     ]
+    },
+    {
+     "word": "customs",
+     "examples": [
+      "We waited an hour at customs."
+     ]
+    },
+    {
+     "word": "gate",
+     "examples": [
+      "Our flight left from gate 12."
+     ]
+    },
+    {
+     "word": "coin",
+     "examples": [
+      "I put a coin in the machine."
+     ]
+    },
+    {
+     "word": "penny",
+     "examples": [
+      "A penny is one cent."
+     ]
+    },
+    {
+     "word": "nickel",
+     "examples": [
+      "A nickel is five cents."
+     ]
+    },
+    {
+     "word": "dime",
+     "examples": [
+      "A dime is ten cents."
+     ]
+    },
+    {
+     "word": "quarter",
+     "examples": [
+      "I needed a quarter for the parking meter."
+     ]
+    },
+    {
+     "word": "socks",
+     "examples": [
+      "I bought socks and a belt."
+     ]
+    },
+    {
+     "word": "sneakers",
+     "examples": [
+      "My son wanted new sneakers."
+     ]
+    },
+    {
+     "word": "pair",
+     "examples": [
+      "I bought a pair of shoes in New York."
+     ]
+    },
+    {
+     "word": "shoes",
+     "examples": [
+      "These shoes were on sale."
+     ]
+    },
+    {
+     "word": "pants",
+     "examples": [
+      "He wore black pants to the meeting."
+     ]
+    },
+    {
+     "word": "belt",
+     "examples": [
+      "I forgot my belt at the hotel."
+     ]
+    },
+    {
+     "word": "blouse",
+     "examples": [
+      "Ana bought a white blouse."
+     ]
+    },
+    {
+     "word": "skirt",
+     "examples": [
+      "She wore a blue skirt to the party."
+     ]
+    },
+    {
+     "word": "underwear",
+     "examples": [
+      "I packed underwear for five days."
+     ]
+    },
+    {
+     "word": "glasses",
+     "examples": [
+      "I can't find my glasses."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "What's (this) like?",
+     "examples": [
+      "What's New York like? — It's big and exciting.",
+      "What was the weather like in Chicago?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Lesson Ten",
+   "focus": "Review of lessons 6–9",
+   "review": true,
+   "reviewOf": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "verbs": [],
+   "vocab": [],
+   "expressions": []
+  },
+  {
+   "n": 11,
+   "title": "Lesson Eleven",
+   "focus": "Simple past: understand, clean, wash, look",
+   "verbs": [
+    {
+     "word": "to understand",
+     "forms": "understand – understood",
+     "examples": [
+      "I understood the teacher very well.",
+      "My son understands English."
+     ]
+    },
+    {
+     "word": "to clean",
+     "forms": "clean – cleaned",
+     "examples": [
+      "We cleaned the garage on Sunday.",
+      "She cleans the kitchen every night."
+     ]
+    },
+    {
+     "word": "to wash",
+     "forms": "wash – washed",
+     "examples": [
+      "I washed the dishes after dinner.",
+      "He washes his car on Saturdays."
+     ]
+    },
+    {
+     "word": "to look",
+     "forms": "look – looked",
+     "examples": [
+      "I looked for my keys everywhere.",
+      "Look at the sky! It's beautiful."
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "bedroom",
+     "examples": [
+      "Our apartment has three bedrooms."
+     ]
+    },
+    {
+     "word": "bathroom",
+     "examples": [
+      "The bathroom is next to the kitchen."
+     ]
+    },
+    {
+     "word": "living room",
+     "examples": [
+      "We watched TV in the living room."
+     ]
+    },
+    {
+     "word": "dining room",
+     "examples": [
+      "The family had lunch in the dining room."
+     ]
+    },
+    {
+     "word": "bed",
+     "examples": [
+      "I went to bed at eleven."
+     ]
+    },
+    {
+     "word": "garage",
+     "examples": [
+      "My bike is in the garage."
+     ]
+    },
+    {
+     "word": "garden",
+     "examples": [
+      "My mother loves her garden."
+     ]
+    },
+    {
+     "word": "gardener",
+     "examples": [
+      "The gardener cut the grass yesterday."
+     ]
+    },
+    {
+     "word": "knife",
+     "examples": [
+      "I need a knife for the steak."
+     ]
+    },
+    {
+     "word": "fork",
+     "examples": [
+      "Can I have a fork, please?"
+     ]
+    },
+    {
+     "word": "spoon",
+     "examples": [
+      "I ate the soup with a big spoon."
+     ]
+    },
+    {
+     "word": "plate",
+     "examples": [
+      "Put the plates on the table, please."
+     ]
+    },
+    {
+     "word": "pan",
+     "examples": [
+      "Dad cooked the eggs in a pan."
+     ]
+    },
+    {
+     "word": "napkin",
+     "examples": [
+      "The waiter brought more napkins."
+     ]
+    },
+    {
+     "word": "dishes",
+     "examples": [
+      "I washed the dishes last night."
+     ]
+    },
+    {
+     "word": "soap",
+     "examples": [
+      "We need more soap for the bathroom."
+     ]
+    },
+    {
+     "word": "these",
+     "examples": [
+      "These shoes are new.",
+      "Are these your keys?"
+     ]
+    },
+    {
+     "word": "dishwasher",
+     "examples": [
+      "We bought a new dishwasher."
+     ]
+    },
+    {
+     "word": "washing machine",
+     "examples": [
+      "The washing machine is in the garage."
+     ]
+    },
+    {
+     "word": "a little",
+     "examples": [
+      "I speak a little Spanish."
+     ]
+    },
+    {
+     "word": "a few",
+     "examples": [
+      "We stayed in Rio for a few days."
+     ]
+    },
+    {
+     "word": "on",
+     "examples": [
+      "The keys are on the table.",
+      "I put the plates on the shelf."
+     ]
+    },
+    {
+     "word": "under",
+     "examples": [
+      "The cat sleeps under the bed.",
+      "My shoes were under the desk."
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "text": "How old are you?",
+     "examples": [
+      "How old are you? — I'm thirty-five."
+     ]
+    },
+    {
+     "text": "to take a shower",
+     "examples": [
+      "I took a shower and went to bed.",
+      "I take a shower every morning."
+     ]
+    },
+    {
+     "text": "to look like",
+     "examples": [
+      "You look like your father.",
+      "She looks like a famous actress."
+     ]
+    }
+   ]
+  }
+ ]
+}
