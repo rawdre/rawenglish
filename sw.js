@@ -1,6 +1,6 @@
 /* RAW English site service worker — network-first for pages, cache-first for static assets.
  * Scope "/" ; /app/ keeps its own worker (more specific scope wins there). */
-const VERSION = 'raw-site-v2.3.5';
+const VERSION = 'raw-site-v2.4.0';
 const PRECACHE = [
   '/',
   '/index.html',
